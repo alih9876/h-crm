@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: . 
+      dockerfile: Dockerfile 
+    container_name: HCRM_WEB
+    ports:
+      - "8080:80"
+    volumes:
+      - ./application:/var/www/html/application
+      - ./system:/var/www/html/system
+      - ./public:/var/www/html/public
+      - ./writable:/var/www/html/writable
+      - ./:/var/www/html
+    environment:
+      - APACHE_DOCUMENT_ROOT=/var/www/html/public
+    working_dir: /var/www/html
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    container_name: HCRM_DB
+    environment:
+      MYSQL_DATABASE: HCRM_DB
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: codeigniter
+      MYSQL_PASSWORD: secret
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: HCRM_PHPMYADMIN
+    environment:
+      PMA_HOST: HCRM_DB  
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "8081:80"
+    depends_on:
+      - db
+
+volumes:
+  db_data:

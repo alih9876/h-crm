@@ -18,11 +18,13 @@ class Authentication extends ClientsController
     // Added for backward compatibilies
     public function admin()
     {
+      
         redirect(admin_url('authentication'));
     }
 
     public function login()
     {
+      
         if (is_client_logged_in()) {
             redirect(site_url());
         }
