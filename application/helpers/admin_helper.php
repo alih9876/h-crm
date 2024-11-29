@@ -35,6 +35,7 @@ function init_head($aside = true)
     $CI->load->view('admin/includes/head');
     $CI->load->view('admin/includes/header', ['startedTimers' => $CI->misc_model->get_staff_started_timers()]);
     $CI->load->view('admin/includes/setup_menu');
+  
     if ($aside == true) {
         $CI->load->view('admin/includes/aside');
     }
@@ -64,7 +65,7 @@ function admin_url($url = '')
 
         return site_url($adminURI) . '/';
     }
-
+  
     return site_url($adminURI . '/' . $url);
 }
 

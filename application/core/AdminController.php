@@ -80,6 +80,8 @@ class AdminController extends App_Controller
 
         if (!$this->input->is_ajax_request()) {
             $vars['sidebar_menu'] = $this->app_menu->get_sidebar_menu_items();
+            //    print_r($vars['sidebar_menu']);
+            //    exit;
             $vars['setup_menu']   = $this->app_menu->get_setup_menu_items();
         }
 

@@ -132,7 +132,8 @@ class Clients extends AdminController
 
         if ($id == '') {
             $title = _l('add_new', _l('client_lowercase'));
-        } else {
+        } 
+        else {
             $client                = $this->clients_model->get($id);
             $data['customer_tabs'] = get_customer_profile_tabs($id);
 

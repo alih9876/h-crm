@@ -110,6 +110,8 @@ class App_table
         if (is_null(static::$compatibility)) {
             static::$compatibility = json_decode(get_option('v310_incompatible_tables') ?: '{}', true);
         }
+     
+      
     }
 
     /**
@@ -118,6 +120,8 @@ class App_table
      */
     public static function register($table)
     {
+      
+     
         if (!$table->id) {
             throw new Exception('A table must have an ID.');
         }
@@ -177,11 +181,14 @@ class App_table
 
     public function getDbTableName()
     {
+      
+      
         return $this->tableName ?? ($this->relatedTo ? static::find($this->relatedTo)->getDbTableName() : $this->id());
     }
 
     public function setDbTableName($table)
     {
+   
         $this->tableName = $table;
 
         return $this;

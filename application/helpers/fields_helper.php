@@ -193,6 +193,64 @@ function render_date_input($name, $label = '', $value = '', $input_attrs = [], $
  * @param  string $input_class      <input> additional class
  * @return string
  */
+
+
+
+
+
+
+
+
+
+ function render_time_input($name, $label = '', $value = '', $input_attrs = [], $form_group_attr = [], $form_group_class = '', $input_class = '')
+{
+    $input            = '';
+    $_form_group_attr = '';
+    $_input_attrs     = '';
+    foreach ($input_attrs as $key => $val) {
+        // tooltips
+        if ($key == 'title') {
+            $val = _l($val);
+        }
+        $_input_attrs .= $key . '=' . '"' . $val . '" ';
+    }
+
+    $_input_attrs = rtrim($_input_attrs);
+
+    $form_group_attr['app-field-wrapper'] = $name;
+
+    foreach ($form_group_attr as $key => $val) {
+        // tooltips
+        if ($key == 'title') {
+            $val = _l($val);
+        }
+        $_form_group_attr .= $key . '=' . '"' . $val . '" ';
+    }
+
+    $_form_group_attr = rtrim($_form_group_attr);
+
+    if (!empty($form_group_class)) {
+        $form_group_class = ' ' . $form_group_class;
+    }
+    if (!empty($input_class)) {
+        $input_class = ' ' . $input_class;
+    }
+    $input .= '<div class="form-group' . $form_group_class . '" ' . $_form_group_attr . '>';
+    if ($label != '') {
+        $input .= '<label for="' . $name . '" class="control-label">' . _l($label, '', false) . '</label>';
+    }
+    $input .= '<div class="input-group date">';
+    $input .= '<input type="time" id="' . $name . '" name="' . $name . '" class="form-control' . $input_class . '" ' . $_input_attrs . ' value="' . set_value($name, $value) . '" autocomplete="off">';
+    $input .= '
+<div class="input-group-addon">
+   
+</div>';
+    $input .= '</div>';
+    $input .= '</div>';
+
+    return $input;
+}
+
 function render_datetime_input($name, $label = '', $value = '', $input_attrs = [], $form_group_attr = [], $form_group_class = '', $input_class = '')
 {
     $html = render_date_input($name, $label, $value, $input_attrs, $form_group_attr, $form_group_class, $input_class);

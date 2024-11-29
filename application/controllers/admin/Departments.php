@@ -29,6 +29,57 @@ class Departments extends AdminController
         $this->load->view('admin/departments/manage', $data);
     }
 
+    public function departmentData($id = '')
+    {
+
+        if ($id == '') {
+        }
+        else{
+            $department                = $this->departments_model->get($id);
+            $data['department'] = $department;
+        }
+      
+
+        if ($this->input->post()) {
+            $message          = '';
+            $data             = $this->input->post();
+            $data             = $this->input->post();
+            $data['password'] = $this->input->post('password', false);
+
+            if (isset($data['fakeusernameremembered']) || isset($data['fakepasswordremembered'])) {
+                unset($data['fakeusernameremembered']);
+                unset($data['fakepasswordremembered']);
+            }
+
+            if (!$this->input->post('id')) {
+                $id = $this->departments_model->add($data);
+                if ($id) {
+                    $success = true;
+                    $message = _l('added_successfully', _l('department'));
+                }
+                echo json_encode([
+                    'success'              => $success,
+                    'message'              => $message,
+                    'email_exist_as_staff' => $this->email_exist_as_staff(),
+                ]);
+            } 
+            else {
+                $id = $data['id'];
+                unset($data['id']);
+                $success = $this->departments_model->update($data, $id);
+                if ($success) {
+                    $message = _l('updated_successfully', _l('department'));
+                }
+                echo json_encode([
+                    'success'              => $success,
+                    'message'              => $message,
+                    'email_exist_as_staff' => $this->email_exist_as_staff(),
+                ]);
+            }
+            die;
+        }
+    }
+
     /* Edit or add new department */
     public function department($id = '')
     {
@@ -54,7 +105,8 @@ class Departments extends AdminController
                     'message'              => $message,
                     'email_exist_as_staff' => $this->email_exist_as_staff(),
                 ]);
-            } else {
+            } 
+            else {
                 $id = $data['id'];
                 unset($data['id']);
                 $success = $this->departments_model->update($data, $id);

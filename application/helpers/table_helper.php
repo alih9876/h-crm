@@ -40,6 +40,13 @@ hooks()->add_action('admin_init', function () {
     App_table::register(
         App_table::new('leads')->customfieldable('leads')
     );
+    App_table::register(
+        App_table::new('visit_plans')->customfieldable('visit_plans')
+    );
+
+    App_table::register(
+        App_table::new('visit_plan_attendees')->customfieldable('visit_plan_attendees')
+    );
 
     App_table::register(
         App_table::new('subscriptions')

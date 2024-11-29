@@ -106,7 +106,9 @@ class Projects extends AdminController
                 $this->load->model('estimates_model');
                 $data['estimate'] = $this->estimates_model->get($this->input->get('via_estimate_id'));
             }
-        } else {
+        } 
+        else 
+        {
             $data['project']                               = $this->projects_model->get($id);
             $data['project']->settings->available_features = unserialize($data['project']->settings->available_features);
 

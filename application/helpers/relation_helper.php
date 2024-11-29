@@ -27,7 +27,17 @@ function get_relation_data($type, $rel_id = '', $extra = [])
         }
 
         $data = $CI->clients_model->get($rel_id, $where_clients);
-    } elseif ($type == 'contact' || $type == 'contacts') {
+    }
+    elseif ($type == 'department') {
+        if ($rel_id != '') {
+            $CI->load->model('departments_model');
+            $data = $CI->departments_model->get($rel_id);
+        } else {
+            $search = $CI->misc_model->_search_departments($q);
+            $data   = $search['result'];
+        }
+    }  
+    elseif ($type == 'contact' || $type == 'contacts') {
         if ($rel_id != '') {
             $data = $CI->clients_model->get_contact($rel_id);
         } else {
@@ -47,7 +57,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_contacts($q, 0, $where_contacts);
             $data   = $search['result'];
         }
-    } elseif ($type == 'invoice') {
+    } 
+    elseif ($type == 'invoice') {
         if ($rel_id != '') {
             $CI->load->model('invoices_model');
             $data = $CI->invoices_model->get($rel_id);
@@ -55,7 +66,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_invoices($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'credit_note') {
+    } 
+    elseif ($type == 'credit_note') {
         if ($rel_id != '') {
             $CI->load->model('credit_notes_model');
             $data = $CI->credit_notes_model->get($rel_id);
@@ -63,7 +75,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_credit_notes($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'estimate') {
+    } 
+    elseif ($type == 'estimate') {
         if ($rel_id != '') {
             $CI->load->model('estimates_model');
             $data = $CI->estimates_model->get($rel_id);
@@ -71,7 +84,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_estimates($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'contract' || $type == 'contracts') {
+    } 
+    elseif ($type == 'contract' || $type == 'contracts') {
         $CI->load->model('contracts_model');
 
         if ($rel_id != '') {
@@ -81,7 +95,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_contracts($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'ticket') {
+    } 
+    elseif ($type == 'ticket') {
         if ($rel_id != '') {
             $CI->load->model('tickets_model');
             $data = $CI->tickets_model->get($rel_id);
@@ -89,7 +104,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_tickets($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'expense' || $type == 'expenses') {
+    } 
+    elseif ($type == 'expense' || $type == 'expenses') {
         if ($rel_id != '') {
             $CI->load->model('expenses_model');
             $data = $CI->expenses_model->get($rel_id);
@@ -97,7 +113,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_expenses($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'lead' || $type == 'leads') {
+    } 
+    elseif ($type == 'lead' || $type == 'leads') {
         if ($rel_id != '') {
             $CI->load->model('leads_model');
             $data = $CI->leads_model->get($rel_id);
@@ -107,7 +124,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
                 ]);
             $data = $search['result'];
         }
-    } elseif ($type == 'proposal') {
+    } 
+    elseif ($type == 'proposal') {
         if ($rel_id != '') {
             $CI->load->model('proposals_model');
             $data = $CI->proposals_model->get($rel_id);
@@ -115,7 +133,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_proposals($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'project') {
+    } 
+    elseif ($type == 'project') {
         if ($rel_id != '') {
             $CI->load->model('projects_model');
             $data = $CI->projects_model->get($rel_id);
@@ -127,7 +146,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_projects($q, 0, $where_projects);
             $data   = $search['result'];
         }
-    } elseif ($type == 'staff') {
+    } 
+    elseif ($type == 'staff') {
         if ($rel_id != '') {
             $CI->load->model('staff_model');
             $data = $CI->staff_model->get($rel_id);
@@ -135,7 +155,8 @@ function get_relation_data($type, $rel_id = '', $extra = [])
             $search = $CI->misc_model->_search_staff($q);
             $data   = $search['result'];
         }
-    } elseif ($type == 'tasks' || $type == 'task') {
+    } 
+    elseif ($type == 'tasks' || $type == 'task') {
         // Tasks only have relation with custom fields when searching on top
         if ($rel_id != '') {
             $data = $CI->tasks_model->get($rel_id);
@@ -181,7 +202,18 @@ function get_relation_values($relation, $type)
             $name = $relation->company;
         }
         $link = admin_url('clients/client/' . $id);
-    } elseif ($type == 'contact' || $type == 'contacts') {
+    } 
+    else if ($type == 'departments' || $type == 'departments') {
+        if (is_array($relation)) {
+            $id   = $relation['departmentid'];
+            $name = $relation['name'];
+        } else {
+            $id   = $relation->departmentid;
+            $name = $relation->name;
+        }
+        $link = admin_url('departments/departmentData/' . $id);
+    } 
+    elseif ($type == 'contact' || $type == 'contacts') {
         if (is_array($relation)) {
             $userid = isset($relation['userid']) ? $relation['userid'] : $relation['relid'];
             $id     = $relation['id'];

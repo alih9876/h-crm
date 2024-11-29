@@ -167,6 +167,7 @@ if (!class_exists('Hooks')){
      * @return mixed The filtered value after all hooked functions are applied to it.
      */
     public function apply_filters($tag, $value) {
+   
       $args = array();
       // Do 'all' actions first
       if ( isset($this->filters['all']) ) {
@@ -316,6 +317,9 @@ if (!class_exists('Hooks')){
      */
     public function do_action($tag, $arg = '') {
 
+   
+   
+    
       if ( ! isset($this->actions) )
         $this->actions = array();
 
@@ -324,6 +328,8 @@ if (!class_exists('Hooks')){
       else
         ++$this->actions[$tag];
 
+     
+
       // Do 'all' actions first
       if ( isset($this->filters['all']) ) {
         $this->current_filter[] = $tag;
@@ -331,11 +337,19 @@ if (!class_exists('Hooks')){
         $this->_call_all_hook($all_args);
       }
 
+
       if ( !isset($this->filters[$tag]) ) {
         if ( isset($this->filters['all']) )
           array_pop($this->current_filter);
         return;
       }
+
+
+        
+      // if($tag == 'before_render_aside_menu'){
+      //   print_r(isset($this->filters['all']));
+      //   exit;
+      // }
 
       if ( !isset($this->filters['all']) )
         $this->current_filter[] = $tag;
@@ -363,7 +377,10 @@ if (!class_exists('Hooks')){
 
       } while ( next($this->filters[$tag]) !== false );
 
+    
+
       array_pop($this->current_filter);
+    
     }
     /**
      * do_action_ref_array Execute functions hooked on a specific action hook, specifying arguments in an array.

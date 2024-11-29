@@ -632,6 +632,12 @@ class Misc_model extends App_Model
             $result[] = $credit_notes_search;
         }
 
+        $departments_search = $this->_search_departments($q, $limit);
+        if (count($departments_search['result']) > 0) {
+            $result[] = $departments_search;
+        }
+
+
         $estimates_search = $this->_search_estimates($q, $limit);
         if (count($estimates_search['result']) > 0) {
             $result[] = $estimates_search;
@@ -1347,6 +1353,64 @@ class Misc_model extends App_Model
 
         return $result;
     }
+
+
+
+    public function _search_departments($q, $limit = 0)
+    {
+        $result = [
+            'result'         => [],
+            'type'           => 'department',
+            'search_heading' => _l('departments'),
+        ];
+
+        // $has_permission_view_credit_notes     = staff_can('view',  'credit_notes');
+        // $has_permission_view_credit_notes_own = staff_can('view_own',  'credit_notes');
+
+            if (is_numeric($q)) {
+                $q = trim($q);
+                $q = ltrim($q, '0');
+            } elseif (startsWith($q, get_option('department_prefix'))) {
+                $q = strafter($q, get_option('department_prefix'));
+                $q = trim($q);
+                $q = ltrim($q, '0');
+            }
+            $department_fields = prefixed_table_fields_array(db_prefix() . 'departments');
+            // $clients_fields     = prefixed_table_fields_array(db_prefix() . 'clients');
+       
+            $this->db->select(implode(',', $department_fields));
+            $this->db->from(db_prefix() . 'departments');
+
+            $this->db->where('(
+                ' . db_prefix() . 'departments.name LIKE "' . $this->db->escape_like_str($q) . '"
+                OR
+                ' . db_prefix() . 'departments.imap_username LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                OR
+                ' . db_prefix() . 'departments.email LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                OR
+                ' . db_prefix() . 'departments.host LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                OR
+                ' . db_prefix() . 'departments.password LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                OR
+                ' . db_prefix() . 'departments.encryption LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                OR
+                ' . db_prefix() . 'departments.folder LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                OR
+                ' . db_prefix() . 'departments.calender_id LIKE "%' . $this->db->escape_like_str($q) . '%" ESCAPE \'!\'
+                )');
+
+
+            $this->db->order_by('number', 'desc');
+            if ($limit != 0) {
+                $this->db->limit($limit);
+            }
+
+            $result['result'] = $this->db->get()->result_array();
+    
+
+        return $result;
+    }
+
 
     public function _search_estimates($q, $limit = 0)
     {

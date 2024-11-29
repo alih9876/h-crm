@@ -21,6 +21,7 @@ function data_tables_init($aColumns, $sIndexColumn, $sTable, $join = [], $where 
     /*
      * Paging
      */
+  
     $sLimit = '';
     if ((is_numeric($CI->input->post('start'))) && $CI->input->post('length') != '-1') {
         $sLimit = 'LIMIT ' . intval($CI->input->post('start')) . ', ' . intval($CI->input->post('length'));
@@ -324,6 +325,7 @@ function get_null_columns_that_should_be_sorted_as_last()
  */
 function render_datatable($headings = [], $class = '', $additional_classes = [''], $table_attributes = [])
 {
+   
     $_additional_classes = '';
     $_table_attributes   = ' ';
     if (count($additional_classes) > 0) {
@@ -339,14 +341,18 @@ function render_datatable($headings = [], $class = '', $additional_classes = [''
     foreach ($table_attributes as $key => $val) {
         $_table_attributes .= $key . '=' . '"' . $val . '" ';
     }
-
+ 
     $table = '<div class="' . $IEfix . '"><table' . $_table_attributes . 'class="dt-table-loading table table-' . $class . '' . $_additional_classes . '">';
     $table .= '<thead>';
     $table .= '<tr>';
+ 
     foreach ($headings as $heading) {
+      
         if (!is_array($heading)) {
+         
             $table .= '<th>' . $heading . '</th>';
         } else {
+           
             $th_attrs = '';
             if (isset($heading['th_attrs'])) {
                 foreach ($heading['th_attrs'] as $key => $val) {
@@ -361,7 +367,10 @@ function render_datatable($headings = [], $class = '', $additional_classes = [''
     $table .= '</thead>';
     $table .= '<tbody></tbody>';
     $table .= '</table></div>';
+   
     echo $table;
+    // print_r($table);
+    // exit;
 }
 
 /**
@@ -420,6 +429,7 @@ function prepare_dt_filter($filter)
  * @return string
  */
 function get_table_last_order($tableID)
+
 {
     return htmlentities(get_staff_meta(get_staff_user_id(), $tableID . '-table-last-order'));
 }

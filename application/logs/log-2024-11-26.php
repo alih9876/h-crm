@@ -11,3 +11,4 @@ ERROR - 2024-11-26 08:33:36 --> Severity: Warning --> Cannot modify header infor
 ERROR - 2024-11-26 08:43:45 --> Query error: Table 'HCRM_DB.tblsessions' doesn't exist - Invalid query: SELECT `data`
 FROM `tblsessions`
 WHERE `id` = 'd863c10b16468abbc85d734437bc5c9c68d36d74'
+ERROR - 2024-11-26 12:26:16 --> 404 Page Not Found: /index

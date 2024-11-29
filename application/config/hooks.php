@@ -42,8 +42,9 @@ if (! function_exists('e')) {
  */
 function hooks()
 {
+   
     global $hooks;
-
+   
     return $hooks;
 }
 

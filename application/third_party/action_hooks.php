@@ -95,6 +95,7 @@ class Action_hooks
      */
     public function do_action($name, $arguments = '')
     {
+      
         // Oh, no you didn't. Are you trying to run an action hook that doesn't exist?
         if (!isset(self::$actions[$name])) {
             return $arguments;
@@ -230,6 +231,7 @@ function add_action($name, $function, $priority = 10)
  */
 function do_action($name, $arguments = '')
 {
+   
     _deprecated_function('do_action','2.3.0','hooks()->do_action($tag, $arg = \'\')');
 
     return hooks()->apply_filters($name, $arguments);
