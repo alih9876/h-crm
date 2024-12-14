@@ -45,6 +45,16 @@
     echo e($member->lastname);
 } ?>">
                         </div>
+
+                        <div class="form-group">
+                            <label for="lastname"
+                                class="control-label"><?php echo _l('Designation'); ?></label>
+                            <input type="text" class="form-control" name="designation" value="<?php if (isset($member)) {
+    echo e($member->lastname);
+} ?>">
+                        </div>
+
+                        
                         <div class="form-group">
                             <label for="email" class="control-label"><?php echo _l('staff_add_edit_email'); ?></label>
                             <input type="email" <?php if (staff_can('edit',  'staff')) { ?> name="email"

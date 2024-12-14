@@ -55,7 +55,7 @@
                                     <?php if (count($staff_departments) > 0) { ?>
                                     <div class="form-group mtop10">
                                         <label for="departments"
-                                            class="control-label"><?php echo _l('staff_profile_departments'); ?></label>
+                                            class="control-label"><?php echo _l('Member sectors'); ?></label>
                                         <div class="clearfix"></div>
                                         <?php
               foreach ($departments as $department) { ?>

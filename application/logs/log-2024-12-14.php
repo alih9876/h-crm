@@ -352,3 +352,169 @@ ERROR - 2024-12-14 16:01:48 --> Severity: Warning --> Attempt to read property "
 ERROR - 2024-12-14 16:01:48 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
 ERROR - 2024-12-14 16:01:48 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
 ERROR - 2024-12-14 16:01:48 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-14 16:12:11 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:12:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:16 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:12:16 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:16 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:27 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:12:27 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:27 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:27 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:12:27 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:16 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:14:16 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:16 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:28 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:14:28 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:28 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:30 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:14:31 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:31 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:31 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:14:31 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:31 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:16:31 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:31 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:31 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:31 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:33 --> Could not find the language line "features"
+ERROR - 2024-12-14 16:16:37 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:16:37 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:37 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:40 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:16:40 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:40 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:43 --> Could not find the language line "features"
+ERROR - 2024-12-14 16:16:46 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:16:47 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:47 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:47 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:16:47 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:02 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:22:02 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:02 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:05 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 16:22:05 --> Could not find the language line "features"
+ERROR - 2024-12-14 16:22:08 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:22:08 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:08 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:22:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:13 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:35:13 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:13 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:13 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:13 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:16 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 16:35:16 --> Could not find the language line "features"
+ERROR - 2024-12-14 16:35:19 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 16:35:20 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:20 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:20 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 16:35:20 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:41 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:23:41 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:41 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:43 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 17:23:43 --> Could not find the language line "features"
+ERROR - 2024-12-14 17:23:47 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:23:47 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:47 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:48 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:23:48 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:24:06 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:06 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:08 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 17:24:08 --> Could not find the language line "features"
+ERROR - 2024-12-14 17:24:12 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:24:13 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:13 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:13 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:24:13 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:34 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:36:35 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:35 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:37 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:36:37 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:37 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:40 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:36:40 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:40 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:43 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 17:36:43 --> Could not find the language line "features"
+ERROR - 2024-12-14 17:36:48 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:36:49 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:49 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:36:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:43:58 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:43:59 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:43:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:43:59 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:43:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:01 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:44:02 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:02 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:04 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:44:05 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:05 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:07 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 17:44:07 --> Could not find the language line "features"
+ERROR - 2024-12-14 17:44:10 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:44:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:18 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:44:18 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:18 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:19 --> Could not find the language line "Member sectors"
+ERROR - 2024-12-14 17:44:19 --> Could not find the language line "features"
+ERROR - 2024-12-14 17:44:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:44:22 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:22 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:57 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:44:57 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:57 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:44:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:45:04 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-14 17:45:04 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:45:04 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:45:04 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 150
+ERROR - 2024-12-14 17:45:04 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 150

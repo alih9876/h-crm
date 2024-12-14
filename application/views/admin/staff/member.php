@@ -112,8 +112,14 @@
                                 <?php echo render_input('firstname', 'staff_add_edit_firstname', $value, 'text', $attrs); ?>
                                 <?php $value = (isset($member) ? $member->lastname : ''); ?>
                                 <?php echo render_input('lastname', 'staff_add_edit_lastname', $value); ?>
+
+                              
+
                                 <?php $value = (isset($member) ? $member->email : ''); ?>
+                                
                                 <?php echo render_input('email', 'staff_add_edit_email', $value, 'email', ['autocomplete' => 'off']); ?>
+                                <?php $value = (isset($member) ? $member->designation : ''); ?>
+                                <?php echo render_input('designation', 'Designation', $value); ?>
                                 <div class="form-group">
                                     <label for="hourly_rate"><?php echo _l('staff_hourly_rate'); ?></label>
                                     <div class="input-group">
@@ -195,7 +201,7 @@
                                 </div>
                                 <div class="form-group">
                                     <?php if (count($departments) > 0) { ?>
-                                    <label for="departments"><?php echo _l('staff_add_edit_departments'); ?></label>
+                                    <label for="departments"><?php echo _l('Member sectors'); ?></label>
                                     <?php } ?>
                                     <?php foreach ($departments as $department) { ?>
                                     <div class="checkbox checkbox-primary">
