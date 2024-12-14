@@ -176,7 +176,7 @@
                                     <?php echo _l('Meeting Minutes'); ?>
                                 </dt>
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e(_d($visit_plan->meeting_minutes)); ?>
+                                    <?php echo e($visit_plan->meeting_minutes); ?>
                                 </dd>
                             </div>
                             <?php } ?>

@@ -182,12 +182,6 @@
                                     </div>
 
                                     <div class="col-md-6">
-                                        <?php echo render_input('meeting_minutes', 'Meeting Minutes', isset($visit_plan) ? $visit_plan->meeting_minutes : '', 'number'); ?>
-                                    </div>
-                                </div>
-                          
-                              
-                        <div class="form-group">
                                     <label for="lead_id"
                                     ><?php echo _l('Lead Generation'); ?></label>
                                     <select id="lead_id" name="lead_id" data-live-search="true" data-width="100%"
@@ -205,6 +199,13 @@
                                 ><?php echo $lead['name'] ?></option>
                                     <?php  }  ?>
                                     </select>
+                                    </div>
+                                </div>
+                          
+                              
+                        <div class="form-group">
+                                 <?php echo render_input('meeting_minutes', 'Meeting Minutes', isset($visit_plan) ? $visit_plan->meeting_minutes : '', 'text'); ?>
+                               
                         </div>
 
                             
