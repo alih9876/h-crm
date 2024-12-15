@@ -138,7 +138,7 @@
                                         <table class="table dt-table" data-order-type="asc" data-order-col="0">
                                             <thead>
                                                 <tr>
-                                                    <th>
+                                                <th>
                                                         <?php echo _l('#'); ?>
                                                     </th>
                                                     <th>
@@ -283,10 +283,10 @@
 <script id="hidden-columns-table-leads" type="text/json">
 <?php echo get_staff_meta(get_staff_user_id(), 'hidden-columns-table-visit_plans'); ?>
 </script>
-<!-- <?php include_once(APPPATH . 'views/admin/leads/status.php'); ?> -->
+
 <?php init_tail(); ?>
 <script>
-var openVisitPlanID = '<?php echo e($visit_plan_id); ?>';
+var openFiscalYearID = '<?php echo e($fiscal_year_id); ?>';
 $(function() {
     leads_kanban();
     $('#leads_bulk_mark_lost').on('change', function() {

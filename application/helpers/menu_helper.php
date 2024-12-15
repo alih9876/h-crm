@@ -204,6 +204,19 @@ function app_init_admin_sidebar_menu_items()
 
 
 
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('fiscal_year', [
+            'name'     => _l('Fiscal Year'),
+            'href'     => admin_url('fiscalyear'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+
+
     if ((staff_can('view',  'estimate_request') || staff_can('view_own',  'estimate_request'))) {
         $CI->app_menu->add_sidebar_menu_item('estimate_request', [
             'name'     => _l('estimate_request'),

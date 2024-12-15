@@ -98,7 +98,7 @@
                                 <div class="col-md-6">
                                         <?php echo render_input('visit_no', 'Visit No', isset($visit_plan) ? $visit_plan->visit_no : '', 'number'); ?>
                                 </div>
-                                <div class="col-md-6">
+                        <div class="col-md-6">
                                         <div class="form-group">
                                             <label for="visit_type"><?php echo _l('Visit Type'); ?></label>
                                             <div class="clearfix"></div>
