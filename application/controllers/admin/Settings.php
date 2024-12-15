@@ -19,7 +19,7 @@ class Settings extends AdminController
         }
 
         $tab = $this->input->get('group');
-
+        $this->load->model('fiscal_year_model');
         if ($this->input->post()) {
             if (staff_cant('edit', 'settings')) {
                 access_denied('settings');
@@ -47,6 +47,10 @@ class Settings extends AdminController
                 $post_data['settings']['smtp_password'] = $tmpData['settings']['smtp_password'];
             }
 
+            if(isset($post_data['current_fiscal_year_id']) && $post_data['current_fiscal_year_id'] != null){
+                $this->fiscal_year_model->update_fiscal_year_status_with_id($post_data['current_fiscal_year_id']);
+            }
+          
             $success = $this->settings_model->update($post_data);
 
             if ($success > 0) {
@@ -76,6 +80,7 @@ class Settings extends AdminController
         $this->load->model('leads_model');
         $this->load->model('currencies_model');
         $this->load->model('staff_model');
+      
         $data['taxes']                                   = $this->taxes_model->get();
         $data['ticket_priorities']                       = $this->tickets_model->get_priority();
         $data['ticket_priorities']['callback_translate'] = 'ticket_priority_translate';
@@ -84,6 +89,8 @@ class Settings extends AdminController
         $data['leads_statuses']                          = $this->leads_model->get_status();
         $data['title']                                   = _l('options');
         $data['staff']                                   = $this->staff_model->get('', ['active' => 1]);
+        $data['fiscal_years']                            = $this->fiscal_year_model->get_fiscal_years();
+        $data['current_year_id']                         = get_current_fiscal_year_id();
 
         $data['admin_tabs'] = ['update', 'info'];
 

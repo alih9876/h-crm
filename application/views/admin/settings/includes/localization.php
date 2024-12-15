@@ -40,7 +40,7 @@ $date_formats = get_available_date_formats();
             <option value="<?php echo e($availableLanguage); ?>" data-subtext="<?php echo e($subtext); ?>" <?php if($availableLanguage == get_option('active_language')){echo ' selected'; } ?>><?php echo e(ucfirst($availableLanguage)); ?></option>
             <?php } ?>
         </select>
-    </div>
+</div>
     <hr />
     <?php render_yes_no_option('disable_language','disable_languages'); ?>
     <hr />

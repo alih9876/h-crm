@@ -144,6 +144,18 @@
             <ul class="nav navbar-nav navbar-right">
                 <?php do_action_deprecated('after_render_top_search', [], '3.0.0', 'admin_navbar_start'); ?>
                 <?php hooks()->do_action('admin_navbar_start'); ?>
+
+                <li class="icon header-todo">
+                    <br>
+                      <span
+                            class="tw-leading-none tw-px-1 tw-py-0.5 tw-text-xs bg-warning tw-right-1 tw-top-2.5">
+                            <?php echo _l("Current Fisal Year : "); ?>
+                            <?php echo _l($current_fiscal_year ? $current_fiscal_year : 'Not Set'); ?>
+                    </span>
+                  
+                </li>
+
+
                 <?php if (is_staff_member()) { ?>
                 <li class="icon header-newsfeed">
                     <a href="#" class="open_newsfeed desktop" data-toggle="tooltip"
@@ -171,6 +183,14 @@
                         </span>
                     </a>
                 </li>
+
+
+
+
+
+              
+
+
 
                 <li class="icon header-user-profile" data-toggle="tooltip" title="<?php echo e(get_staff_full_name()); ?>"
                     data-placement="bottom">

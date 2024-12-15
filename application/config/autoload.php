@@ -124,6 +124,7 @@ $autoload['helper'] = [
         'admin',
         'assets',
         'user_meta',
+        'fiscal_year',
         'emails_tracking',
         'staff',
         'countries',
