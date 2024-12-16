@@ -16,6 +16,7 @@
                             <div class="scroller arrow-right"><i class="fa fa-angle-right"></i></div>
                 
                         </div>
+
                         <div class="tab-content tw-mt-3">
                             <div role="tabpanel" class="tab-pane active" id="tab_project">
                             
@@ -27,10 +28,12 @@
 
                         </div>
 
-
+                        </div>
+                        </div>
+                    </div>
                      
-                                <hr class="hr-panel-separator" />
-                            </div>
+                                
+                    
       
                     <div class="panel-footer text-right">
                         <button type="submit" data-form="#product_category_form" class="btn btn-primary" autocomplete="off"
@@ -38,6 +41,8 @@
                             <?php echo _l('submit'); ?>
                         </button>
                     </div>
+
+                   
                 </div>
             </div>
             <?php echo form_close(); ?>
@@ -103,10 +108,7 @@ $(function() {
 
 
     appValidateForm($('form'), {
-        // name: 'required',
-        year: 'required',
-        start_from: 'required',
-        end_at: 'required',
+        name: 'required',
     });
 
 

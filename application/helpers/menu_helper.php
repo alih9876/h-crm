@@ -230,7 +230,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('products', [
             'name'     => _l('Products'),
-            'href'     => admin_url('fiscalyear'),
+            'href'     => admin_url('products'),
             'icon'     => 'fa fa-tty',
             'position' => 45,
             'badge'    => [],

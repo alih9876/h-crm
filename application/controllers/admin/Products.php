@@ -9,27 +9,26 @@ use Ddeboer\Imap\Exception\MailboxDoesNotExistException;
 header('Content-Type: text/html; charset=utf-8');
 defined('BASEPATH') or exit('No direct script access allowed');
 
-class FiscalYear extends AdminController
+class Products extends AdminController
 {
     public function __construct()
     {
         parent::__construct();
-        $this->load->model('fiscal_year_model');
+        $this->load->model('products_model');
+        $this->load->model('product_categories_model');
         $this->load->helper('date');
     }
 
-    /* List all fiscal_years */
     public function index($id = '')
     {
      
+      
         // $current_year_id = get_current_fiscal_year_id();
         // $current_year = get_current_fiscal_year();
-        // print_r($current_year);
-        // exit;
         close_setup_menu();
 
         if (!is_staff_member()) {
-            access_denied('FiscalYear');
+            access_denied('Products');
         }
 
         $data['switch_kanban'] = true;
@@ -43,15 +42,16 @@ class FiscalYear extends AdminController
             $data['consent_purposes'] = $this->gdpr_model->get_consent_purposes();
         }
         $data['summary']  = get_leads_summary();
-        $data['fiscal_years']  = $this->fiscal_year_model->get_fiscal_years();
-        $data['title']    = _l('Fiscal Year');
-        $data['table'] = App_table::find('fiscal_year');
+        $data['products']  = $this->products_model->get_products();
+        $data['product_categories']  = $this->product_categories_model->get_categories();
+        $data['title']    = _l('Products');
+        $data['table'] = App_table::find('products');
         // in case accesed the url leads/index/ directly with id - used in search
-        $data['fiscal_year_id']   = $id;
+        $data['product_id']   = $id;
         $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
             $this->session->userdata('leads_kanban_view') == 'true';
-        
-        $this->load->view('admin/fiscal_year/manage_fiscal_years', $data);
+      
+        $this->load->view('admin/products/manage_products', $data);
     }
 
     public function table()
@@ -60,87 +60,100 @@ class FiscalYear extends AdminController
             ajax_access_denied();
         }
 
-        App_table::find('fiscal_year')->output();
+        App_table::find('products')->output();
     }
 
-    public function fiscalyear($id = '')
+    public function product($id = '')
     {
-        if (staff_cant('edit', 'fiscal_year') && staff_cant('create', 'fiscal_year')) {
-            access_denied('FiscalYear');
+        if (staff_cant('edit', 'products') && staff_cant('create', 'products')) {
+            access_denied('Products');
         }
 
         if ($this->input->post()) {
             $data                = $this->input->post();
           
             if ($id == '') {    // CREATE CASE
-             
-                if (staff_cant('create', 'fiscal_year')) {
-                    access_denied('FiscalYear');
+                if (staff_cant('create', 'products')) {
+                    access_denied('Products');
                 }
 
-                $id = $this->fiscal_year_model->add_fiscal_year($data);
+                $product_code = $data['code'];
+                $isExists = $this->products_model->is_exists($product_code);
+                if($isExists){
+                    set_alert('warning', _l('Product With Given Code Already Exists'));
+                    redirect(admin_url('products'));
+                }
+
+             
+                $id = $this->products_model->add_product($data);
                 if ($id) {
-                    set_alert('success', _l('added_successfully', _l('Fiscal Year')));
-                    redirect(admin_url('fiscalyear'));
+                    set_alert('success', _l('added_successfully', _l('Product')));
+                    redirect(admin_url('products'));
                 }
             } 
             else {      // EDIT CASE
               
-                if (staff_cant('edit', 'fiscal_year')) {
-                    access_denied('FiscalYear');
+                if (staff_cant('edit', 'products')) {
+                    access_denied('Products');
                 }
             
-                $success = $this->fiscal_year_model->update_fiscal_year($data, $id);
+                $product_code = $data['code'];
+                $isExists = $this->products_model->is_exists_with_edit($product_code,$id);
+             
+                if($isExists){
+                    set_alert('warning', _l('Product With Given Code Already Exists'));
+                    redirect(admin_url('products'));
+                }
+
+                $success = $this->products_model->update_product($data, $id);
              
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('Fiscal Year')));
+                    set_alert('success', _l('updated_successfully', _l('Product')));
                 }
-                redirect(admin_url('fiscalyear'));
+                redirect(admin_url('products'));
             }
         }
         if ($id == '') {
-            $title                            = _l('add_new', _l('Fiscal Year'));
-            // $data['auto_select_billing_type'] = $this->projects_model->get_most_used_billing_type();
-
+            $title                            = _l('add_new', _l('Product'));
             if ($this->input->get('via_estimate_id')) {
                 $this->load->model('estimates_model');
-                // $data['estimate'] = $this->estimates_model->get($this->input->get('via_estimate_id'));
             }
         } 
         else 
         {
-        
-            $data['fiscal_year']  = $this->fiscal_year_model->get_fiscal_years($id);
-            $title                   = _l('edit', _l('Fiscal Year'));
+            $data['product']  = $this->products_model->get_products($id);
+            $title                   = _l('edit', _l('Product'));
+           
         }
 
         if ($this->input->get('customer_id')) {
             $data['customer_id'] = $this->input->get('customer_id');
         }
-     
+   
         $data['settings'] = $this->projects_model->get_settings();
         $data['staff']    = $this->staff_model->get('', ['active' => 1]);
-
+        $data['product_categories']  = $this->product_categories_model->get_categories();
+      
         $data['title'] = $title;
-        $this->load->view('admin/fiscal_year/fiscal_year', $data);
+      
+        $this->load->view('admin/products/product', $data);
     }
 
  
 
-    public function delete_fiscal_year($fiscal_year_id)
+    public function delete_product($product_id)
     {
-        if (staff_can('delete', 'fiscal_year')) {
-            $fiscal_year  = $this->fiscal_year_model->get_fiscal_years($fiscal_year_id);
-            $success = $this->fiscal_year_model->delete_fiscal_year($fiscal_year_id);
+        if (staff_can('delete', 'products')) {
+            $success = $this->products_model->delete_product($product_id);
           
             if ($success) {
-                set_alert('success', _l('deleted', _l('Fiscal Year')));
+                set_alert('success', _l('deleted', _l('Product')));
                 redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
             } 
             else {
-                set_alert('warning', _l('problem_deleting', _l('Fiscal Year')));
+                set_alert('warning', _l('problem_deleting', _l('Product')));
                 // redirect(admin_url('projects/view/' . $project_id));
-                redirect(admin_url('fiscalyear'));
+                redirect(admin_url('product'));
             }
         }
     }

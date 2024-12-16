@@ -33,6 +33,18 @@ class Product_categories_model extends App_Model
     }
 
 
+    public function has_products($product_category_id)
+    {
+       
+        $this->db->where('product_category_id', $product_category_id);
+        $this->db->get(db_prefix() . 'products');
+        if ($this->db->affected_rows() > 0) {
+            return true;
+        }
+
+        return false;
+    }
+
 
 
 

@@ -132,11 +132,14 @@ class ProductCategories extends AdminController
     public function delete_category($product_category_id)
     {
         if (staff_can('delete', 'product_category')) {
-            $success1 = $this->product_categories_model->delete_category_products($product_category_id);
-         
+            $success1 = $this->product_categories_model->has_products($product_category_id);
+          
+            if($success1){
+                set_alert('warning', _l('Given Category Has Its Related Products Present. Delete Them First'));
+                redirect(admin_url('productcategories'));
+            }
             $success2 = $this->product_categories_model->delete_category($product_category_id);
-          
-          
+  
             if ($success2) {
                 set_alert('success', _l('deleted', _l('Product Category')));
                 redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);

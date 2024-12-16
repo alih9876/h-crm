@@ -1,0 +1,124 @@
+<?php
+
+use app\services\AbstractKanban;
+
+defined('BASEPATH') or exit('No direct script access allowed');
+
+class Products_model extends App_Model
+{
+    public function __construct()
+    {
+        parent::__construct();
+    }
+
+    /**
+     * Get lead
+     * @param  string $id Optional - leadid
+     * @return mixed
+     */
+ 
+
+    public function get_products($id = '', $where = [])
+    {
+        $this->db->select('*,' . db_prefix() . 'products.id,' .db_prefix() . 'products.name,' .db_prefix() . 'product_categories.name as category_name');
+        $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'products.product_category_id', 'left');
+        
+        $this->db->where($where);
+
+        if (is_numeric($id)) {
+            $this->db->where(db_prefix() . 'products.id', $id);
+            $products = $this->db->get(db_prefix() . 'products')->row();
+            return $products;
+        }
+
+        return $this->db->get(db_prefix() . 'products')->result_array();
+    }
+
+
+
+
+
+    public function is_exists($product_code)
+    {
+       
+        $member = total_rows(db_prefix() . 'products', [
+            'code' => $product_code,
+        ]);
+        if ($member > 0) {
+            return true;
+        }
+        return false;
+    }
+
+
+
+
+    public function is_exists_with_edit($product_code,$id)
+    {
+       
+        $this->db->where('code', $product_code);
+        $this->db->where('id !=', $id); // Ensures the ID is not equal to the specified value
+        $query = $this->db->get(db_prefix() . 'products');
+        
+        return $query->num_rows() > 0;
+    }
+
+
+
+
+    public function add_product($data)
+    {
+        $data1['name'] = $data['name']; 
+        $data1['code'] = $data['code']; 
+        $data1['product_category_id'] = $data['product_category_id']; 
+      
+        $this->db->insert(db_prefix() . 'products', $data1);
+        $insert_id = $this->db->insert_id();
+        if ($insert_id) {
+           
+            log_activity('New Product Added [ID: ' . $insert_id . ']');
+            hooks()->do_action('product_created', $insert_id);
+            return $insert_id;
+        }
+        return false;
+    }
+
+
+    public function update_product($data, $id)
+    {
+        $data1['name'] = $data['name']; 
+        $data1['code'] = $data['code']; 
+        $data1['product_category_id'] = $data['product_category_id']; 
+
+        $this->db->where('id', $id);
+        $this->db->update(db_prefix() . 'products', $data1);
+            $update_id = $id;
+    
+            if ($update_id) {
+                log_activity('Product Updated [ID: ' . $update_id . ']');
+                hooks()->do_action('product_updated', $update_id);
+                return $update_id;
+            }    
+        return true;
+    }
+
+
+
+    public function delete_product($product_id)
+    {
+     
+        $product = $this->get_products($product_id);
+        $this->db->where('id', $product_id);
+        $this->db->delete(db_prefix() . 'products');
+        if ($this->db->affected_rows() > 0) {
+            log_activity('Product Deleted [Product ID: ' . $product->id . ', Product Name: ' . $product->name . ']');
+
+            return true;
+        }
+
+        return false;
+    }
+
+ 
+  
+}
