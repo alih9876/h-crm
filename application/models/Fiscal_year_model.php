@@ -66,20 +66,47 @@ class Fiscal_year_model extends App_Model
 
 
 
-    public function is_exists($visit_plan_id)
-    {
-        if (!is_numeric($staff_id)) {
-            $staff_id = get_staff_user_id();
-        }
-        $member = total_rows(db_prefix() . 'visit_plans', [
-            'id' => $visit_plan_id,
-        ]);
-        if ($member > 0) {
-            return true;
-        }
+ public function is_exists($year)
+ {
+    
+     $member = total_rows(db_prefix() . 'fiscal_year', [
+         'year' => $year,
+     ]);
+     if ($member > 0) {
+         return true;
+     }
+     return false;
+ }
 
-        return false;
+
+
+
+ public function is_exists_with_edit($year,$id)
+ {
+    
+     $this->db->where('year', $year);
+     $this->db->where('id !=', $id); // Ensures the ID is not equal to the specified value
+     $query = $this->db->get(db_prefix() . 'fiscal_year');
+     
+     return $query->num_rows() > 0;
+ }
+
+
+
+
+ public function can_be_deleted()
+ {
+    
+     $query = $this->db->get(db_prefix() . 'fiscal_year');
+    if($query->num_rows() > 1){
+        return true;
     }
+    else{
+        return false; 
+    }
+ }
+
+
 
 
 
@@ -163,7 +190,6 @@ class Fiscal_year_model extends App_Model
 
     public function delete_fiscal_year($fiscal_year_id)
     {
-        hooks()->do_action('before_fiscal_year_deleted', $fiscal_year_id);
 
         $fiscal_year = $this->get_fiscal_years($fiscal_year_id);
 

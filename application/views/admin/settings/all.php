@@ -241,6 +241,12 @@ $(function() {
         }
     });
 
+
+    appValidateForm($('form'), {
+        current_fiscal_year_id: 'required',
+    });
+
+
     $('.test_email').on('click', function() {
         var email = $('input[name="test_email"]').val();
         if (email != '') {

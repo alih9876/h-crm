@@ -78,6 +78,13 @@ class FiscalYear extends AdminController
                     access_denied('FiscalYear');
                 }
 
+                $year = $data['year'];
+                $isExists = $this->fiscal_year_model->is_exists($year);
+                if($isExists){
+                    set_alert('warning', _l('Fiscal Year Already Exists'));
+                    redirect(admin_url('fiscalyear'));
+                }
+
                 $id = $this->fiscal_year_model->add_fiscal_year($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Fiscal Year')));
@@ -90,6 +97,14 @@ class FiscalYear extends AdminController
                     access_denied('FiscalYear');
                 }
             
+
+                $year = $data['year'];
+                $isExists = $this->fiscal_year_model->is_exists_with_edit($year,$id);
+                if($isExists){
+                    set_alert('warning', _l('Fiscal Year Already Exists'));
+                    redirect(admin_url('fiscalyear'));
+                }
+
                 $success = $this->fiscal_year_model->update_fiscal_year($data, $id);
              
                 if ($success) {
@@ -130,12 +145,18 @@ class FiscalYear extends AdminController
     public function delete_fiscal_year($fiscal_year_id)
     {
         if (staff_can('delete', 'fiscal_year')) {
-            $fiscal_year  = $this->fiscal_year_model->get_fiscal_years($fiscal_year_id);
+            $can_be_deleted  = $this->fiscal_year_model->can_be_deleted($fiscal_year_id);
+            if(!$can_be_deleted){
+                set_alert('warning', _l('Last Fiscal Year Can Not Be Deleted'));
+                redirect(admin_url('fiscalyear'));
+            }
+         
             $success = $this->fiscal_year_model->delete_fiscal_year($fiscal_year_id);
           
             if ($success) {
                 set_alert('success', _l('deleted', _l('Fiscal Year')));
-                redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                redirect(admin_url('fiscalyear'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Fiscal Year')));
