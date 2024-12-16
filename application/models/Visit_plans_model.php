@@ -16,7 +16,7 @@ class Visit_plans_model extends App_Model
      * @param  string $id Optional - leadid
      * @return mixed
      */
-    public function get_plans($id = '', $where = [])
+    public function get_plans($id = '', $where = [],$current_year_id = null)
     {
         $this->db->select('*,' . db_prefix() . 'visit_plans.month, ' . db_prefix() . 'visit_plans.id,' . db_prefix() . 'clients.company as customer_name,' . db_prefix() . 'departments.name as sector_name,' . db_prefix() . 'leads.name as lead_name');
         $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'visit_plans.customer_id', 'left');
@@ -31,6 +31,8 @@ class Visit_plans_model extends App_Model
         //     return $this->db->get()->row();
         // }
 
+    
+        $this->db->where(db_prefix() . 'visit_plans.fiscal_year_id', $current_year_id);
         if (is_numeric($id)) {
             $this->db->where(db_prefix() . 'visit_plans.id', $id);
             $visit_plan = $this->db->get(db_prefix() . 'visit_plans')->row();
@@ -112,6 +114,7 @@ class Visit_plans_model extends App_Model
         $data1['meeting_minutes'] = $data['meeting_minutes']; 
         $data1['visit_type'] = $data['visit_type']; 
         $data1['lead_id'] = (int)$data['lead_id']; 
+        $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
         
         $this->db->insert(db_prefix() . 'visit_plans', $data1);
         $insert_id = $this->db->insert_id();

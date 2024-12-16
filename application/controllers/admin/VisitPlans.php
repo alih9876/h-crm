@@ -50,7 +50,9 @@ class VisitPlans extends AdminController
         $data['summary']  = get_leads_summary();
         // $data['statuses'] = $this->leads_model->get_status();
         // $data['sources']  = $this->leads_model->get_source();
-        $data['visit_plans']  = $this->visit_plans_model->get_plans();
+        $current_year_id = get_current_fiscal_year_id();
+      
+        $data['visit_plans']  = $this->visit_plans_model->get_plans('',[],$current_year_id);
         // print_r($data['visit_plans']);
         // exit;
         $data['title']    = _l('Visit Plans');
@@ -106,6 +108,8 @@ class VisitPlans extends AdminController
                     set_alert('warning', _l('Please Select At Least One Visit Member'));
                     redirect(admin_url('visitplans/visitplan'));
                 }
+                $current_year_id = get_current_fiscal_year_id();
+                $data['fiscal_year_id'] = $current_year_id;
                 $id = $this->visit_plans_model->add_visit($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Visit Plan')));

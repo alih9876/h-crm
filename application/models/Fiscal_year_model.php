@@ -33,9 +33,11 @@ class Fiscal_year_model extends App_Model
     }
 
  public function get_fiscal_year_id(){
+ 
     $this->db->select(db_prefix() . 'fiscal_year.id');
     $this->db->where(db_prefix() . 'fiscal_year.status', 1);
     $fiscal_year = $this->db->get(db_prefix() . 'fiscal_year')->row();
+   
     if($fiscal_year){
         return $fiscal_year->id;
     }

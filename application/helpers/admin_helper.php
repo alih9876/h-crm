@@ -32,6 +32,9 @@ function app_admin_footer()
 function init_head($aside = true)
 {
     $CI = &get_instance();
+
+
+ 
     $CI->load->view('admin/includes/head',['current_fiscal_year'=> $CI->fiscal_year_model->get_fiscal_year()]);
     $CI->load->view('admin/includes/header', ['startedTimers' => $CI->misc_model->get_staff_started_timers()]);
     $CI->load->view('admin/includes/setup_menu');

@@ -211,6 +211,7 @@ $autoload['language'] = ['english'];
 */
 $autoload['model'] = [
     'misc_model',
+    'fiscal_year_model',
     'roles_model',
     'clients_model',
     'tasks_model',
