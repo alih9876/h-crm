@@ -52,9 +52,11 @@
                                                             <?php echo e($key+1); ?>
                                                         </td>
                                                     <td>
-                                                        <a href="<?php echo admin_url(); ?>fiscalyear/view/<?php echo e($fiscal_year['id']); ?>">
+                                                    
+                                                            <span>
                                                             <?php echo e($fiscal_year['year']); ?>
-                                                        </a>
+                                                            </span>
+                                                     
                                                             <div class="row-options">
                                                              
                                                                 <?php if (staff_can('edit',  'fiscal_year')) { ?>
@@ -98,6 +100,7 @@
                                               <?php   
                                               }?>
                                             </tbody>
+                                            </table>
                                         </div>
                                     </div>
                                 </div>

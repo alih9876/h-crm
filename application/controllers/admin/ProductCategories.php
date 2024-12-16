@@ -1,0 +1,153 @@
+<?php
+
+use app\services\imap\Imap;
+use app\services\LeadProfileBadges;
+use app\services\leads\LeadsKanban;
+use app\services\imap\ConnectionErrorException;
+use Ddeboer\Imap\Exception\MailboxDoesNotExistException;
+
+header('Content-Type: text/html; charset=utf-8');
+defined('BASEPATH') or exit('No direct script access allowed');
+
+class ProductCategories extends AdminController
+{
+    public function __construct()
+    {
+        parent::__construct();
+        $this->load->model('product_categories_model');
+        $this->load->helper('date');
+    }
+
+    public function index($id = '')
+    {
+     
+     
+        // $current_year_id = get_current_fiscal_year_id();
+        // $current_year = get_current_fiscal_year();
+     
+        close_setup_menu();
+
+        if (!is_staff_member()) {
+            access_denied('ProductCategories');
+        }
+
+        $data['switch_kanban'] = true;
+        if ($this->session->userdata('leads_kanban_view') == 'true') {
+            $data['switch_kanban'] = false;
+            $data['bodyclass']     = 'kan-ban-body';
+        }
+        $data['staff'] = $this->staff_model->get('', ['active' => 1]);
+        if (is_gdpr() && get_option('gdpr_enable_consent_for_leads') == '1') {
+            $this->load->model('gdpr_model');
+            $data['consent_purposes'] = $this->gdpr_model->get_consent_purposes();
+        }
+        $data['summary']  = get_leads_summary();
+        $data['product_categories']  = $this->product_categories_model->get_categories();
+        $data['title']    = _l('Product Categories');
+        $data['table'] = App_table::find('product_categories');
+        // in case accesed the url leads/index/ directly with id - used in search
+        $data['product_category_id']   = $id;
+        $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
+            $this->session->userdata('leads_kanban_view') == 'true';
+        
+        $this->load->view('admin/product_categories/manage_categories', $data);
+    }
+
+    public function table()
+    {
+        if (!is_staff_member()) {
+            ajax_access_denied();
+        }
+        App_table::find('product_categories')->output();
+    }
+
+    public function productcategory($id = '')
+    {
+        if (staff_cant('edit', 'product_categories') && staff_cant('create', 'product_categories')) {
+            access_denied('ProductCategories');
+        }
+
+      
+
+        if ($this->input->post()) {
+            $data                = $this->input->post();
+            if ($id == '') {    // CREATE CASE
+             
+                if (staff_cant('create', 'product_categories')) {
+                    access_denied('ProductCategories');
+                }
+
+                // $category_name = $data['name'];
+                // $isExists = $this->product_categories_model->is_exists($category_name);
+                // if($isExists){
+                //     set_alert('warning', _l('Category With Given Name Already Exists'));
+                //     redirect(admin_url('productcategories'));
+                // }
+            
+                $id = $this->product_categories_model->add_category($data);
+                if ($id) {
+                    set_alert('success', _l('added_successfully', _l('Product Category')));
+                    redirect(admin_url('productcategories'));
+                }
+            } 
+            else {      // EDIT CASE
+              
+                if (staff_cant('edit', 'product_categories')) {
+                    access_denied('ProductCategories');
+                }
+            
+                $success = $this->product_categories_model->update_category($data, $id);
+             
+                if ($success) {
+                    set_alert('success', _l('updated_successfully', _l('Product Category')));
+                }
+                redirect(admin_url('productcategories'));
+            }
+        }
+        if ($id == '') {
+            $title                            = _l('add_new', _l('Product Category'));
+            if ($this->input->get('via_estimate_id')) {
+                $this->load->model('estimates_model');
+            }
+        } 
+        else 
+        {
+            $data['product_category']  = $this->product_categories_model->get_categories($id);
+            $title                   = _l('edit', _l('Product Category'));
+        }
+
+        if ($this->input->get('customer_id')) {
+            $data['customer_id'] = $this->input->get('customer_id');
+        }
+     
+        $data['settings'] = $this->projects_model->get_settings();
+        $data['staff']    = $this->staff_model->get('', ['active' => 1]);
+
+        $data['title'] = $title;
+        $this->load->view('admin/product_categories/product_category', $data);
+    }
+
+ 
+
+    public function delete_category($product_category_id)
+    {
+        if (staff_can('delete', 'product_category')) {
+            $success1 = $this->product_categories_model->delete_category_products($product_category_id);
+         
+            $success2 = $this->product_categories_model->delete_category($product_category_id);
+          
+          
+            if ($success2) {
+                set_alert('success', _l('deleted', _l('Product Category')));
+                redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+            } 
+            else {
+                set_alert('warning', _l('problem_deleting', _l('Product Category')));
+                redirect(admin_url('productcategories'));
+            }
+        }
+    }
+
+
+ 
+}
