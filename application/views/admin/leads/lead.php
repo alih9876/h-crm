@@ -196,8 +196,10 @@ if (isset($lead)) {
                     <?php } ?>
                 </div>
                 <?php } ?>
+         
                 <div role="tabpanel" class="tab-pane" id="lead_activity">
                     <div>
+                
                         <div class="activity-feed">
                             <?php foreach ($activity_log as $log) { ?>
                             <div class="feed-item">
@@ -335,6 +337,8 @@ if (isset($lead)) {
                     </div>
                     <button type="submit"
                         class="btn btn-primary pull-right"><?php echo _l('lead_add_edit_add_note'); ?></button>
+
+
                     <?php echo form_close(); ?>
                     <div class="clearfix"></div>
                     <hr />

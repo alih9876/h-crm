@@ -226,10 +226,35 @@
                             }
                         ?>
                     </dd>
+
                     <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
-                        <?php echo _l('lead_add_edit_source'); ?></dt>
+                        <?php echo _l('lead_add_edit_source'); ?>
+                    </dt>
                     <dd class="tw-text-neutral-900 tw-mt-1 mbot15">
-                        <?php echo(isset($lead) && $lead->source_name != '' ? e($lead->source_name) : '-') ?></dd>
+                        <?php echo(isset($lead) && $lead->source_name != '' ? e($lead->source_name) : '-') ?>
+                    </dd>
+
+
+                    <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
+                        <?php echo _l('Segment'); ?>
+                    </dt>
+                    <dd class="tw-text-neutral-900 tw-mt-1 mbot15">
+                        <?php echo(isset($lead) && $lead->segment != '' ? e($lead->segment) : '-') ?>
+                    </dd>
+
+
+
+
+                    <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
+                        <?php echo _l('Sector'); ?>
+                    </dt>
+                    <dd class="tw-text-neutral-900 tw-mt-1 mbot15">
+                        <?php echo(isset($lead) && $lead->sector_name != '' ? e($lead->sector_name) : '-') ?>
+                    </dd>
+
+
+
+
                     <?php if (!is_language_disabled()) { ?>
                     <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
                         <?php echo _l('localization_default_language'); ?>
@@ -318,6 +343,19 @@
                         <?php echo process_text_content_for_display((isset($lead) && $lead->description != '' ? $lead->description : '-')); ?></dd>
                 </dl>
             </div>
+
+
+
+            <div class="col-md-12">
+                <dl>
+                    <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
+                        <?php echo _l('Remarks'); ?></dt>
+                    <dd class="tw-text-neutral-900 tw-mt-1">
+                        <?php echo process_text_content_for_display((isset($lead) && $lead->remarks != '' ? $lead->remarks : '-')); ?></dd>
+                </dl>
+            </div>
+
+
         </div>
         <div class="clearfix"></div>
         <div class="lead-edit<?php if (isset($lead)) {
@@ -340,6 +378,70 @@
                     echo render_leads_source_select($sources, $selected, 'lead_add_edit_source');
                 ?>
             </div>
+
+            <div class="col-md-4">
+                <div class="form-group">
+                                <label for="department_id"
+                                        ><?php echo _l('Sector'); ?></label>
+                                <select id="department_id" name="department_id" data-live-search="true" data-width="100%"
+                                            class="selectpicker"
+                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            <?php $selected = (isset($lead) ? $lead->department_id : '');
+                                             ?>
+
+                                             <?php 
+                                            foreach ($departments as $key => $dept) { ?>
+                                                <option value="<?php echo $dept['departmentid'] ?>"
+                                    <?php if ($selected == $dept['departmentid']) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo $dept['name'] ?></option>
+                                        <?php  }  ?>
+                                </select>
+                </div>
+            </div>
+
+
+
+            <div class="col-md-4">
+                <div class="form-group">
+                                <label for="segment"
+                                        ><?php echo _l('Segment'); ?></label>
+                                <select id="segment" name="segment" data-live-search="true" data-width="100%"
+                                            class="selectpicker"
+                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            <?php $selected = (isset($lead) ? $lead->segment : ''); ?>
+                                <option value="<?php echo e('Commercial'); ?>" <?php if ($selected == 'Commercial') {
+                                    echo 'selected';
+                                } ?>>
+                                <?php echo e("Commercial"); ?>
+                                </option>
+
+
+
+                                <option value="<?php echo e('Govt'); ?>" <?php if ($selected == 'Govt') {
+                                    echo 'selected';
+                                } ?>>
+                                <?php echo e("Govt"); ?>
+                                </option>
+
+
+
+
+                                <option value="<?php echo e('Defense'); ?>" <?php if ($selected == 'Defense') {
+                                    echo 'selected';
+                                } ?>>
+                                <?php echo e("Defense"); ?>
+                                </option>
+
+
+
+                                </select>
+                </div>
+            </div>
+
+
+            
             <div class="col-md-4">
                 <?php
                $assigned_attrs = [];
@@ -451,6 +553,11 @@
             <div class="col-md-12">
                 <?php $value = (isset($lead) ? $lead->description : ''); ?>
                 <?php echo render_textarea('description', 'lead_description', $value); ?>
+
+                <?php $value = (isset($lead) ? $lead->remarks : ''); ?>
+                <?php echo render_textarea('remarks', 'Remarks', $value); ?>
+
+
                 <div class="row">
                     <div class="col-md-12">
                         <?php if (!isset($lead)) { ?>

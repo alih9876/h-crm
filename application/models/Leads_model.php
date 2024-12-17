@@ -16,13 +16,16 @@ class Leads_model extends App_Model
      * @param  string $id Optional - leadid
      * @return mixed
      */
-    public function get($id = '', $where = [])
+    public function get($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'leads.name, ' . db_prefix() . 'leads.id,' . db_prefix() . 'leads_status.name as status_name,' . db_prefix() . 'leads_sources.name as source_name');
+        $this->db->select('*,' . db_prefix() . 'leads.name, ' . db_prefix() . 'leads.id,' . db_prefix() . 'leads_status.name as status_name,' . db_prefix() . 'leads_sources.name as source_name,' . db_prefix() . 'departments.name as sector_name');
         $this->db->join(db_prefix() . 'leads_status', db_prefix() . 'leads_status.id=' . db_prefix() . 'leads.status', 'left');
         $this->db->join(db_prefix() . 'leads_sources', db_prefix() . 'leads_sources.id=' . db_prefix() . 'leads.source', 'left');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'leads.department_id', 'left');
 
         $this->db->where($where);
+
+        // $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
         if (is_numeric($id)) {
             $this->db->where(db_prefix() . 'leads.id', $id);
             $lead = $this->db->get(db_prefix() . 'leads')->row();
@@ -64,8 +67,11 @@ class Leads_model extends App_Model
      * @param mixed $data lead data
      * @return mixed false || leadid
      */
-    public function add($data)
+    public function add($data,$current_year_id = null)
     {
+        if($current_year_id != null){
+            $data['fiscal_year_id'] = $current_year_id;
+        }
         if (isset($data['custom_contact_date']) || isset($data['custom_contact_date'])) {
             if (isset($data['contacted_today'])) {
                 $data['lastcontact'] = date('Y-m-d H:i:s');

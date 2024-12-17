@@ -15,6 +15,7 @@ class Leads extends AdminController
     {
         parent::__construct();
         $this->load->model('leads_model');
+        $this->load->model('departments_model');
     }
 
     /* List all leads */
@@ -48,6 +49,20 @@ class Leads extends AdminController
         $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
             $this->session->userdata('leads_kanban_view') == 'true';
 
+            $current_year_id = get_current_fiscal_year_id();
+            if($current_year_id == null){
+                set_alert('warning', _l('Current Fiscal Year Not Set'));
+                redirect(admin_url('settings'));
+            }
+
+
+            // $leads                = $this->leads_model->get('',[],$current_year_id);
+            // $data['leads'] = $leads;
+
+            
+            $departments                = $this->departments_model->get();
+            $data['departments'] = $departments;
+
         $this->load->view('admin/leads/manage_leads', $data);
     }
 
@@ -56,7 +71,8 @@ class Leads extends AdminController
         if (!is_staff_member()) {
             ajax_access_denied();
         }
-
+        $find = App_table::find('leads');
+  
         App_table::find('leads')->output();
     }
 
@@ -82,7 +98,18 @@ class Leads extends AdminController
 
         if ($this->input->post()) {
             if ($id == '') {
-                $id      = $this->leads_model->add($this->input->post());
+                $current_year_id = get_current_fiscal_year_id();
+                if($current_year_id == null){
+                    // set_alert('warning', _l('Current Fiscal Year Not Set'));
+                    // redirect(admin_url('settings'));
+                    header('HTTP/1.0 404 Not Found');
+                    echo _l('Current Fiscal Year Not Set');
+                    die;
+                }
+                // $data['fiscal_year_id'] = $current_year_id;
+
+              
+                $id      = $this->leads_model->add($this->input->post(),$current_year_id);
                 $message = $id ? _l('added_successfully', _l('lead')) : '';
 
                 echo json_encode([
@@ -91,7 +118,8 @@ class Leads extends AdminController
                     'message'  => $message,
                     'leadView' => $id ? $this->_get_lead_data($id) : [],
                 ]);
-            } else {
+            } 
+            else {
                 $emailOriginal   = $this->db->select('email')->where('id', $id)->get(db_prefix() . 'leads')->row()->email;
                 $proposalWarning = false;
                 $message         = '';
@@ -130,6 +158,13 @@ class Leads extends AdminController
         $data['members']       = $this->staff_model->get('', ['is_not_staff' => 0, 'active' => 1]);
         $data['status_id']     = $this->input->get('status_id') ? $this->input->get('status_id') : get_option('leads_default_status');
         $data['base_currency'] = get_base_currency();
+
+        // $current_year_id = get_current_fiscal_year_id();
+        // if($current_year_id == null){
+        //     set_alert('warning', _l('Current Fiscal Year Not Set'));
+        //     redirect(admin_url('settings'));
+        // }
+        // $data['fiscal_year_id'] = $current_year_id;
 
         if (is_numeric($id)) {
             $leadWhere = (staff_can('view',  'leads') ? [] : '(assigned = ' . get_staff_user_id() . ' OR addedfrom=' . get_staff_user_id() . ' OR is_public=1)');
@@ -177,6 +212,9 @@ class Leads extends AdminController
         $data['sources']  = $this->leads_model->get_source();
 
         $data = hooks()->apply_filters('lead_view_data', $data);
+
+        $departments                = $this->departments_model->get();
+        $data['departments'] = $departments;
 
         return [
             'data'          => $this->load->view('admin/leads/lead', $data, true),
