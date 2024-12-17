@@ -193,6 +193,30 @@ function app_init_admin_sidebar_menu_items()
 
 
     if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
+            'name'     => _l('Sale Pipelines'),
+            'href'     => admin_url('salepipelines'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('sale_review_meetings', [
+            'name'     => _l('Sale Review Meetings'),
+            'href'     => admin_url('salereviewmeetings'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+
+
+    if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
             'href'     => admin_url('visitplans'),

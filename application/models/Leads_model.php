@@ -25,7 +25,7 @@ class Leads_model extends App_Model
 
         $this->db->where($where);
 
-        // $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
+   
         if (is_numeric($id)) {
             $this->db->where(db_prefix() . 'leads.id', $id);
             $lead = $this->db->get(db_prefix() . 'leads')->row();
@@ -41,7 +41,7 @@ class Leads_model extends App_Model
 
             return $lead;
         }
-
+     // $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
         return $this->db->get(db_prefix() . 'leads')->result_array();
     }
 

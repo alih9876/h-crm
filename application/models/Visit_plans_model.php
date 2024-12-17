@@ -30,15 +30,13 @@ class Visit_plans_model extends App_Model
         //     $this->db->where(db_prefix() . 'visit_plans.id', $id);
         //     return $this->db->get()->row();
         // }
-
     
-        $this->db->where(db_prefix() . 'visit_plans.fiscal_year_id', $current_year_id);
         if (is_numeric($id)) {
             $this->db->where(db_prefix() . 'visit_plans.id', $id);
             $visit_plan = $this->db->get(db_prefix() . 'visit_plans')->row();
             return $visit_plan;
         }
-
+        $this->db->where(db_prefix() . 'visit_plans.fiscal_year_id', $current_year_id);
         return $this->db->get(db_prefix() . 'visit_plans')->result_array();
     }
 
