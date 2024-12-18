@@ -6,7 +6,7 @@
                 <div class="row">
                     <div align="center" class="col-md-12">
                         <h5 class="tw-font-semibold tw-text-base tw-mb-4">
-                            <?php echo _l('project_overview'); ?>
+                            <?php echo _l('Overview'); ?>
                         </h5>
                         <hr class="hr-panel-separator" />
                     </div>
@@ -16,191 +16,128 @@
                         <dl class="tw-grid tw-grid-cols-1 tw-gap-x-4 tw-gap-y-5 sm:tw-grid-cols-2">
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Visit No.'); ?> 
+                                    <?php echo _l('Action'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($visit_plan->visit_no); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->action); ?></dd>
                             </div>
 
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Month'); ?> 
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($visit_plan->month); ?></dd>
-                            </div>
-
-
-                            <div class="sm:tw-col-span-1 project-overview-id">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Week No.'); ?> 
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($visit_plan->week_no); ?></dd>
-                            </div>
-
-
-                            <div class="sm:tw-col-span-1 project-overview-id">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Visit Date'); ?> 
+                                    <?php echo _l('Date'); ?> 
                                 </dt>
                                 <?php
                                  
-                                    $dateTime = new DateTime($visit_plan->date);
+                                    $dateTime = new DateTime($sale_meeting->date);
                               
                                 ?>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d.m.Y')); ?></dd>
-                            </div>
-
-                            <div class="sm:tw-col-span-1 project-overview-customer">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('project_customer'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <a
-                                        href="<?php echo admin_url(); ?>clients/client/<?php echo e($visit_plan->customer_id); ?>">
-                                        <?php echo e($visit_plan->customer_name); ?>
-                                    </a>
-                                </dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
                             </div>
 
 
-                            <div class="sm:tw-col-span-1 project-overview-customer">
+                            <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Sector'); ?>
+                                    <?php echo _l('Officer Concerned'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e($visit_plan->sector_name); ?>
-                                  
-                                </dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->member_first_name.' '.$sale_meeting->member_last_name); ?></dd>
                             </div>
 
 
-                            <div class="sm:tw-col-span-1 project-overview-customer">
+                          
+
+                            <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Time From'); ?>
+                                    <?php echo _l('Completion Status'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->completion_status); ?></dd>
+                            </div>
+
+
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Deadline'); ?> 
+                                </dt>
                                 <?php
-                                     
-                                     $timeObject = new DateTime($visit_plan->time_from);
-                                     $timeFrom=$timeObject->format('h:i A')
-                                     ?>
-                                 <?php echo e($timeFrom); ?>
-                                  
-                                </dd>
+                                 
+                                    $dateTime = new DateTime($sale_meeting->deadline);
+                              
+                                ?>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
                             </div>
 
 
-                            <div class="sm:tw-col-span-1 project-overview-customer">
+                            <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Time To'); ?>
+                                    <?php echo _l('Revision Deadline'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
                                 <?php
-                                     
-                                     $timeObject = new DateTime($visit_plan->time_to);
-                                     $timeTo=$timeObject->format('h:i A')
-                                     ?>
-                                 <?php echo e($timeTo); ?>
-                                  
-                                </dd>
+                                 
+                                    $dateTime = new DateTime($sale_meeting->rev_deadline);
+                              
+                                ?>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
                             </div>
-
-                            <div class="sm:tw-col-span-1 project-overview-customer">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Visit Type'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php 
-                                        if($visit_plan->visit_type == '1'){
-                                            $visitType = "Follow Up";
-                                        }
-                                        else if($visit_plan->visit_type == '2'){
-                                            $visitType = "Negotiation";
-                                        }
-                                        else if($visit_plan->visit_type == '3'){
-                                            $visitType = "New";
-                                        }
-                                        else if($visit_plan->visit_type == '4'){
-                                            $visitType = "Existing";
-                                        }
-                                        else if($visit_plan->visit_type == '5'){
-                                            $visitType = "Order";
-                                        }
-                                        else if($visit_plan->visit_type == '6'){
-                                            $visitType = "Complaint";
-                                        }
-                                    ?>
-                                    <?php echo e($visitType); ?>
-                                  
-                                </dd>
-                            </div>
-
-
-                            <div class="sm:tw-col-span-1 project-overview-customer">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Visit Members'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e($visit_plan_members); ?>  
-                                </dd>
-                            </div>
-
-
-                            <?php if ($visit_plan->previous_visit_week_no) { ?>
-                            <div class="sm:tw-col-span-1 project-overview-deadline">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Previous Visit Week No.'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e(_d($visit_plan->previous_visit_week_no)); ?>
-                                </dd>
-                            </div>
-                            <?php } ?>
-
-                            <?php if ($visit_plan->previous_visit_date) { ?>
-                            <div class="sm:tw-col-span-1 project-overview-deadline">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Previous Visit Date'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                <?php
-                                 $dateTime = new DateTime($visit_plan->previous_visit_date);
-                             ?>
-                                   <?php  echo e($dateTime->format('d.m.Y')); ?>
-                                </dd>
-                            </div>
-                            <?php } ?>
-
-                            <?php if ($visit_plan->meeting_minutes) { ?>
-                            <div class="sm:tw-col-span-1 project-overview-deadline">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Meeting Minutes'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e($visit_plan->meeting_minutes); ?>
-                                </dd>
-                            </div>
-                            <?php } ?>
-
-                            <?php if ($visit_plan->lead_id) { ?>
-                                <div class="sm:tw-col-span-1 project-overview-customer">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Lead Generation'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e($visit_plan->lead_name); ?>
-                                  
-                                </dd>
-                            </div>
-                            <?php } ?>
-
 
                          
 
+
+                       
+
+                           
+
+                          
                             <div class="clearfix"></div>
                         
                         </dl>
                     </div>
                 </div>
+
+
+
+
+
+
+
+
+        <?php if(!empty($sale_meeting_updates)){ ?>
+                <div class="row">
+                    <hr class="hr-panel-separator" />
+                    <div align="center" class="col-md-12">
+                        <h5 class="tw-font-semibold tw-text-base tw-mb-4">
+                            <?php echo _l('Meeting Updates'); ?>
+                        </h5>
+                        <hr class="hr-panel-separator" />
+                    </div>
+
+
+                    <div class="col-md-12">
+                        <table class="table table-bordered table-striped tw-text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="tw-text-neutral-500"><?php echo _l('#'); ?></th>
+                                    <th class="tw-text-neutral-500"><?php echo _l('Date'); ?></th>
+                                    <th class="tw-text-neutral-500"><?php echo _l('Edit By'); ?></th>
+                                    <th class="tw-text-neutral-500"><?php echo _l('Detail'); ?></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <?php foreach ($sale_meeting_updates as $key=> $update) { ?>
+                                    <tr>
+                                        <td class="tw-text-neutral-900"><?php echo e($key+1); ?></td>
+                                        <td class="tw-text-neutral-900">
+                                            <?php
+                                                  $dateTime = new DateTime($update['meeting_update_date']);
+                                             ?>                                 
+                                            <?php  echo e($dateTime->format('d/m/Y')); ?>
+                                        </td>
+                                        <td class="tw-text-neutral-900"><?php echo e($update['member_first_name'].' '.$update['member_last_name']); ?></td>
+                                        <td class="tw-text-neutral-900"><?php echo e($update['meeting_update_detail']); ?></td>
+                                    </tr>
+                                <?php } ?>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+        <?php  } ?>
             </div>
         </div>
         <?php hooks()->do_action('admin_project_overview_end_of_project_overview_left', $project) ?>

@@ -14,6 +14,7 @@ class SalePipelines extends AdminController
     public function __construct()
     {
         parent::__construct();
+        check_current_fiscal_year_id();
         $this->load->model('sale_pipelines_model');
         $this->load->helper('date');
     }
@@ -136,7 +137,8 @@ class SalePipelines extends AdminController
           
             if ($success) {
                 set_alert('success', _l('deleted', _l('Sale Pipeline')));
-                redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                redirect(admin_url('salepipelines'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Sale Pipeline')));

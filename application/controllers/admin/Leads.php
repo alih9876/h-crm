@@ -14,6 +14,7 @@ class Leads extends AdminController
     public function __construct()
     {
         parent::__construct();
+        check_current_fiscal_year_id();
         $this->load->model('leads_model');
         $this->load->model('departments_model');
     }
@@ -55,7 +56,6 @@ class Leads extends AdminController
                 redirect(admin_url('settings'));
             }
 
-
             // $leads                = $this->leads_model->get('',[],$current_year_id);
             // $data['leads'] = $leads;
 
@@ -71,10 +71,12 @@ class Leads extends AdminController
         if (!is_staff_member()) {
             ajax_access_denied();
         }
-        $find = App_table::find('leads');
-  
         App_table::find('leads')->output();
     }
+
+
+  
+
 
     public function kanban()
     {

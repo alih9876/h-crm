@@ -14,6 +14,9 @@ class VisitPlans extends AdminController
     public function __construct()
     {
         parent::__construct();
+
+        check_current_fiscal_year_id();
+
         $this->load->model('visit_plans_model');
         $this->load->model('projects_model');
         $this->load->model('currencies_model');
@@ -312,7 +315,8 @@ class VisitPlans extends AdminController
           
             if ($success) {
                 set_alert('success', _l('deleted', _l('Visit Plan')));
-                redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                redirect(admin_url('visitplans'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Visit Plan')));

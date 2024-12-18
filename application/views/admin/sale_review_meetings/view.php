@@ -1,8 +1,7 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <?php init_head(); ?>
 <div id="wrapper">
-    <?php echo form_hidden('visit_plan_id', $visit_plan->id) ?>
-    <?php echo form_hidden('project_id', $visit_plan->id) ?>
+    <?php echo form_hidden('sale_review_meeting_id', $sale_meeting->id) ?>
     <div class="content">
         <div class="row">
             <div class="col-md-12">
@@ -10,7 +9,7 @@
                     <div class="row">
                         <div class="col-md-12 project-heading">
                             <div class="tw-flex tw-flex-wrap tw-items-center">
-                                <h3 class="hide project-name"><?php echo e('Visit Plan No.').e($visit_plan->id); ?></h3>
+                                <h3 class="project-name"><?php echo e('Sale Review Meeting No.').e($sale_meeting->id); ?></h3>
                              
                                 <div class="visible-xs">
                                     <div class="clearfix"></div>
@@ -27,17 +26,15 @@
                                         </svg>
                                     </a>
                                 </div>
-                                <?php
-                                echo '<span class="tw-ml-1 project_status tw-inline-block label project-status-' . $project->status . '" style="color:' . $project_status['color'] . ';border:1px solid ' . adjust_hex_brightness($project_status['color'], 0.4) . ';background: ' . adjust_hex_brightness($project_status['color'], 0.04) . ';">' .e("Visit Plan No. "). e($visit_plan->id) . '</span>';
-                            ?>
+                             
                             </div>
                         </div>
 
 
 
                 <div class="project-menu-panel tw-my-5">
-                    <?php hooks()->do_action('before_render_project_view', $project->id); ?>
-                    <?php $this->load->view('admin/visit_plans/visit_plan_overview'); ?>
+                 
+                    <?php $this->load->view('admin/sale_review_meetings/sale_meeting_overview'); ?>
                 </div>
 
 

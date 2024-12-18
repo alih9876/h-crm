@@ -132,6 +132,8 @@ class App_table
 
         static::$registered[$table->id] = $table;
 
+       
+
         $table->init();
     }
 
@@ -147,6 +149,7 @@ class App_table
             );
         }
 
+       
         include_once($this->ci->app->get_table_path($this->viewPath, $incompatible === false));
     }
 
@@ -162,6 +165,7 @@ class App_table
      */
     public static function find($id)
     {
+      
         return static::$registered[$id] ?? null;
     }
 

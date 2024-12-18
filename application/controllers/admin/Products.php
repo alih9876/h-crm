@@ -148,7 +148,8 @@ class Products extends AdminController
           
             if ($success) {
                 set_alert('success', _l('deleted', _l('Product')));
-                redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                redirect(admin_url('product'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Product')));

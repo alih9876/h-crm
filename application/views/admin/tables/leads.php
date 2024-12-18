@@ -4,8 +4,10 @@ defined('BASEPATH') or exit('No direct script access allowed');
 
 $this->ci->load->model('gdpr_model');
 $this->ci->load->model('leads_model');
+$this->ci->load->model('fiscal_year_model');
 $this->ci->load->model('staff_model');
 $statuses = $this->ci->leads_model->get_status();
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 if (is_gdpr() && get_option('gdpr_enable_consent_for_leads') == '1') {
     $consent_purposes = $this->ci->gdpr_model->get_consent_purposes();
@@ -75,7 +77,7 @@ if (isset($consent_purposes)) {
 }
 
 return App_table::find('leads')
-    ->outputUsing(function ($params) use ($statuses) {
+    ->outputUsing(function ($params) use ($statuses,$fiscal_year_id) {
         extract($params);
 
         $lockAfterConvert      = get_option('lead_lock_after_convert_to_customer');
@@ -127,7 +129,11 @@ return App_table::find('leads')
         }
 
         if (staff_cant('view', 'leads')) {
-            array_push($where, 'AND (assigned =' . get_staff_user_id() . ' OR addedfrom = ' . get_staff_user_id() . ' OR is_public = 1)');
+            array_push($where, 'AND (assigned =' . get_staff_user_id() . ' OR addedfrom = ' . get_staff_user_id() . ' OR is_public = 1)
+                                AND (fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         $aColumns = hooks()->apply_filters('leads_table_sql_columns', $aColumns);
@@ -149,6 +155,7 @@ return App_table::find('leads')
             'zip',
         ]);
 
+     
         $result = data_tables_init($aColumns, $sIndexColumn, $sTable, $join, $where, $additionalColumns);
 
         $output  = $result['output'];

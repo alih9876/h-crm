@@ -33,21 +33,21 @@ class Sale_review_meetings_model extends App_Model
     }
 
 
-    public function get_plan_members($id = '', $where = [])
+    public function get_meeting_updates($id = '', $where = [])
     {
-        $this->db->select(db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
-        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'visit_plan_attendees.staff_id', 'left');
+        $this->db->select(db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name,' . db_prefix() . 'sale_review_meeting_updates.date as meeting_update_date,' . db_prefix() . 'sale_review_meeting_updates.update_detail as meeting_update_detail');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meeting_updates.edit_by', 'left');
 
         $this->db->where($where);
      
 
         if (is_numeric($id)) {
-            $this->db->where(db_prefix() . 'visit_plan_attendees.visit_plan_id', $id);
-            $visit_plans = $this->db->get(db_prefix() . 'visit_plan_attendees')->result_array();
+            $this->db->where(db_prefix() . 'sale_review_meeting_updates.sale_review_meeting_id', $id);
+            $visit_plans = $this->db->get(db_prefix() . 'sale_review_meeting_updates')->result_array();
             return $visit_plans;
         }
 
-        return $this->db->get(db_prefix() . 'visit_plan_attendees')->result_array();
+        return $this->db->get(db_prefix() . 'sale_review_meeting_updates')->result_array();
     }
 
 
@@ -61,18 +61,14 @@ class Sale_review_meetings_model extends App_Model
     }
 
 
-    public function is_exists($visit_plan_id)
+    public function is_exists($sale_meeting_id)
     {
-        if (!is_numeric($staff_id)) {
-            $staff_id = get_staff_user_id();
-        }
-        $member = total_rows(db_prefix() . 'visit_plans', [
-            'id' => $visit_plan_id,
+        $member = total_rows(db_prefix() . 'sale_review_meetings', [
+            'id' => $sale_meeting_id,
         ]);
         if ($member > 0) {
             return true;
         }
-
         return false;
     }
 

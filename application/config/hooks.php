@@ -79,6 +79,17 @@ $hook['pre_controller_constructor'][] = [
     'filepath' => 'hooks',
 ];
 
+
+
+// $hook['post_controller_constructor'][] = array(
+//     'class'    => '',
+//     'function' => 'check_current_fiscal_year_id',
+//     'filename' => 'fiscal_year_helper.php',
+//     'filepath' => 'helpers',
+// );
+
+
+
 $hook['post_controller'] = function () {
     $ci = get_instance();
 
