@@ -30,10 +30,12 @@ class Authentication extends App_Controller
 
     public function admin()
     {
+        
         if (is_staff_logged_in()) {
             redirect(admin_url());
         }
 
+      
         $this->form_validation->set_rules('password', _l('admin_auth_login_password'), 'required');
         $this->form_validation->set_rules('email', _l('admin_auth_login_email'), 'trim|required|valid_email');
         if (show_recaptcha()) {

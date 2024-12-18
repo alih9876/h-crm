@@ -88,7 +88,8 @@ class Authentication_model extends App_Model
                         $user_data['tfa_remember'] = true;
                     }
                 }
-            } else {
+            } 
+            else {
                 hooks()->do_action('before_client_login', [
                     'email'           => $email,
                     'userid'          => $user->userid,

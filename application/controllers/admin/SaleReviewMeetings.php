@@ -14,6 +14,7 @@ class SaleReviewMeetings extends AdminController
     public function __construct()
     {
         parent::__construct();
+        $this->load->library('session'); // Ensure the session library is loaded
         $this->load->model('sale_review_meetings_model');
         $this->load->model('projects_model');
         $this->load->model('currencies_model');
@@ -102,21 +103,21 @@ class SaleReviewMeetings extends AdminController
             } 
             else {      // EDIT CASE
               
-                if (staff_cant('edit', 'visit_plans')) {
-                    access_denied('VisitPlans');
+                if (staff_cant('edit', 'sale_review_meetings')) {
+                    access_denied('SaleReviewMeetings');
                 }
             
-                if(!isset($data['members_visited'])){
-                    set_alert('warning', _l('Please Select At Least One Visit Member'));
-                    redirect(admin_url('visitplans/visitplan/'.$id));
-                }
-                $success = $this->visit_plans_model->update_visit($data, $id);
+                // if(!isset($data['members_visited'])){
+                //     set_alert('warning', _l('Please Select At Least One Visit Member'));
+                //     redirect(admin_url('visitplans/visitplan/'.$id));
+                // }
+                $success = $this->sale_review_meetings_model->update_sale_review_meeting($data, $id);
              
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('Visit Plan')));
+                    set_alert('success', _l('updated_successfully', _l('Sale Review Meeting')));
                 }
                 // redirect(admin_url('visitplans/view/' . $id));
-                redirect(admin_url('visitplans'));
+                redirect(admin_url('salereviewmeetings'));
             }
         }
         if ($id == '') {
@@ -143,6 +144,50 @@ class SaleReviewMeetings extends AdminController
         $data['title'] = $title;
         $this->load->view('admin/sale_review_meetings/sale_meeting', $data);
     }
+
+
+
+
+    public function sale_review_meeting_update($id = '')
+    {
+        if (staff_cant('edit', 'sale_review_meeting_updates') && staff_cant('create', 'sale_review_meeting_updates')) {
+            access_denied('SaleReviewMeetings');
+        }
+
+     
+        if ($this->input->post()) {
+            $data                = $this->input->post();
+            if ($this->session->userdata('staff_logged_in')) {
+                $user_id = $this->session->userdata('staff_user_id');
+                $user_type = 'staff';
+            } 
+          
+            elseif ($this->session->userdata('client_logged_in')) {
+                $user_id = $this->session->userdata('client_user_id');
+                $user_type = 'contact';
+            } 
+            else {
+                $user_id = null;
+                $user_type = null;
+            }
+         
+                if (staff_cant('create', 'sale_review_meeting_updates')) {
+                    access_denied('SaleReviewMeetings');
+                }
+                $data['edit_by'] = $user_id;
+                $data['edit_by_type'] = $user_type;
+            
+                $id = $this->sale_review_meetings_model->add_sale_review_meeting_update($data);
+                if ($id) {
+                    set_alert('success', _l('added_successfully', _l('Sale Review Meeting Update')));
+                    redirect(admin_url('salereviewmeetings'));
+                }
+          
+        }
+     
+    }
+
+
 
     public function view($id)
     {

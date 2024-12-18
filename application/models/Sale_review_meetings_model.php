@@ -124,55 +124,70 @@ class Sale_review_meetings_model extends App_Model
     }
 
 
-    public function update_visit($data, $id)
+
+    public function update_sale_review_meeting($data,$id)
     {
-        $visit_date = $data['visit_date'];
-        $dateTime = new DateTime($visit_date);
+      
+      
+        $data1['action'] = $data['action']; 
+        $date = $data['date'];
+        $dateTime = new DateTime($date);
+        $data1['date'] = $dateTime->format('Y-m-d');
+        $data1['staff_id'] = (int)$data['staff_id']; 
 
-        $data1['month'] = $dateTime->format('F'); // Full month name
-        $data1['week_no'] = $dateTime->format('W'); 
-        $data1['date'] = $data['visit_date']; 
-        $data1['customer_id'] = (int)$data['clientid']; 
-        $data1['department_id'] = (int)$data['department_id']; 
-        $data1['visit_no'] = $data['visit_no']; 
-        if(isset($data['prev_visit_date']) && $data['prev_visit_date'] != ''){
-            $dateTime = new DateTime($data['prev_visit_date']);
-            $data1['previous_visit_week_no'] = $dateTime->format('W'); 
-            $data1['previous_visit_date'] = $data['prev_visit_date']; 
+        if($data['deadline']){
+            $deadline = $data['deadline'];
+            $dateTimeDeadLine = new DateTime($deadline);
+            $data1['deadline'] = $dateTimeDeadLine->format('Y-m-d');
         }
-        $data1['time_from'] = $data['time_from']; 
-        $data1['time_to'] = $data['time_to']; 
-        $data1['meeting_minutes'] = $data['meeting_minutes']; 
-        $data1['visit_type'] = $data['visit_type']; 
-        $data1['lead_id'] = (int)$data['lead_id']; 
-        
+     
+        $data1['completion_status'] = $data['completion_status']; 
+
+        if($data['rev_deadline']){
+            $rev_deadline = $data['rev_deadline'];
+            $dateTimeRevDeadLine = new DateTime($rev_deadline);
+            $data1['rev_deadline'] = $dateTimeRevDeadLine->format('Y-m-d');
+        }
+      
+     
+  
+
         $this->db->where('id', $id);
-        $this->db->update(db_prefix() . 'visit_plans', $data1);
-
-            $update_id = $id;
+        $this->db->update(db_prefix() . 'sale_review_meetings', $data1);
+        $update_id = $id;
+      
+        if ($update_id) {
+            log_activity('New Sale Review Meeting Updated [ID: ' . $update_id . ']');
+            hooks()->do_action('sale_review_meeting_updated', $update_id);
          
-            if ($update_id) {
-                log_activity('Visit Plan Updated [ID: ' . $update_id . ']');
-                $this->log_visit_plan_activity($update_id, 'visit_plan_activity_updated');
-                // hooks()->do_action('lead_created', $insert_id);
-                hooks()->do_action('visit_plan_updated', $update_id);
-                if(isset($data['members_visited']) && !empty($data['members_visited'])){
-                    $this->db->where('visit_plan_id', $update_id);
-                    $this->db->delete(db_prefix() . 'visit_plan_attendees');
-
-                    foreach ($data['members_visited'] as $key => $staff_id) {
-                        $data2['visit_plan_id'] = $update_id; 
-                        $data2['staff_id'] = (int)$staff_id;
-                        $this->db->insert(db_prefix() . 'visit_plan_attendees', $data2); 
-                    }
-                }
-                return $update_id;
-            }
-        
-        return true;
+            return $update_id;
+        }
+       
+        return false;
     }
 
 
+
+
+
+    public function add_sale_review_meeting_update($data)
+    {
+      
+        $this->db->insert(db_prefix() . 'sale_review_meeting_updates', $data);
+        $insert_id = $this->db->insert_id();
+      
+        if ($insert_id) {
+            log_activity('New Sale Review Meeting Update Added [ID: ' . $insert_id . ']');
+            hooks()->do_action('sale_review_meeting_update_created', $insert_id);
+         
+            return $insert_id;
+        }
+       
+        return false;
+    }
+
+
+  
 
     public function delete_sale_review_meeting($sale_meeting_id)
     {
