@@ -300,6 +300,12 @@
 <script>
 var openLeadID = '<?php echo e($leadid); ?>';
 $(function() {
+
+    appValidateForm($('#lead_form'), {
+        product_id: 'required',
+     
+    });
+    
     leads_kanban();
     $('#leads_bulk_mark_lost').on('change', function() {
         $('#move_to_status_leads_bulk').prop('disabled', $(this).prop('checked') == true);

@@ -18,10 +18,11 @@ class Leads_model extends App_Model
      */
     public function get($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'leads.name, ' . db_prefix() . 'leads.id,' . db_prefix() . 'leads_status.name as status_name,' . db_prefix() . 'leads_sources.name as source_name,' . db_prefix() . 'departments.name as sector_name');
+        $this->db->select('*,' . db_prefix() . 'leads.name, ' . db_prefix() . 'leads.id,' . db_prefix() . 'leads_status.name as status_name,' . db_prefix() . 'leads_sources.name as source_name,' . db_prefix() . 'departments.name as sector_name,' . db_prefix() . 'products.name as product_name');
         $this->db->join(db_prefix() . 'leads_status', db_prefix() . 'leads_status.id=' . db_prefix() . 'leads.status', 'left');
         $this->db->join(db_prefix() . 'leads_sources', db_prefix() . 'leads_sources.id=' . db_prefix() . 'leads.source', 'left');
         $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'leads.department_id', 'left');
+        $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'leads.product_id', 'left');
 
         $this->db->where($where);
 
@@ -62,16 +63,48 @@ class Leads_model extends App_Model
         return $this->db->get('leads')->row();
     }
 
+
+    public function get_next_sequence_no()
+    {
+        // Retrieve the maximum sequence_no from the leads table
+        $this->db->select_max('sequence_no');
+        $query = $this->db->get('leads');
+        $row = $query->row();
+        if (isset($row->sequence_no)) {
+            $max_sequence = (int) $row->sequence_no;
+            $next_sequence = $max_sequence + 1;
+        } else {
+            // If table is empty, start with 1
+            $next_sequence = 1;
+        }
+
+        // Format the sequence number as a three-digit string with leading zeros
+        $formatted_sequence = str_pad($next_sequence, 3, '0', STR_PAD_LEFT);
+
+        return $formatted_sequence;
+    }
+
+
+
+
     /**
      * Add new lead to database
      * @param mixed $data lead data
      * @return mixed false || leadid
      */
-    public function add($data,$current_year_id = null)
+    public function add($data,$current_year_id = null,$lead_no = null, $sequence_no = null)
     {
         if($current_year_id != null){
             $data['fiscal_year_id'] = $current_year_id;
         }
+        if($lead_no != null){
+            $data['lead_no'] = $lead_no;
+        }
+        if($sequence_no != null){
+            $data['sequence_no'] = $sequence_no;
+        }
+     
+      
         if (isset($data['custom_contact_date']) || isset($data['custom_contact_date'])) {
             if (isset($data['contacted_today'])) {
                 $data['lastcontact'] = date('Y-m-d H:i:s');

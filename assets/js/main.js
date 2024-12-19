@@ -4828,9 +4828,13 @@ function init_lead(id, isEdit) {
 
 // Lead form validation
 function validate_lead_form() {
+
   var validationObject = {
     name: "required",
     source: "required",
+
+    product_id: "required",
+
     status: {
       required: {
         depends: function (element) {

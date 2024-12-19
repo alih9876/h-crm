@@ -11,7 +11,8 @@
     } else {
         $name = _l('lead');
     }
-    echo '#' . $lead->id . ' - ' . $name;
+    // echo '#' . $lead->id . ' - ' . $name;
+    echo '#' . $lead->lead_no . ' - ' . $name;
 } else {
     echo _l('add_new', _l('lead_lowercase'));
 }

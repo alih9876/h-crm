@@ -16,6 +16,7 @@ class Leads extends AdminController
         parent::__construct();
         check_current_fiscal_year_id();
         $this->load->model('leads_model');
+        $this->load->model('products_model');
         $this->load->model('departments_model');
     }
 
@@ -62,6 +63,8 @@ class Leads extends AdminController
             
             $departments                = $this->departments_model->get();
             $data['departments'] = $departments;
+            $products                = $this->products_model->get_products();
+            $data['products'] = $products;
 
         $this->load->view('admin/leads/manage_leads', $data);
     }
@@ -110,8 +113,25 @@ class Leads extends AdminController
                 }
                 // $data['fiscal_year_id'] = $current_year_id;
 
+                $product_id = $this->input->post()['product_id'];
+                if($product_id){
+                    $current_year = get_current_fiscal_year();
+                    $getProduct =$this->products_model->get_products($product_id);
+                    $productCode = $getProduct->code;
+                    // Get the next sequence number
+                    $next_sequence_no = $this->leads_model->get_next_sequence_no();
+                    $lead_no = $productCode.$current_year.$next_sequence_no;
+                }
+                else{
+                    header('HTTP/1.0 404 Not Found');
+                    echo _l('Product Is Required');
+                    die;
+                }
               
-                $id      = $this->leads_model->add($this->input->post(),$current_year_id);
+                $this->input->post()['lead_no'] = $lead_no;
+                $this->input->post()['sequence_no'] = $next_sequence_no;
+            
+                $id      = $this->leads_model->add($this->input->post(),$current_year_id,$lead_no,$next_sequence_no);
                 $message = $id ? _l('added_successfully', _l('lead')) : '';
 
                 echo json_encode([
@@ -217,6 +237,9 @@ class Leads extends AdminController
 
         $departments                = $this->departments_model->get();
         $data['departments'] = $departments;
+
+        $products                = $this->products_model->get_products();
+        $data['products'] = $products;
 
         return [
             'data'          => $this->load->view('admin/leads/lead', $data, true),

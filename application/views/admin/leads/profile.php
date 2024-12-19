@@ -254,6 +254,16 @@
 
 
 
+                    <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
+                        <?php echo _l('Product'); ?>
+                    </dt>
+                    <dd class="tw-text-neutral-900 tw-mt-1 mbot15">
+                        <?php echo(isset($lead) && $lead->product_name != '' ? e($lead->product_name) : '-') ?>
+                    </dd>
+
+
+
+
 
                     <?php if (!is_language_disabled()) { ?>
                     <dt class="lead-field-heading tw-font-medium tw-text-neutral-500">
@@ -379,6 +389,32 @@
                 ?>
             </div>
 
+
+
+            <div class="col-md-4">
+                <div class="form-group">
+                                <label for="product_id"
+                                        ><?php echo _l('Product'); ?></label>
+                                <select required id="product_id" name="product_id" data-live-search="true" data-width="100%"
+                                            class="selectpicker"
+                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            <?php $selected = (isset($lead) ? $lead->product_id : '');
+                                             ?>
+
+                                             <?php 
+                                            foreach ($products as $key => $prod) { ?>
+                                                <option value="<?php echo $prod['id'] ?>"
+                                    <?php if ($selected == $prod['id']) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo $prod['name'] ?></option>
+                                        <?php  }  ?>
+                                </select>
+                </div>
+            </div>
+
+
+
             <div class="col-md-4">
                 <div class="form-group">
                                 <label for="department_id"
@@ -400,6 +436,11 @@
                                 </select>
                 </div>
             </div>
+
+
+
+
+           
 
 
 
@@ -627,6 +668,10 @@ $(function() {
             $(this).selectpicker('refresh');
         }
     });
+
+  
+    
+  
 });
 </script>
 <?php } ?>
