@@ -182,6 +182,17 @@ function app_init_admin_sidebar_menu_items()
     }
 
     if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('orders', [
+            'name'     => _l('Orders'),
+            'href'     => admin_url('orders'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+    if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('leads', [
             'name'     => _l('als_leads'),
             'href'     => admin_url('leads'),

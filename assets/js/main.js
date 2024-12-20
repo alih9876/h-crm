@@ -5097,7 +5097,7 @@ function init_lead_modal_data(id, url, isEdit) {
 function print_lead_information() {
   var $leadViewWrapper = $("#leadViewWrapper").clone();
   var name = $leadViewWrapper.find(".lead-name").text().trim();
-
+  
   $leadViewWrapper
     .find("p")
     .css("font-size", "100%")
