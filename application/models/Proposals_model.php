@@ -334,7 +334,7 @@ class Proposals_model extends App_Model
      * @param  mixed $id proposal id OPTIONAL
      * @return mixed
      */
-    public function get($id = '', $where = [], $for_editor = false)
+    public function get($id = '', $where = [], $for_editor = false,$current_year_id = null)
     {
         $this->db->where($where);
 
@@ -373,7 +373,7 @@ class Proposals_model extends App_Model
 
             return $proposal;
         }
-
+        $this->db->where(db_prefix() . 'proposals.fiscal_year_id', $current_year_id);
         return $this->db->get()->result_array();
     }
 

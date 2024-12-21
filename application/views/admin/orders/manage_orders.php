@@ -35,152 +35,66 @@
                                                         <?php echo _l('#'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Action'); ?>
+                                                        <?php echo _l('Product'); ?>
                                                     </th>
                                                       
                                                     <th>
-                                                        <?php echo _l('Date'); ?>
+                                                        <?php echo _l('Lead'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Officer Concerned'); ?>
+                                                        <?php echo _l('Proposal'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Deadline'); ?>
+                                                        <?php echo _l('Customer'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Rev Deadline'); ?>
+                                                        <?php echo _l('Project'); ?>
                                                     </th>
-                                                    <th>
-                                                        <?php echo _l('Completion Status'); ?>
-                                                    </th>
+                                                
                                                 </tr>
                                             </thead>
                                             <tbody>
-                                                <?php foreach ($sale_meetings as $key=> $sale_meeting) { ?>
+                                                <?php foreach ($orders as $key=> $order) { ?>
                                                    <tr>
                                                         <td>
                                                             <?php echo e($key+1); ?>
                                                         </td>
                                                     <td>
-                                                        <a
-                                                        href="<?php echo admin_url(); ?>salereviewmeetings/view/<?php echo e($sale_meeting['id']); ?>">
-                                                            <?php echo e($sale_meeting['action']); ?>
-                                                        </a>
+                                                       
+                                                            <span><?php echo e($order['product_name']); ?></span>
+                                                     
                                                             <div class="row-options">
-                                                                <?php if (staff_can('view',  'sale_review_meetings')) { ?>
-                                                                <a href="<?php echo admin_url(); ?>salereviewmeetings/view/<?php echo e($sale_meeting['id']); ?>" class="view-item-group">
+                                                                <?php if (staff_can('view',  'orders')) { ?>
+                                                                <a href="<?php echo admin_url(); ?>orders/view/<?php echo e($order['id']); ?>" class="view-item-group">
                                                                     <?php echo _l('view'); ?>
                                                                 </a>
                                                                 <?php } ?>
-                                                                <?php if (staff_can('edit',  'sale_review_meetings')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salereviewmeetings/salereviewmeeting/<?php echo e($sale_meeting['id']); ?>" class="edit-item-group">
+                                                                <?php if (staff_can('edit',  'orders')) { ?>
+                                                                | <a href="<?php echo admin_url(); ?>orders/order/<?php echo e($order['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
-                                                                <?php if (staff_can('delete',  'sale_review_meetings')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salereviewmeetings/delete_sale_meeting/<?php echo e($sale_meeting['id']); ?>"
+                                                                <?php if (staff_can('delete',  'orders')) { ?>
+                                                                | <a href="<?php echo admin_url(); ?>orders/delete_order/<?php echo e($order['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>
-                                                                <?php } ?>
-
-                                                                <?php if (staff_can('edit',  'sale_review_meeting_updates') || staff_can('create',  'sale_review_meeting_updates')) { ?>
-                                                                    | <a href="#sale_review_meeting_update_modal_<?php echo $sale_meeting['id'] ?>" data-toggle="modal" class="edit-item-group">
-                                                                        <i class="fa-regular fa-plus tw-mr-1"></i>
-                                                                        <?php echo _l('Add Update'); ?>
-                                                                    </a>
-                                                                    <!-- Sale Meeting Update Modal -->
-                                                                    <div class="modal fade" class="sale_review_meeting_update_modal_class" id="sale_review_meeting_update_modal_<?php echo $sale_meeting['id'] ?>" tabindex="-1" role="dialog" aria-labelledby="sale_review_meeting_update_modal_label">
-                                                                        <div class="modal-dialog" role="document">
-                                                                            <div class="modal-content">
-                                                                                <div class="modal-header">
-                                                                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                                                                        <span aria-hidden="true">&times;</span>
-                                                                                    </button>
-                                                                                    <h4 class="modal-title" id="sale_review_meeting_update_modal_label"><?php echo _l('New Meeting Update'); ?></h4>
-                                                                                </div>
-                                                                             
-                                                                                <?php echo form_open($this->uri->uri_string().'/sale_review_meeting_update', ['id' => 'sale_review_meeting_update_form_'.$sale_meeting['id']]); ?>
-                                                                                <div class="modal-body">
-
-                                                                             
-                                                                                <div class="form-group">
-                                                                                                    <?php echo render_input('sale_review_meeting_id', '', $sale_meeting['id'], 'hidden'); ?>
-
-
-                                                                                </div>
-
-                                                                                <div class="form-group">
-                                                                                        <?php echo render_date_input('date', 'Date', _d(date('Y-m-d'))); ?>
-
-
-                                                                                </div>
-
-                                                                                <br>
-                                                                                <br>
-                                                                                <div class="form-group">
-                                                                                        <?php echo render_textarea('update_detail', 'Update Detail', ''); ?>
-
-
-                                                                                </div>
-
-
-                                                                                        
-                                                                                        
-                                                                                </div>
-                                                                                <div class="modal-footer">
-                                                                                    <button type="button" class="btn btn-default clear_data" data-dismiss="modal"><?php echo _l('close'); ?></button>
-                                                                                    <button type="submit" class="btn btn-primary">
-                                                                                        <?php echo _l('submit'); ?>
-                                                                                    </button>
-                                                                                </div>
-                                                                                <?php echo form_close(); ?>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
-                                                                                        
                                                                 <?php } ?>
                                                             </div>
                                                     </td>
 
                                                     <td>
-                                                        <?php
-                                                              $dateTime = new DateTime($sale_meeting['date']);
-                                                         ?>                                 
-                                                        <?php  echo e($dateTime->format('d-M-Y')); ?>
-                                                    </td>
-                                                        <td>
-                                                            <?php echo e($sale_meeting['member_first_name'].' '.$sale_meeting['member_last_name']); ?>
-                                                        </td>
-                                                    <td>
-
-                                                        <?php
-                                                            if($sale_meeting['deadline']){
-                                                                $dateTime = new DateTime($sale_meeting['deadline']);
-                                                                echo e($dateTime->format('d-M-Y'));
-                                                            }
-                                                            else{
-                                                                echo e(''); 
-                                                            }
-                                                         ?>                                 
-                                                    
+                                                        <?php echo e($order['lead_name']); ?>
                                                     </td>
                                                     <td>
-                                                        <?php
-                                                            if($sale_meeting['rev_deadline']){
-                                                                $dateTime = new DateTime($sale_meeting['rev_deadline']);
-                                                                echo e($dateTime->format('d-M-Y'));
-                                                            }
-                                                            else{
-                                                                echo e(''); 
-                                                            }
-                                                         ?>                                 
-                                                       
+                                                        <?php echo e($order['proposal_subject']); ?>
                                                     </td>
-
                                                     <td>
-                                                    <?php echo e($sale_meeting['completion_status']); ?>
-                                                    </td>                                                   
+                                                        <?php echo e($order['client_first_name'].' '.$order['client_last_name']); ?>
+                                                    </td>
+                                                    <td>
+                                                        <?php echo e($order['project_name']); ?>
+                                                    </td>                                               
                                                </tr>
                                               <?php   
                                               }?>

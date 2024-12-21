@@ -1,7 +1,7 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <?php init_head(); ?>
 <div id="wrapper">
-    <?php echo form_hidden('sale_review_meeting_id', $sale_meeting->id) ?>
+    <?php echo form_hidden('order_id', $order->id) ?>
     <div class="content">
         <div class="row">
             <div class="col-md-12">
@@ -9,7 +9,7 @@
                     <div class="row">
                         <div class="col-md-12 project-heading">
                             <div class="tw-flex tw-flex-wrap tw-items-center">
-                                <h3 class="project-name"><?php echo e('Sale Review Meeting No.').e($sale_meeting->id); ?></h3>
+                                <h3 class="project-name"><?php echo e('#').e($order->order_no); ?></h3>
                              
                                 <div class="visible-xs">
                                     <div class="clearfix"></div>
@@ -34,7 +34,7 @@
 
                 <div class="project-menu-panel tw-my-5">
                  
-                    <?php $this->load->view('admin/sale_review_meetings/sale_meeting_overview'); ?>
+                    <?php $this->load->view('admin/orders/order_overview'); ?>
                 </div>
 
 

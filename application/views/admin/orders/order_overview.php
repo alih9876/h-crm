@@ -16,71 +16,50 @@
                         <dl class="tw-grid tw-grid-cols-1 tw-gap-x-4 tw-gap-y-5 sm:tw-grid-cols-2">
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Action'); ?> 
+                                    <?php echo _l('Order No. '); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->action); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($order->order_no); ?></dd>
                             </div>
 
-                            <div class="sm:tw-col-span-1 project-overview-id">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Date'); ?> 
-                                </dt>
-                                <?php
-                                 
-                                    $dateTime = new DateTime($sale_meeting->date);
-                              
-                                ?>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
-                            </div>
 
 
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Officer Concerned'); ?> 
+                                    <?php echo _l('Product'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->member_first_name.' '.$sale_meeting->member_last_name); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($order->product_name ?$order->product_name : '-' ); ?></dd>
                             </div>
-
-
-                          
 
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Completion Status'); ?> 
+                                    <?php echo _l('Lead'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->completion_status); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($order->lead_name ?$order->lead_name : '-' ); ?></dd>
                             </div>
 
 
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Deadline'); ?> 
+                                    <?php echo _l('Proposal'); ?> 
                                 </dt>
-                                <?php
-                                 
-                                    $dateTime = new DateTime($sale_meeting->deadline);
-                              
-                                ?>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
-                            </div>
-
-
-                            <div class="sm:tw-col-span-1 project-overview-id">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Revision Deadline'); ?> 
-                                </dt>
-                                <?php
-                                 
-                                    $dateTime = new DateTime($sale_meeting->rev_deadline);
-                              
-                                ?>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($order->proposal_subject ?$order->proposal_subject : '-' ); ?></dd>
                             </div>
 
                          
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Customer'); ?> 
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($order->client_first_name ?$order->client_first_name.' '.$order->client_last_name : '-' ); ?></dd>
+                            </div>
 
 
-                       
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Project'); ?> 
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($order->project_name ?$order->project_name : '-' ); ?></dd>
+                            </div>
 
                            
 

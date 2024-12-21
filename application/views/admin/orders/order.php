@@ -3,7 +3,7 @@
 <div id="wrapper">
     <div class="content">
         <div class="row">
-            <?php echo form_open($this->uri->uri_string(), ['id' => 'sale_review_meeting_form']); ?>
+            <?php echo form_open($this->uri->uri_string(), ['id' => 'order_form']); ?>
 
             <div class="col-md-8 col-md-offset-2">
                 <h4 class="tw-mt-0 tw-font-semibold tw-text-lg tw-text-neutral-700">
@@ -20,82 +20,54 @@
                             <div role="tabpanel" class="tab-pane active" id="tab_project">
                      
                         <div class="row">
-                                <div class="col-md-12">
-                                        <?php echo render_input('action', 'Action', isset($sale_review_meeting) ? $sale_review_meeting->action : '', 'text'); ?>
-                                </div>
-                        </div>
-                        <div class="row">
                             <div class="col-md-6">
-                                        <?php $value = (isset($sale_review_meeting) ? _d($sale_review_meeting->date) : _d(date('Y-m-d'))); ?>
-                                        <?php echo render_date_input('date', 'Date', $value); ?>
+                                <?php
+                                 $selected = (isset($order) ? $order->product_id : '');
+                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                ?>
                             </div>
-
 
                             <div class="col-md-6">
                                 <?php
-                                 $selected = (isset($sale_review_meeting) ? $sale_review_meeting->staff_id : '');
-                                echo render_select('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Officer Concerned', $selected, ['data-actions-box' => true], [], '', '', false);
+                                 $selected = (isset($order) ? $order->lead_id : '');
+                                echo render_select('lead_id', $leads, ['id', ['name']], 'Lead', $selected, ['data-actions-box' => true], [], '', '', false);
                                 ?>
                             </div>
-                          
+
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($order) ? $order->proposal_id : '');
+                                echo render_select('proposal_id', $proposals, ['id', ['subject']], 'Proposal', $selected, ['data-actions-box' => true], [], '', '', false);
+                                ?>
+                            </div>
+
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($order) ? $order->client_id : '');
+                                echo render_select('client_id', $clients, ['userid', ['firstname','lastname']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', false);
+                                ?>
+                            </div>
+
                         </div>
                        
                       
 
                         <div class="row">
                             <div class="col-md-12">
-                                <div class="form-group">
-                                                        <label for="completion_status"><?php echo _l('Completion Status'); ?></label>
-                                                        <div class="clearfix"></div>
-                                    <select name="completion_status" id="completion_status" class="selectpicker" data-live-search="true" data-width="100%"
-                                                data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                                            
-                                <option value="<?php echo e('Overdue'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Overdue')) {
-                                    echo 'selected';
-                                } ?>>
-                                <?php echo e("Overdue"); ?>
-                                </option>
-
-                                <option value="<?php echo e('Open'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Open')) {
-                                    echo 'selected';
-                                } ?>>
-                                <?php echo e("Open"); ?>
-                                </option>
-
-                                <option value="<?php echo e('Closed'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Closed')) {
-                                    echo 'selected';
-                                } ?>>
-                                <?php echo e("Closed"); ?>
-                                </option>
-
-                                          
-                                    </select>
-                                </div>
-                            </div>
-
-
-                                
+                                <?php
+                                    $selected = (isset($order) ? $order->project_id : '');
+                                    echo render_select('project_id', $projects, ['id', ['name']], 'Project', $selected, ['data-actions-box' => true], [], '', '', false);
+                                ?>
+                            </div>           
                         </div>
 
 
                         
                            
                               
-                        <div class="row">
-                                <div class="col-md-6">
-                                        <?php $value = (isset($sale_review_meeting) ? _d($sale_review_meeting->deadline) : null); ?>
-                                        <?php echo render_date_input('deadline', 'Deadline', $value); ?>
-                                </div>
-
-                                <div class="col-md-6">
-                                        <?php $value = (isset($sale_review_meeting) ? _d($sale_review_meeting->rev_deadline) : null); ?>
-                                        <?php echo render_date_input('rev_deadline', 'Revision Deadline', $value); ?>
-                                </div>
-                        </div>
-
-
-                    
-
+                  
                                       
                                 <hr class="hr-panel-separator" />
                             </div>
@@ -185,10 +157,7 @@ $(function() {
 
 
     appValidateForm($('form'), {
-        action: 'required',
-        date: 'required',
-        staff_id: 'required',
-        completion_status: 'required',
+        product_id: 'required',
   
     });
 

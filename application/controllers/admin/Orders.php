@@ -56,15 +56,20 @@ class Orders extends AdminController
             ajax_access_denied();
         }
 
-        App_table::find('sale_review_meetings')->output();
+        App_table::find('orders')->output();
     }
 
  
 
-    public function salereviewmeeting($id = '')
+    public function order($id = '')
     {
-        if (staff_cant('edit', 'sale_review_meetings') && staff_cant('create', 'sale_review_meetings')) {
-            access_denied('SaleReviewMeetings');
+        if (staff_cant('edit', 'orders') && staff_cant('create', 'orders')) {
+            access_denied('Orders');
+        }
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
         }
 
         if ($this->input->post()) {
@@ -72,157 +77,132 @@ class Orders extends AdminController
           
             if ($id == '') {    // CREATE CASE
              
-                if (staff_cant('create', 'sale_review_meetings')) {
-                    access_denied('SaleReviewMeetings');
+                if (staff_cant('create', 'orders')) {
+                    access_denied('Orders');
                 }
 
-          
-                $current_year_id = get_current_fiscal_year_id();
-                if($current_year_id == null){
-                    set_alert('warning', _l('Current Fiscal Year Not Set'));
-                    redirect(admin_url('settings'));
-                }
                 $data['fiscal_year_id'] = $current_year_id;
-             
-                $id = $this->sale_review_meetings_model->add_sale_review_meeting($data);
+
+                $product_id = $this->input->post()['product_id'];
+                if($product_id){
+                    $current_year = get_current_fiscal_year();
+                    $getProduct =$this->products_model->get_products($product_id);
+                    $productCode = $getProduct->code;
+                    // Get the next sequence number
+                    $next_sequence_no = $this->orders_model->get_next_sequence_no();
+                    $order_no = $productCode.$current_year.$next_sequence_no;
+                    $data['order_no'] = $order_no;
+                    $data['sequence_no'] = $next_sequence_no;
+                }
+                else{
+                    set_alert('warning', _l('Product Is Required'));
+                    redirect(admin_url('orders/order'));
+                }
+                $id = $this->orders_model->add_order($data);
                 if ($id) {
-                    set_alert('success', _l('added_successfully', _l('Sale Review Meeting')));
-                    redirect(admin_url('salereviewmeetings'));
+                    set_alert('success', _l('added_successfully', _l('Order')));
+                    redirect(admin_url('orders'));
                 }
             } 
             else {      // EDIT CASE
               
-                if (staff_cant('edit', 'sale_review_meetings')) {
-                    access_denied('SaleReviewMeetings');
+                if (staff_cant('edit', 'orders')) {
+                    access_denied('Orders');
                 }
-            
-                // if(!isset($data['members_visited'])){
-                //     set_alert('warning', _l('Please Select At Least One Visit Member'));
-                //     redirect(admin_url('visitplans/visitplan/'.$id));
-                // }
-                $success = $this->sale_review_meetings_model->update_sale_review_meeting($data, $id);
+    
+                $success = $this->orders_model->update_order($data, $id);
              
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('Sale Review Meeting')));
+                    set_alert('success', _l('updated_successfully', _l('Order')));
                 }
                 // redirect(admin_url('visitplans/view/' . $id));
-                redirect(admin_url('salereviewmeetings'));
+                redirect(admin_url('orders'));
             }
         }
         if ($id == '') {
-            $title                            = _l('add_new', _l('Sale Review Meeting'));
+            $title                            = _l('add_new', _l('Order'));
         } 
         else 
         {
-          
-
-            $data['sale_review_meeting']  = $this->sale_review_meetings_model->get_sale_meetings($id);
-            // $data['sale_review_meeting_updates'] = $this->sale_review_meetings_model->get_sale_meeting_updates($id);
-            $title                   = _l('edit', _l('Sale Review Meeting'));
+            $data['order']  = $this->orders_model->get_orders($id);
+            $title                   = _l('edit', _l('Order'));
         }
 
         if ($this->input->get('customer_id')) {
             $data['customer_id'] = $this->input->get('customer_id');
         }
 
-    
+
         $data['settings'] = $this->projects_model->get_settings();
         $data['statuses'] = $this->projects_model->get_project_statuses();
         $data['staff']    = $this->staff_model->get('', ['active' => 1]);
 
+        $products                = $this->products_model->get_products();
+        $data['products'] = $products;
+
+        $leads                = $this->leads_model->get('',[],$current_year_id);
+        $data['leads'] = $leads;
+
+        $proposals               = $this->proposals_model->get('',[],$current_year_id);
+        $data['proposals'] = $proposals;
+
+        $clients               = $this->clients_model->get_with_contacts('',[]);
+        $data['clients'] = $clients;
+
+       
+        $projects               = $this->projects_model->get('',[],$current_year_id);
+        $data['projects'] = $projects;
+        
+      
+        if ($this->input->get('customer_id')) {
+            $data['customer_id'] = $this->input->get('customer_id');
+        }
+
         $data['title'] = $title;
-        $this->load->view('admin/sale_review_meetings/sale_meeting', $data);
+        $this->load->view('admin/orders/order', $data);
     }
 
 
 
 
-    public function sale_review_meeting_update($id = '')
-    {
-        if (staff_cant('edit', 'sale_review_meeting_updates') && staff_cant('create', 'sale_review_meeting_updates')) {
-            access_denied('SaleReviewMeetings');
-        }
-
-     
-        if ($this->input->post()) {
-            $data                = $this->input->post();
-            if ($this->session->userdata('staff_logged_in')) {
-                $user_id = $this->session->userdata('staff_user_id');
-                $user_type = 'staff';
-            } 
-          
-            elseif ($this->session->userdata('client_logged_in')) {
-                $user_id = $this->session->userdata('client_user_id');
-                $user_type = 'contact';
-            } 
-            else {
-                $user_id = null;
-                $user_type = null;
-            }
-         
-                if (staff_cant('create', 'sale_review_meeting_updates')) {
-                    access_denied('SaleReviewMeetings');
-                }
-                $data['edit_by'] = $user_id;
-                $data['edit_by_type'] = $user_type;
-            
-                $id = $this->sale_review_meetings_model->add_sale_review_meeting_update($data);
-                if ($id) {
-                    set_alert('success', _l('added_successfully', _l('Sale Review Meeting Update')));
-                    redirect(admin_url('salereviewmeetings'));
-                }
-          
-        }
-     
-    }
-
-
+ 
 
     public function view($id)
     {
       
-        if (staff_can('view', 'sale_review_meeting_updates') || $this->sale_review_meetings_model->is_exists($id)) {
-          
-
+        if (staff_can('view', 'orders') || $this->orders_model->is_exists($id)) {
             close_setup_menu();
-            $sale_meeting = $this->sale_review_meetings_model->get_sale_meetings($id);
+            $order = $this->orders_model->get_orders($id);
          
-
-            if (!$sale_meeting) {
-                blank_page(_l('Sale Review Meeting Not Found'));
+            if (!$order) {
+                blank_page(_l('Order Not Found'));
             }
-
-            $saleMeetingUpdates = $this->sale_review_meetings_model->get_meeting_updates($sale_meeting->id);
-      
-            $data['sale_meeting_updates'] = $saleMeetingUpdates;
-            $data['sale_meeting']  = $sale_meeting;
+            $data['order']  = $order;
             $data['currency'] = $this->projects_model->get_currency($id);
             $data['staff']   = $this->staff_model->get('', ['active' => 1]);
         
-
-            $data['title']          = _l('Sale Review Meeting No.').$data['sale_meeting']->id;
+            $data['title']          = _l('#').$data['order']->order_no;
         
-            $this->load->view('admin/sale_review_meetings/view', $data);
+            $this->load->view('admin/orders/view', $data);
         } else {
-            access_denied('SaleReviewMeetings');
+            access_denied('Orders');
         }
     }
 
-    public function delete_sale_meeting($sale_meeting_id)
+    public function delete_order($order_id)
     {
-        if (staff_can('delete', 'sale_review_meetings')) {
+        if (staff_can('delete', 'orders')) {
           
-            $sale_review_meeting = $this->sale_review_meetings_model->get_sale_meetings($sale_meeting_id);
-            $success = $this->sale_review_meetings_model->delete_sale_review_meeting($sale_meeting_id);
+            $success = $this->orders_model->delete_order($order_id);
           
             if ($success) {
-                set_alert('success', _l('deleted', _l('Sale Review Meeting')));
+                set_alert('success', _l('deleted', _l('Order')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('salereviewmeetings'));
+                redirect(admin_url('orders'));
             } 
             else {
-                set_alert('warning', _l('problem_deleting', _l('Sale Review Meeting')));
-                redirect(admin_url('salereviewmeetings'));
+                set_alert('warning', _l('problem_deleting', _l('Order')));
+                redirect(admin_url('orders'));
             }
         }
     }

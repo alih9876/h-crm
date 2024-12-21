@@ -42,7 +42,7 @@ class Leads_model extends App_Model
 
             return $lead;
         }
-     // $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
+     $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
         return $this->db->get(db_prefix() . 'leads')->result_array();
     }
 

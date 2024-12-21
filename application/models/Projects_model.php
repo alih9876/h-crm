@@ -209,7 +209,7 @@ class Projects_model extends App_Model
         return $this->project_settings;
     }
 
-    public function get($id = '', $where = [])
+    public function get($id = '', $where = [],$current_year_id = null)
     {
         $this->db->where($where);
         if (is_numeric($id)) {
@@ -279,6 +279,7 @@ class Projects_model extends App_Model
 
         $this->db->select('*,' . get_sql_select_client_company());
         $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'projects.clientid');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
         $this->db->order_by('id', 'desc');
 
         return $this->db->get(db_prefix() . 'projects')->result_array();

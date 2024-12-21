@@ -37,38 +37,31 @@ class Orders_model extends App_Model
     }
 
 
-    public function get_meeting_updates($id = '', $where = [])
+    public function get_next_sequence_no()
     {
-        $this->db->select(db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name,' . db_prefix() . 'sale_review_meeting_updates.date as meeting_update_date,' . db_prefix() . 'sale_review_meeting_updates.update_detail as meeting_update_detail');
-        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meeting_updates.edit_by', 'left');
-
-        $this->db->where($where);
-     
-
-        if (is_numeric($id)) {
-            $this->db->where(db_prefix() . 'sale_review_meeting_updates.sale_review_meeting_id', $id);
-            $visit_plans = $this->db->get(db_prefix() . 'sale_review_meeting_updates')->result_array();
-            return $visit_plans;
+        // Retrieve the maximum sequence_no from the leads table
+        $this->db->select_max('sequence_no');
+        $query = $this->db->get('orders');
+        $row = $query->row();
+        if (isset($row->sequence_no)) {
+            $max_sequence = (int) $row->sequence_no;
+            $next_sequence = $max_sequence + 1;
+        } else {
+            // If table is empty, start with 1
+            $next_sequence = 1;
         }
 
-        return $this->db->get(db_prefix() . 'sale_review_meeting_updates')->result_array();
+        // Format the sequence number as a two-digit string with leading zeros
+        $formatted_sequence = str_pad($next_sequence, 2, '0', STR_PAD_LEFT);
+
+        return $formatted_sequence;
     }
 
 
-    public function get_sale_meeting_updates($sale_meeting_id, $with_name = false)
+    public function is_exists($order_id)
     {
-     
-        $this->db->select('date,sale_review_meeting_id,update_detail');
-        $this->db->join(db_prefix() . 'sale_review_meetings', db_prefix() . 'sale_review_meetings.id=' . db_prefix() . 'sale_review_meeting_updates.sale_review_meeting_id');
-        $this->db->where('sale_review_meeting_id', $sale_meeting_id);
-        return $this->db->get(db_prefix() . 'sale_review_meeting_updates')->result_array();
-    }
-
-
-    public function is_exists($sale_meeting_id)
-    {
-        $member = total_rows(db_prefix() . 'sale_review_meetings', [
-            'id' => $sale_meeting_id,
+        $member = total_rows(db_prefix() . 'orders', [
+            'id' => $order_id,
         ]);
         if ($member > 0) {
             return true;
@@ -78,45 +71,24 @@ class Orders_model extends App_Model
 
 
 
-    public function add_sale_review_meeting($data)
+    public function add_order($data)
     {
       
-        $data1['action'] = $data['action']; 
-        $date = $data['date'];
-        $dateTime = new DateTime($date);
-        $data1['date'] = $dateTime->format('Y-m-d');
-        $data1['staff_id'] = (int)$data['staff_id']; 
-
-        if($data['deadline']){
-            $deadline = $data['deadline'];
-            $dateTimeDeadLine = new DateTime($deadline);
-            $data1['deadline'] = $dateTimeDeadLine->format('Y-m-d');
-        }
-     
-        $data1['completion_status'] = $data['completion_status']; 
-
-        if($data['rev_deadline']){
-            $rev_deadline = $data['rev_deadline'];
-            $dateTimeRevDeadLine = new DateTime($rev_deadline);
-            $data1['rev_deadline'] = $dateTimeRevDeadLine->format('Y-m-d');
-        }
-      
+        $data1['order_no'] = $data['order_no']; 
+        $data1['sequence_no'] = $data['sequence_no']; 
+        $data1['product_id'] = $data['product_id']; 
+        $data1['lead_id'] = $data['lead_id']; 
+        $data1['proposal_id'] = $data['proposal_id']; 
+        $data1['client_id'] = $data['client_id']; 
+        $data1['project_id'] = $data['project_id']; 
         $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
   
-        $this->db->insert(db_prefix() . 'sale_review_meetings', $data1);
+        $this->db->insert(db_prefix() . 'orders', $data1);
         $insert_id = $this->db->insert_id();
-      
+    
         if ($insert_id) {
-            log_activity('New Sale Review Meeting Added [ID: ' . $insert_id . ']');
-            hooks()->do_action('sale_review_meeting_created', $insert_id);
-            // if((isset($data['meeting_update_dates']) && isset($data['meeting_update_details'])) && (!empty($data['meeting_update_dates']) && !empty($data['meeting_update_details']))){
-            //     foreach ($data['meeting_update_dates'] as $key => $dataResult) {
-            //         $data2['sale_review_meeting_id'] = $insert_id; 
-            //         $data2['date'] = $dataResult;
-            //         $data2['update_detail'] = $data['meeting_update_details'][$key];
-            //         $this->db->insert(db_prefix() . 'sale_review_meeting_updates', $data2); 
-            //     }
-            // }
+            log_activity('New Order Added [ID: ' . $insert_id . ']');
+            hooks()->do_action('order_created', $insert_id);
             return $insert_id;
         }
        
@@ -125,40 +97,25 @@ class Orders_model extends App_Model
 
 
 
-    public function update_sale_review_meeting($data,$id)
+    public function update_order($data,$id)
     {
+        // $data1['order_no'] = $data['order_no']; 
+        // $data1['sequence_no'] = $data['sequence_no']; 
+        $data1['product_id'] = $data['product_id']; 
+        $data1['lead_id'] = $data['lead_id']; 
+        $data1['proposal_id'] = $data['proposal_id']; 
+        $data1['client_id'] = $data['client_id']; 
+        $data1['project_id'] = $data['project_id']; 
+        // $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
       
-      
-        $data1['action'] = $data['action']; 
-        $date = $data['date'];
-        $dateTime = new DateTime($date);
-        $data1['date'] = $dateTime->format('Y-m-d');
-        $data1['staff_id'] = (int)$data['staff_id']; 
-
-        if($data['deadline']){
-            $deadline = $data['deadline'];
-            $dateTimeDeadLine = new DateTime($deadline);
-            $data1['deadline'] = $dateTimeDeadLine->format('Y-m-d');
-        }
-     
-        $data1['completion_status'] = $data['completion_status']; 
-
-        if($data['rev_deadline']){
-            $rev_deadline = $data['rev_deadline'];
-            $dateTimeRevDeadLine = new DateTime($rev_deadline);
-            $data1['rev_deadline'] = $dateTimeRevDeadLine->format('Y-m-d');
-        }
-      
-     
-  
-
+    
         $this->db->where('id', $id);
-        $this->db->update(db_prefix() . 'sale_review_meetings', $data1);
+        $this->db->update(db_prefix() . 'orders', $data1);
         $update_id = $id;
       
         if ($update_id) {
-            log_activity('New Sale Review Meeting Updated [ID: ' . $update_id . ']');
-            hooks()->do_action('sale_review_meeting_updated', $update_id);
+            log_activity('New Order Updated [ID: ' . $update_id . ']');
+            hooks()->do_action('order_updated', $update_id);
          
             return $update_id;
         }
@@ -169,41 +126,19 @@ class Orders_model extends App_Model
 
 
 
-
-    public function add_sale_review_meeting_update($data)
+    public function delete_order($order_id)
     {
-      
-        $this->db->insert(db_prefix() . 'sale_review_meeting_updates', $data);
-        $insert_id = $this->db->insert_id();
-      
-        if ($insert_id) {
-            log_activity('New Sale Review Meeting Update Added [ID: ' . $insert_id . ']');
-            hooks()->do_action('sale_review_meeting_update_created', $insert_id);
-         
-            return $insert_id;
-        }
-       
-        return false;
-    }
+        hooks()->do_action('before_order_deleted', $order_id);
 
+        $order = $this->get_orders($order_id);
 
-  
-
-    public function delete_sale_review_meeting($sale_meeting_id)
-    {
-        hooks()->do_action('before_sale_review_meeting_deleted', $sale_meeting_id);
-
-        $sale_meeting = $this->get_sale_meetings($sale_meeting_id);
-
-        $this->db->where('id', $sale_meeting_id);
-        $this->db->delete(db_prefix() . 'sale_review_meetings');
+        $this->db->where('id', $order_id);
+        $this->db->delete(db_prefix() . 'orders');
         if ($this->db->affected_rows() > 0) {
-            $this->db->where('sale_review_meeting_id', $sale_meeting_id);
-            $this->db->delete(db_prefix() . 'sale_review_meeting_updates');
 
-            log_activity('Sale Review Meeting Deleted [ID: ' . $sale_meeting_id . ', Action: ' . $sale_meeting->action . ']');
+            log_activity('Order Deleted [ID: ' . $order_id . ', Order No: ' . $order->order_no . ']');
 
-            hooks()->do_action('after_sale_review_meeting_deleted', $sale_meeting_id);
+            hooks()->do_action('after_order_deleted', $order_id);
 
             return true;
         }
