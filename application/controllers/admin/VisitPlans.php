@@ -101,6 +101,12 @@ class VisitPlans extends AdminController
             access_denied('VisitPlans');
         }
 
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+        
         if ($this->input->post()) {
             $data                = $this->input->post();
           
@@ -114,11 +120,7 @@ class VisitPlans extends AdminController
                     set_alert('warning', _l('Please Select At Least One Visit Member'));
                     redirect(admin_url('visitplans/visitplan'));
                 }
-                $current_year_id = get_current_fiscal_year_id();
-                if($current_year_id == null){
-                    set_alert('warning', _l('Current Fiscal Year Not Set'));
-                    redirect(admin_url('settings'));
-                }
+             
               
                 $data['fiscal_year_id'] = $current_year_id;
                 $id = $this->visit_plans_model->add_visit($data);
@@ -172,7 +174,7 @@ class VisitPlans extends AdminController
         $departments                = $this->departments_model->get();
         $data['departments'] = $departments;
 
-        $leads                = $this->leads_model->get();
+        $leads                = $this->leads_model->get('',[],$current_year_id);
         $data['leads'] = $leads;
      
 

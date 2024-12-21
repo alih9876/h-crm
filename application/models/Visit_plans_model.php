@@ -119,7 +119,7 @@ class Visit_plans_model extends App_Model
       
         if ($insert_id) {
             log_activity('New Visit Plan Added [ID: ' . $insert_id . ']');
-            $this->log_visit_plan_activity($insert_id, 'visit_plan_activity_created');
+            // $this->log_visit_plan_activity($insert_id, 'visit_plan_activity_created');
             // hooks()->do_action('lead_created', $insert_id);
             hooks()->do_action('visit_plan_created', $insert_id);
             if(isset($data['members_visited']) && !empty($data['members_visited'])){
@@ -165,7 +165,7 @@ class Visit_plans_model extends App_Model
          
             if ($update_id) {
                 log_activity('Visit Plan Updated [ID: ' . $update_id . ']');
-                $this->log_visit_plan_activity($update_id, 'visit_plan_activity_updated');
+                // $this->log_visit_plan_activity($update_id, 'visit_plan_activity_updated');
                 // hooks()->do_action('lead_created', $insert_id);
                 hooks()->do_action('visit_plan_updated', $update_id);
                 if(isset($data['members_visited']) && !empty($data['members_visited'])){

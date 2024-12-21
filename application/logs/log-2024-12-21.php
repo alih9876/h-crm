@@ -1613,3 +1613,592 @@ ERROR - 2024-12-21 16:00:56 --> Severity: Warning --> Undefined variable $projec
 ERROR - 2024-12-21 16:00:56 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
 ERROR - 2024-12-21 16:00:56 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
 ERROR - 2024-12-21 16:00:56 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:11:29 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:11:29 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:29 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:29 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:29 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:30 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:11:30 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:11:36 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:11:36 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:36 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:36 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:11:36 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:13:10 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:13:10 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:13:10 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:13:10 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:13:10 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Segment"
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Product"
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Remarks"
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Product"
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:13:11 --> Could not find the language line "Segment"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:14:21 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:14:21 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:21 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:14:22 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:14:22 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:14:25 --> Could not find the language line "New Sale Pipeline"
+ERROR - 2024-12-21 16:14:25 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:14:25 --> Could not find the language line "Quarter"
+ERROR - 2024-12-21 16:14:25 --> Could not find the language line "Budget Target"
+ERROR - 2024-12-21 16:14:25 --> Could not find the language line "Achieved"
+ERROR - 2024-12-21 16:14:25 --> Could not find the language line "New SalePipeline"
+ERROR - 2024-12-21 16:14:25 --> Severity: Warning --> Undefined variable $product_id /var/www/html/application/views/admin/sale_pipelines/manage_pipelines.php 157
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:14:40 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:14:40 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:40 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:41 --> Could not find the language line "Sale Pipeline"
+ERROR - 2024-12-21 16:14:41 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:14:41 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:14:53 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:53 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:14:53 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:14:54 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:14:54 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "New Sale Review Meeting"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Action"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Date"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Officer Concerned"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Deadline"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Rev Deadline"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Completion Status"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "Add Update"
+ERROR - 2024-12-21 16:14:55 --> Could not find the language line "New Meeting Update"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:15:01 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:15:01 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:01 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:01 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:01 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:02 --> Could not find the language line "Sale Review Meeting"
+ERROR - 2024-12-21 16:15:02 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:15:02 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:15:03 --> Could not find the language line "Completion Status"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:15:23 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:15:23 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:23 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:24 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:15:24 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:15:24 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "new_plan"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "New Visit Plan"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Visit No"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Month"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Week No"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Customer"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Time From"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Time To"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:15:27 --> Could not find the language line "Date"
+ERROR - 2024-12-21 16:15:27 --> Severity: Warning --> Undefined variable $fiscal_year_id /var/www/html/application/views/admin/visit_plans/manage_plans.php 289
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:15:34 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:34 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:34 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:34 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:15:34 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:15:35 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:15:35 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:15:36 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:15:36 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:15:36 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:15:36 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:17:51 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:17:52 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:17:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:17:52 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:17:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:17:52 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:17:53 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:17:53 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:17:56 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:17:56 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:17:56 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:17:56 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:18:10 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:18:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:11 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:18:11 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:18:11 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:18:14 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:18:14 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:18:14 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:18:14 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 240
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/models/Projects_model.php 159
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> Attempt to read property "progress_from_tasks" on null /var/www/html/application/models/Projects_model.php 163
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> Attempt to read property "progress" on null /var/www/html/application/models/Projects_model.php 167
+ERROR - 2024-12-21 16:18:17 --> Could not find the language line "Visit Plan No."
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-21 16:18:17 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-21 16:18:18 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:18:18 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/views/admin/visit_plans/view.php 31
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/view.php 39
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Visit No."
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Month"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Week No."
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Visit Date"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Time From"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Time To"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Visit Members"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-21 16:18:20 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 210
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 217
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 218
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 221
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 224
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 231
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 233
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 242
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 276
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 276
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 333
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 339
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 346
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 353
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 376
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 379
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 382
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 385
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-21 16:18:20 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:18:27 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:18:27 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:27 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:27 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:27 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:27 --> Severity: error --> Exception: Call to undefined method Visit_plans_model::log_visit_plan_activity() /var/www/html/application/models/Visit_plans_model.php 168
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:18:45 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:18:46 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:46 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:18:46 --> Severity: error --> Exception: Call to undefined method Visit_plans_model::log_visit_plan_activity() /var/www/html/application/models/Visit_plans_model.php 168
+ERROR - 2024-12-21 16:18:46 --> Severity: Warning --> Cannot modify header information - headers already sent by (output started at /var/www/html/system/core/Exceptions.php:271) /var/www/html/system/core/Common.php 574
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:20:15 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:20:16 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:16 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:16 --> Could not find the language line "Visit Plan"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:20:21 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:20:21 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:21 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:22 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:20:22 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "new_plan"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "New Visit Plan"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Visit No"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Month"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Week No"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Customer"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Time From"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Time To"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:20:27 --> Could not find the language line "Date"
+ERROR - 2024-12-21 16:20:27 --> Severity: Warning --> Undefined variable $fiscal_year_id /var/www/html/application/views/admin/visit_plans/manage_plans.php 289
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:20:37 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:20:38 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:38 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:38 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:20:38 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:20:38 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:20:41 --> Could not find the language line "plan"
+ERROR - 2024-12-21 16:20:41 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:20:41 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:20:41 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:20:43 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 240
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/models/Projects_model.php 159
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> Attempt to read property "progress_from_tasks" on null /var/www/html/application/models/Projects_model.php 163
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> Attempt to read property "progress" on null /var/www/html/application/models/Projects_model.php 167
+ERROR - 2024-12-21 16:20:44 --> Could not find the language line "Visit Plan No."
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-21 16:20:44 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-21 16:20:44 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:20:44 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/views/admin/visit_plans/view.php 31
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/view.php 39
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Visit No."
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Month"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Week No."
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Visit Date"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Time From"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Time To"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Visit Members"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-21 16:20:46 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 210
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 217
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 218
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 221
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 224
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 231
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 233
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 242
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 276
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 276
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 333
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 339
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 346
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 353
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 376
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 379
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 382
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 385
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-21 16:20:46 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-21 16:20:47 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-21 16:20:47 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:20:49 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:49 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:49 --> Could not find the language line "Sale Review Meeting"
+ERROR - 2024-12-21 16:20:50 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:20:50 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:20:52 --> Could not find the language line "Completion Status"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:20:58 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:58 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:58 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:58 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:20:58 --> Could not find the language line "Sale Review Meeting"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:21:01 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:21:02 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:02 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:02 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:02 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:21:02 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "New Sale Review Meeting"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Action"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Date"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Officer Concerned"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Deadline"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Rev Deadline"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Completion Status"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "Add Update"
+ERROR - 2024-12-21 16:21:04 --> Could not find the language line "New Meeting Update"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:21:15 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:21:15 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:15 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:16 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:16 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:16 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:17 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:21:17 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:21:19 --> Could not find the language line "New Sale Pipeline"
+ERROR - 2024-12-21 16:21:19 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:21:19 --> Could not find the language line "Quarter"
+ERROR - 2024-12-21 16:21:19 --> Could not find the language line "Budget Target"
+ERROR - 2024-12-21 16:21:19 --> Could not find the language line "Achieved"
+ERROR - 2024-12-21 16:21:19 --> Could not find the language line "New SalePipeline"
+ERROR - 2024-12-21 16:21:19 --> Severity: Warning --> Undefined variable $product_id /var/www/html/application/views/admin/sale_pipelines/manage_pipelines.php 157
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:21:31 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:21:31 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:31 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:31 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:31 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:32 --> Could not find the language line "Sale Pipeline"
+ERROR - 2024-12-21 16:21:32 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:21:32 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:21:42 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:21:43 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:43 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:43 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:43 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:43 --> Could not find the language line "Sale Pipeline"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:21:47 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:21:47 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:47 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:48 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:48 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:48 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:48 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:21:48 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:21:50 --> Could not find the language line "New Sale Pipeline"
+ERROR - 2024-12-21 16:21:50 --> Could not find the language line "#"
+ERROR - 2024-12-21 16:21:50 --> Could not find the language line "Quarter"
+ERROR - 2024-12-21 16:21:50 --> Could not find the language line "Budget Target"
+ERROR - 2024-12-21 16:21:50 --> Could not find the language line "Achieved"
+ERROR - 2024-12-21 16:21:50 --> Could not find the language line "New SalePipeline"
+ERROR - 2024-12-21 16:21:50 --> Severity: Warning --> Undefined variable $product_id /var/www/html/application/views/admin/sale_pipelines/manage_pipelines.php 157
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:21:55 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:21:56 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:56 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:56 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:56 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:21:56 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-21 16:21:56 --> Could not find the language line "2025"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:22:01 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:22:01 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:01 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:01 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:01 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:22:06 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:22:07 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:07 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Segment"
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Product"
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Remarks"
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Product"
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:22:07 --> Could not find the language line "Segment"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:22:17 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:22:17 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:17 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Segment"
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Product"
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Remarks"
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Product"
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Sector"
+ERROR - 2024-12-21 16:22:18 --> Could not find the language line "Segment"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Orders"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-21 16:22:21 --> Could not find the language line "Products"
+ERROR - 2024-12-21 16:22:21 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:21 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-21 16:22:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
