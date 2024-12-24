@@ -8,6 +8,7 @@ class Contracts extends AdminController
     {
         parent::__construct();
         $this->load->model('contracts_model');
+        check_current_fiscal_year_id();
     }
 
     /* List all contracts */
@@ -49,12 +50,20 @@ class Contracts extends AdminController
     /* Edit contract or add new contract */
     public function contract($id = '')
     {
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
+
         if ($this->input->post()) {
             if ($id == '') {
                 if (staff_cant('create', 'contracts')) {
                     access_denied('contracts');
                 }
-                $id = $this->contracts_model->add($this->input->post());
+
+                $id = $this->contracts_model->add($this->input->post(),$current_year_id);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('contract')));
                     redirect(admin_url('contracts/contract/' . $id));
@@ -77,6 +86,7 @@ class Contracts extends AdminController
                 redirect(admin_url('contracts/contract/' . $id));
             }
         }
+
         if ($id == '') {
             $title = _l('add_new', _l('contract_lowercase'));
         } else {

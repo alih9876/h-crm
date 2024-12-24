@@ -85,7 +85,7 @@ class Contracts_model extends App_Model
      * @return  integer Insert ID
      * Add new contract
      */
-    public function add($data)
+    public function add($data,$current_year_id = null)
     {
         $data['dateadded'] = date('Y-m-d H:i:s');
         $data['addedfrom'] = get_staff_user_id();
@@ -118,6 +118,7 @@ class Contracts_model extends App_Model
 
         $data = hooks()->apply_filters('before_contract_added', $data);
 
+        $data['fiscal_year_id'] = $current_year_id;
         $this->db->insert(db_prefix() . 'contracts', $data);
         $insert_id = $this->db->insert_id();
 

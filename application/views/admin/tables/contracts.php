@@ -1,15 +1,18 @@
 <?php
 
 defined('BASEPATH') or exit('No direct script access allowed');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('contracts')
-    ->outputUsing(function ($params) {
+    ->outputUsing(function ($params) use ($fiscal_year_id) {
         extract($params);
 
         $base_currency = get_base_currency();
 
         $aColumns = [
             db_prefix() . 'contracts.id as id',
+            db_prefix() . 'contracts.fiscal_year_id as fiscal_year_id',
             'subject',
             get_sql_select_client_company(),
             db_prefix() . 'contracts_types.name as type_name',
@@ -59,9 +62,18 @@ return App_table::find('contracts')
         if ($clientid != '') {
             array_push($where, 'AND client=' . $this->ci->db->escape_str($clientid));
         }
+      
+
+        // if (staff_cant('view', 'contracts')) {
+        //     array_push($where, 'AND ' . db_prefix() . 'contracts.addedfrom=' . get_staff_user_id());
+        // }
 
         if (staff_cant('view', 'contracts')) {
-            array_push($where, 'AND ' . db_prefix() . 'contracts.addedfrom=' . get_staff_user_id());
+            array_push($where, 'AND ' . db_prefix() . 'contracts.addedfrom=' . get_staff_user_id()
+                        .'AND (tblcontracts.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (tblcontracts.fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         $aColumns = hooks()->apply_filters('contracts_table_sql_columns', $aColumns);
