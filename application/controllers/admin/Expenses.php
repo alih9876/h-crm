@@ -10,6 +10,7 @@ class Expenses extends AdminController
     {
         parent::__construct();
         $this->load->model('expenses_model');
+        check_current_fiscal_year_id();
     }
 
     public function index($id = '')
@@ -53,6 +54,12 @@ class Expenses extends AdminController
 
     public function expense($id = '')
     {
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             if ($id == '') {
                 if (staff_cant('create', 'expenses')) {
@@ -62,7 +69,7 @@ class Expenses extends AdminController
                     ]);
                     die;
                 }
-                $id = $this->expenses_model->add($this->input->post());
+                $id = $this->expenses_model->add($this->input->post(),$current_year_id);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('expense')));
                     echo json_encode([

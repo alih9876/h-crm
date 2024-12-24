@@ -1,6 +1,8 @@
 <?php
 
 defined('BASEPATH') or exit('No direct script access allowed');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 $aColumns = [];
 
@@ -12,6 +14,7 @@ $aColumns = array_merge($aColumns, [
     'description',
     'long_description',
     db_prefix() . 'items.rate as rate',
+    db_prefix() . 'items.fiscal_year_id as fiscal_year_id',
     't1.taxrate as taxrate_1',
     't2.taxrate as taxrate_2',
     'unit',
@@ -20,6 +23,13 @@ $aColumns = array_merge($aColumns, [
 
 $sIndexColumn = 'id';
 $sTable       = db_prefix() . 'items';
+
+$where  = [];
+
+
+    array_push($where, 'AND (tblitems.fiscal_year_id =' . $fiscal_year_id . ')');
+
+
 
 $join = [
     'LEFT JOIN ' . db_prefix() . 'taxes t1 ON t1.id = ' . db_prefix() . 'items.tax',
@@ -50,7 +60,7 @@ if (count($custom_fields) > 4) {
     @$this->ci->db->query('SET SQL_BIG_SELECTS=1');
 }
 
-$result  = data_tables_init($aColumns, $sIndexColumn, $sTable, $join, [], $additionalSelect);
+$result  = data_tables_init($aColumns, $sIndexColumn, $sTable, $join,$where, $additionalSelect);
 $output  = $result['output'];
 $rResult = $result['rResult'];
 

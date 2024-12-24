@@ -3,15 +3,18 @@
 defined('BASEPATH') or exit('No direct script access allowed');
 
 $this->ci->load->model('expenses_model');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('expenses')
-    ->outputUsing(function ($params) {
+    ->outputUsing(function ($params) use ($fiscal_year_id) {
         extract($params);
 
         $aColumns = [
             '1', // bulk actions
             db_prefix() . 'expenses.id as id',
             db_prefix() . 'expenses_categories.name as category_name',
+            db_prefix() . 'expenses.fiscal_year_id as fiscal_year_id',
             'amount',
             'expense_name',
             'file_name',
@@ -50,8 +53,16 @@ return App_table::find('expenses')
             array_push($where, 'AND ' . db_prefix() . 'expenses.clientid=' . $this->ci->db->escape_str($clientid));
         }
 
+        // if (staff_cant('view', 'expenses')) {
+        //     array_push($where, 'AND ' . db_prefix() . 'expenses.addedfrom=' . get_staff_user_id());
+        // }
+
         if (staff_cant('view', 'expenses')) {
-            array_push($where, 'AND ' . db_prefix() . 'expenses.addedfrom=' . get_staff_user_id());
+            array_push($where, 'AND ' . db_prefix() . 'expenses.addedfrom=' . get_staff_user_id()
+                                .'AND (tblexpenses.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (tblexpenses.fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         $sIndexColumn = 'id';

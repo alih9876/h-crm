@@ -11,6 +11,7 @@ class Subscriptions extends AdminController
         $this->load->model('subscriptions_model');
         $this->load->model('currencies_model');
         $this->load->model('taxes_model');
+        check_current_fiscal_year_id();
     }
 
     public function index()
@@ -41,9 +42,16 @@ class Subscriptions extends AdminController
             access_denied('Subscriptions Create');
         }
 
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $insert_id = $this->subscriptions_model->create([
                 'name'                => $this->input->post('name'),
+                'fiscal_year_id'      => $current_year_id,
                 'description'         => nl2br($this->input->post('description')),
                 'description_in_item' => $this->input->post('description_in_item') ? 1 : 0,
                 'date'                => $this->input->post('date') ? to_sql_date($this->input->post('date')) : null,

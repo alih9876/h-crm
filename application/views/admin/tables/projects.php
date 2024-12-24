@@ -1,9 +1,11 @@
 <?php
 
 defined('BASEPATH') or exit('No direct script access allowed');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('projects')
-    ->outputUsing(function ($params) {
+    ->outputUsing(function ($params) use ($fiscal_year_id) {
         extract($params);
 
         $hasPermissionEdit   = staff_can('edit',  'projects');
@@ -12,6 +14,7 @@ return App_table::find('projects')
 
         $aColumns = [
             db_prefix() . 'projects.id as id',
+            db_prefix() . 'projects.fiscal_year_id as fiscal_year_id',
             'name',
             get_sql_select_client_company(),
             '(SELECT GROUP_CONCAT(name SEPARATOR ",") FROM ' . db_prefix() . 'taggables JOIN ' . db_prefix() . 'tags ON ' . db_prefix() . 'taggables.tag_id = ' . db_prefix() . 'tags.id WHERE rel_id = ' . db_prefix() . 'projects.id and rel_type="project" ORDER by tag_order ASC) as tags',
@@ -39,8 +42,16 @@ return App_table::find('projects')
             array_push($where, ' AND clientid=' . $this->ci->db->escape_str($clientid));
         }
 
+        // if (staff_cant('view', 'projects')) {
+        //     array_push($where, ' AND ' . db_prefix() . 'projects.id IN (SELECT project_id FROM ' . db_prefix() . 'project_members WHERE staff_id=' . get_staff_user_id() . ')');
+        // }
+
         if (staff_cant('view', 'projects')) {
-            array_push($where, ' AND ' . db_prefix() . 'projects.id IN (SELECT project_id FROM ' . db_prefix() . 'project_members WHERE staff_id=' . get_staff_user_id() . ')');
+            array_push($where, ' AND ' . db_prefix() . 'projects.id IN (SELECT project_id FROM ' . db_prefix() . 'project_members WHERE staff_id=' . get_staff_user_id() . 
+            ')'.'AND (tblproposals.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (tblprojects.fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         $custom_fields = get_table_custom_fields('projects');

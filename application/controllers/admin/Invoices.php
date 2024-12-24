@@ -9,6 +9,7 @@ class Invoices extends AdminController
         parent::__construct();
         $this->load->model('invoices_model');
         $this->load->model('credit_notes_model');
+        check_current_fiscal_year_id();
     }
 
     /* Get all invoices in case user go on index page */
@@ -300,6 +301,13 @@ class Invoices extends AdminController
     /* Add new invoice or update existing */
     public function invoice($id = '')
     {
+
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $invoice_data = $this->input->post();
             if ($id == '') {
@@ -320,6 +328,7 @@ class Invoices extends AdminController
                     }
                 }
 
+                $invoice_data['fiscal_year_id'] = $current_year_id;
                 $id = $this->invoices_model->add($invoice_data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('invoice')));

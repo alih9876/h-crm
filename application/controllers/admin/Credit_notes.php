@@ -8,6 +8,7 @@ class Credit_notes extends AdminController
     {
         parent::__construct();
         $this->load->model('credit_notes_model');
+        check_current_fiscal_year_id();
     }
 
     /* Get all credit ntoes in case user go on index page */
@@ -102,12 +103,19 @@ class Credit_notes extends AdminController
         if (staff_cant('view', 'credit_notes') && staff_cant('view_own', 'credit_notes')) {
             access_denied('credit_notes');
         }
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $credit_note_data = $this->input->post();
             if ($id == '') {
                 if (staff_cant('create', 'credit_notes')) {
                     access_denied('credit_notes');
                 }
+                $credit_note_data['fiscal_year_id'] = $current_year_id;
                 $id = $this->credit_notes_model->add($credit_note_data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('credit_note')));

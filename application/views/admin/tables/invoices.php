@@ -3,9 +3,11 @@
 defined('BASEPATH') or exit('No direct script access allowed');
 
 $this->ci->load->model('invoices_model');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('invoices')
-    ->outputUsing(function ($params) {
+    ->outputUsing(function ($params) use ($fiscal_year_id) {
         extract($params);
         $project_id = $this->ci->input->post('project_id');
 
@@ -20,6 +22,7 @@ return App_table::find('invoices')
             '(SELECT GROUP_CONCAT(name SEPARATOR ",") FROM ' . db_prefix() . 'taggables JOIN ' . db_prefix() . 'tags ON ' . db_prefix() . 'taggables.tag_id = ' . db_prefix() . 'tags.id WHERE rel_id = ' . db_prefix() . 'invoices.id and rel_type="invoice" ORDER by tag_order ASC) as tags',
             'duedate',
             db_prefix() . 'invoices.status',
+            db_prefix() . 'invoices.fiscal_year_id as fiscal_year_id',
         ];
 
         $sIndexColumn = 'id';
@@ -55,10 +58,20 @@ return App_table::find('invoices')
             array_push($where, 'AND project_id=' . $this->ci->db->escape_str($project_id));
         }
 
+        // if (staff_cant('view', 'invoices')) {
+        //     $userWhere = 'AND ' . get_invoices_where_sql_for_staff(get_staff_user_id());
+        //     array_push($where, $userWhere);
+        // }
+
         if (staff_cant('view', 'invoices')) {
-            $userWhere = 'AND ' . get_invoices_where_sql_for_staff(get_staff_user_id());
+            $userWhere = 'AND ' . get_invoices_where_sql_for_staff(get_staff_user_id()
+                        .'AND (tblinvoices.fiscal_year_id =' . $fiscal_year_id . ')');
             array_push($where, $userWhere);
         }
+        else{
+            array_push($where, 'AND (tblinvoices.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+
 
         $aColumns = hooks()->apply_filters('invoices_table_sql_columns', $aColumns);
 

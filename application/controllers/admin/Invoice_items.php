@@ -10,6 +10,7 @@ class Invoice_items extends AdminController
     {
         parent::__construct();
         $this->load->model('invoice_items_model');
+        check_current_fiscal_year_id();
     }
 
     /* List all available items */
@@ -43,8 +44,15 @@ class Invoice_items extends AdminController
     /* Edit or update items / ajax request /*/
     public function manage()
     {
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if (staff_can('view',  'items')) {
             if ($this->input->post()) {
+
                 $data = $this->input->post();
                 if ($data['itemid'] == '') {
                     if (staff_cant('create', 'items')) {
@@ -52,6 +60,7 @@ class Invoice_items extends AdminController
                         echo _l('access_denied');
                         die;
                     }
+                    $data['fiscal_year_id'] = $current_year_id;
                     $id      = $this->invoice_items_model->add($data);
                     $success = false;
                     $message = '';

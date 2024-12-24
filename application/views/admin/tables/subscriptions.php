@@ -1,12 +1,15 @@
 <?php
 
 defined('BASEPATH') or exit('No direct script access allowed');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('subscriptions')
-    ->outputUsing(function () {
+    ->outputUsing(function ()  use ($fiscal_year_id) {
         $aColumns = [
             db_prefix() . 'subscriptions.id as id',
             db_prefix() . 'subscriptions.name as name',
+            db_prefix() . 'subscriptions.fiscal_year_id as fiscal_year_id',
             get_sql_select_client_company(),
             db_prefix() . 'projects.name as project_name',
             db_prefix() . 'subscriptions.status as status',
@@ -32,8 +35,17 @@ return App_table::find('subscriptions')
             array_push($where, 'AND ' . db_prefix() . 'subscriptions.clientid=' . $this->ci->db->escape_str($this->ci->input->get('client_id')));
         }
 
+        // if (staff_cant('view', 'subscriptions')) {
+        //     array_push($where, 'AND ' . db_prefix() . 'subscriptions.created_from=' . get_staff_user_id());
+        // }
+
         if (staff_cant('view', 'subscriptions')) {
-            array_push($where, 'AND ' . db_prefix() . 'subscriptions.created_from=' . get_staff_user_id());
+            array_push($where, 'AND ' . db_prefix() . 'subscriptions.created_from=' . get_staff_user_id()
+                        .'AND (tblsubscriptions.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (tblsubscriptions.fiscal_year_id =' . $fiscal_year_id . ')');
+
         }
 
         $join = [

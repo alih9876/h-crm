@@ -3,6 +3,9 @@
 defined('BASEPATH') or exit('No direct script access allowed');
 
 $this->ci->load->model('credit_notes_model');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
+
 $remainingAmountSelect = '(SELECT ' . db_prefix() . 'creditnotes.total - (
     (SELECT COALESCE(SUM(amount),0) FROM ' . db_prefix() . 'credits WHERE ' . db_prefix() . 'credits.credit_id=' . db_prefix() . 'creditnotes.id)
     +
@@ -11,7 +14,7 @@ $remainingAmountSelect = '(SELECT ' . db_prefix() . 'creditnotes.total - (
   )';
 
 return App_table::find('credit_notes')
-    ->outputUsing(function ($params) use($remainingAmountSelect) {
+    ->outputUsing(function ($params) use($remainingAmountSelect,$fiscal_year_id) {
         extract($params);
 
         $aColumns = [
@@ -19,6 +22,7 @@ return App_table::find('credit_notes')
             'date',
             get_sql_select_client_company(),
             db_prefix() . 'creditnotes.status as status',
+            db_prefix() . 'creditnotes.fiscal_year_id as fiscal_year_id',
             db_prefix() . 'projects.name as project_name',
             'reference_no',
             'total',
@@ -53,8 +57,16 @@ return App_table::find('credit_notes')
             array_push($where, 'AND ' . db_prefix() . 'creditnotes.clientid=' . $this->ci->db->escape_str($clientid));
         }
 
+        // if (staff_cant('view', 'credit_notes')) {
+        //     array_push($where, 'AND ' . db_prefix() . 'creditnotes.addedfrom=' . get_staff_user_id());
+        // }
+
         if (staff_cant('view', 'credit_notes')) {
-            array_push($where, 'AND ' . db_prefix() . 'creditnotes.addedfrom=' . get_staff_user_id());
+            array_push($where, 'AND ' . db_prefix() . 'creditnotes.addedfrom=' . get_staff_user_id()
+                        .'AND (tblcreditnotes.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (tblcreditnotes.fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         if ($project_id = $this->ci->input->get('project_id')) {

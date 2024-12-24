@@ -75,8 +75,11 @@ class Expenses_model extends App_Model
      * @param mixed $data All $_POST data
      * @return  mixed
      */
-    public function add($data)
+    public function add($data,$current_year_id = null)
     {
+        if($current_year_id != null){
+            $data['fiscal_year_id'] = $current_year_id;
+        }
         $data['date'] = to_sql_date($data['date']);
         $data['note'] = nl2br($data['note']);
         if (isset($data['billable'])) {

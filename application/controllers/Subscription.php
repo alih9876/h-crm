@@ -11,6 +11,7 @@ class Subscription extends ClientsController
         $this->load->model('subscriptions_model');
         $this->load->library('stripe_subscriptions');
         $this->load->library('stripe_core');
+    
     }
 
     public function index($hash = '')

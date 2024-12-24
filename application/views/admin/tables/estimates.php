@@ -2,9 +2,11 @@
 
 defined('BASEPATH') or exit('No direct script access allowed');
 $this->ci->load->model('estimates_model');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('estimates')
-    ->outputUsing(function ($params) {
+    ->outputUsing(function ($params) use($fiscal_year_id) {
         $clientid = $params['clientid'];
         $customFieldsColumns = $params['customFieldsColumns'];
 
@@ -22,6 +24,7 @@ return App_table::find('estimates')
             'expirydate',
             'reference_no',
             db_prefix() . 'estimates.status',
+            db_prefix() . 'estimates.fiscal_year_id as fiscal_year_id',
         ];
 
         $join = [
@@ -56,9 +59,18 @@ return App_table::find('estimates')
             array_push($where, 'AND project_id=' . $this->ci->db->escape_str($project_id));
         }
 
+        // if (staff_cant('view', 'estimates')) {
+        //     $userWhere = 'AND ' . get_estimates_where_sql_for_staff(get_staff_user_id());
+        //     array_push($where, $userWhere);
+        // }
+
         if (staff_cant('view', 'estimates')) {
-            $userWhere = 'AND ' . get_estimates_where_sql_for_staff(get_staff_user_id());
+            $userWhere = 'AND ' . get_estimates_where_sql_for_staff(get_staff_user_id()
+                        .'AND (tblestimates.fiscal_year_id =' . $fiscal_year_id . ')');
             array_push($where, $userWhere);
+        }
+        else{
+            array_push($where, 'AND (tblestimates.fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         $aColumns = hooks()->apply_filters('estimates_table_sql_columns', $aColumns);

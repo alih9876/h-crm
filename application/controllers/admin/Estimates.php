@@ -10,6 +10,7 @@ class Estimates extends AdminController
     {
         parent::__construct();
         $this->load->model('estimates_model');
+        check_current_fiscal_year_id();
     }
 
     /* Get all estimates in case user go on index page */
@@ -74,6 +75,12 @@ class Estimates extends AdminController
     /* Add new estimate or update existing */
     public function estimate($id = '')
     {
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $estimate_data = $this->input->post();
 
@@ -87,6 +94,7 @@ class Estimates extends AdminController
                 if (staff_cant('create', 'estimates')) {
                     access_denied('estimates');
                 }
+                $estimate_data['fiscal_year_id'] = $current_year_id;
                 $id = $this->estimates_model->add($estimate_data);
 
                 if ($id) {

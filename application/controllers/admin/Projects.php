@@ -14,6 +14,7 @@ class Projects extends AdminController
         $this->load->model('projects_model');
         $this->load->model('currencies_model');
         $this->load->helper('date');
+        check_current_fiscal_year_id();
     }
 
     public function index()
@@ -51,9 +52,15 @@ class Projects extends AdminController
 
     public function add_expense()
     {
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $this->load->model('expenses_model');
-            $id = $this->expenses_model->add($this->input->post());
+            $id = $this->expenses_model->add($this->input->post(),$current_year_id);
             if ($id) {
                 set_alert('success', _l('added_successfully', _l('expense')));
                 echo json_encode([
@@ -75,6 +82,12 @@ class Projects extends AdminController
             access_denied('Projects');
         }
 
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $data                = $this->input->post();
             $data['description'] = html_purify($this->input->post('description', false));
@@ -82,6 +95,8 @@ class Projects extends AdminController
                 if (staff_cant('create', 'projects')) {
                     access_denied('Projects');
                 }
+
+                $data['fiscal_year_id'] = $current_year_id;
                 $id = $this->projects_model->add($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('project')));
