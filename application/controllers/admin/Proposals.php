@@ -11,6 +11,7 @@ class Proposals extends AdminController
         parent::__construct();
         $this->load->model('proposals_model');
         $this->load->model('currencies_model');
+        check_current_fiscal_year_id();
     }
 
     public function index($proposal_id = '')
@@ -40,7 +41,8 @@ class Proposals extends AdminController
             }
 
             $this->load->view('admin/proposals/pipeline/manage', $data);
-        } else {
+        } 
+        else {
 
             // Pipeline was initiated but user click from home page and need to show table only to filter
             if ($this->input->get('status') && $isPipeline) {
@@ -135,12 +137,20 @@ class Proposals extends AdminController
 
     public function proposal($id = '')
     {
+
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $proposal_data = $this->input->post();
             if ($id == '') {
                 if (staff_cant('create', 'proposals')) {
                     access_denied('proposals');
                 }
+                $proposal_data['fiscal_year_id'] = $current_year_id;
                 $id = $this->proposals_model->add($proposal_data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('proposal')));
@@ -150,7 +160,8 @@ class Proposals extends AdminController
                         redirect(admin_url('proposals/list_proposals/' . $id));
                     }
                 }
-            } else {
+            } 
+            else {
                 if (staff_cant('edit', 'proposals')) {
                     access_denied('proposals');
                 }
@@ -165,9 +176,12 @@ class Proposals extends AdminController
                 }
             }
         }
+
+
         if ($id == '') {
             $title = _l('add_new', _l('proposal_lowercase'));
-        } else {
+        } 
+        else {
             $data['proposal'] = $this->proposals_model->get($id);
 
             if (!$data['proposal'] || !user_can_view_proposal($id)) {

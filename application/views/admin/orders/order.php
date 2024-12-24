@@ -158,7 +158,6 @@ $(function() {
 
     appValidateForm($('form'), {
         product_id: 'required',
-  
     });
 
 

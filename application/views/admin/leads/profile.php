@@ -371,6 +371,8 @@
         <div class="lead-edit<?php if (isset($lead)) {
                 echo ' hide';
             } ?>">
+
+        <div class = "row">
             <div class="col-md-4">
                 <?php
             $selected = '';
@@ -382,6 +384,7 @@
             echo render_leads_status_select($statuses, $selected, 'lead_add_edit_status');
           ?>
             </div>
+            
             <div class="col-md-4">
                 <?php
                     $selected = (isset($lead) ? $lead->source : get_option('leads_default_source'));
@@ -392,7 +395,7 @@
 
 
             <div class="col-md-4">
-                <div class="form-group">
+                <!-- <div class="form-group"> -->
                                 <label for="product_id"
                                         ><?php echo _l('Product'); ?></label>
                                 <select required id="product_id" name="product_id" data-live-search="true" data-width="100%"
@@ -410,40 +413,13 @@
                                     ><?php echo $prod['name'] ?></option>
                                         <?php  }  ?>
                                 </select>
-                </div>
+                <!-- </div> -->
             </div>
+        </div>
 
 
-
-            <div class="col-md-4">
-                <div class="form-group">
-                                <label for="department_id"
-                                        ><?php echo _l('Sector'); ?></label>
-                                <select id="department_id" name="department_id" data-live-search="true" data-width="100%"
-                                            class="selectpicker"
-                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                                            <?php $selected = (isset($lead) ? $lead->department_id : '');
-                                             ?>
-
-                                             <?php 
-                                            foreach ($departments as $key => $dept) { ?>
-                                                <option value="<?php echo $dept['departmentid'] ?>"
-                                    <?php if ($selected == $dept['departmentid']) {
-                                        echo 'selected';
-                                    } ?>
-                                    ><?php echo $dept['name'] ?></option>
-                                        <?php  }  ?>
-                                </select>
-                </div>
-            </div>
-
-
-
-
-           
-
-
-
+    
+        <div class = "row">
             <div class="col-md-4">
                 <div class="form-group">
                                 <label for="segment"
@@ -497,6 +473,31 @@
                }
                echo render_select('assigned', $members, ['staffid', ['firstname', 'lastname']], 'lead_add_edit_assigned', $selected, $assigned_attrs); ?>
             </div>
+
+
+
+            <div class="col-md-4">
+                <!-- <div class="form-group"> -->
+                                <label for="department_id"
+                                        ><?php echo _l('Sector'); ?></label>
+                                <select id="department_id" name="department_id" data-live-search="true" data-width="100%"
+                                            class="selectpicker"
+                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            <?php $selected = (isset($lead) ? $lead->department_id : '');
+                                             ?>
+
+                                             <?php 
+                                            foreach ($departments as $key => $dept) { ?>
+                                                <option value="<?php echo $dept['departmentid'] ?>"
+                                    <?php if ($selected == $dept['departmentid']) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo $dept['name'] ?></option>
+                                        <?php  }  ?>
+                                </select>
+                <!-- </div> -->
+            </div>
+        </div>
             <div class="clearfix"></div>
             <hr class="mtop5 mbot10" />
             <div class="col-md-12">

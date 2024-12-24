@@ -2,9 +2,11 @@
 
 defined('BASEPATH') or exit('No direct script access allowed');
 $this->ci->load->model('proposals_model');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 return App_table::find('proposals')
-    ->outputUsing(function ($params) {
+    ->outputUsing(function ($params) use ($fiscal_year_id) {
         extract($params);
 
         $baseCurrency = get_base_currency();
@@ -12,6 +14,7 @@ return App_table::find('proposals')
 
         $aColumns = [
             db_prefix() . 'proposals.id',
+            db_prefix() . 'proposals.fiscal_year_id as fiscal_year_id',
             'subject',
             'proposal_to',
             'total',
@@ -35,8 +38,16 @@ return App_table::find('proposals')
             $where[] = $filtersWhere;
         }
 
+        // if (staff_cant('view', 'proposals')) {
+        //     array_push($where, 'AND ' . get_proposals_sql_where_staff(get_staff_user_id()));
+        // }
+
         if (staff_cant('view', 'proposals')) {
-            array_push($where, 'AND ' . get_proposals_sql_where_staff(get_staff_user_id()));
+            array_push($where, 'AND ' . get_proposals_sql_where_staff(get_staff_user_id())
+                       .'AND (tblproposals.fiscal_year_id =' . $fiscal_year_id . ')');
+        }
+        else{
+            array_push($where, 'AND (tblproposals.fiscal_year_id =' . $fiscal_year_id . ')');
         }
 
         $join = [
