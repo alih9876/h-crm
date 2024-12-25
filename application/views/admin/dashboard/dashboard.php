@@ -24,6 +24,14 @@
                 <?php render_dashboard_widgets('top-12'); ?>
             </div>
 
+            <div class="col-md-12 mx-2" data-container="sales-pipeline">
+                <?php $this->load->view('admin/dashboard/widgets/sales_pipeline'); ?>
+            </div>
+
+            <div class="col-md-12 mx-2" data-container="sales-team">
+                <?php $this->load->view('admin/dashboard/widgets/sales_team'); ?>
+            </div>
+
             <?php hooks()->do_action('after_dashboard_top_container'); ?>
 
             <div class="col-md-6" data-container="middle-left-6">
