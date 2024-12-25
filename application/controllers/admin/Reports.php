@@ -59,6 +59,300 @@ class Reports extends AdminController
         $this->load->view('admin/reports/' . $type, $data);
     }
 
+
+
+
+    //////////////////////////////////////////////////////// NEW CODE //////////////////////////////////////////////
+    public function attendances()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Attendance Report');
+        $this->load->view('admin/reports/attendances', $data);
+    }
+
+
+    public function orderintakes()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Orderintakes Report');
+        $this->load->view('admin/reports/orderintakes', $data);
+    }
+
+
+
+
+    public function tam()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('TAM Report');
+        $this->load->view('admin/reports/tam', $data);
+    }
+
+
+
+    
+    public function lostorderanalysis()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Lost Order Analysis Report');
+        $this->load->view('admin/reports/lostorderanalysis', $data);
+    }
+
+
+
+    public function lostenquiryanalysis()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Lost Enquiry Analysis Report');
+        $this->load->view('admin/reports/lostenquiryanalysis', $data);
+    }
+
+
+
+    public function hitrates()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Hit Rates Report');
+        $this->load->view('admin/reports/hitrates', $data);
+    }
+
+
+    public function customercomplaints()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Customer Complaints Report');
+        $this->load->view('admin/reports/customercomplaints', $data);
+    }
+
+
+    public function challenges()
+    {
+        $data['mysqlVersion'] = $this->db->query('SELECT VERSION() as version')->row();
+        $data['sqlMode']      = $this->db->query('SELECT @@sql_mode as mode')->row();
+
+        if (is_using_multiple_currencies() || is_using_multiple_currencies(db_prefix() . 'creditnotes') || is_using_multiple_currencies(db_prefix() . 'estimates') || is_using_multiple_currencies(db_prefix() . 'proposals')) {
+            $this->load->model('currencies_model');
+            $data['currencies'] = $this->currencies_model->get();
+        }
+        $this->load->model('invoices_model');
+        $this->load->model('estimates_model');
+        $this->load->model('proposals_model');
+        $this->load->model('credit_notes_model');
+
+        $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
+        $data['invoice_statuses']      = $this->invoices_model->get_statuses();
+        $data['estimate_statuses']     = $this->estimates_model->get_statuses();
+        $data['payments_years']        = $this->reports_model->get_distinct_payments_years();
+        $data['estimates_sale_agents'] = $this->estimates_model->get_sale_agents();
+
+        $data['invoices_sale_agents'] = $this->invoices_model->get_sale_agents();
+
+        $data['proposals_sale_agents'] = $this->proposals_model->get_sale_agents();
+        $data['proposals_statuses']    = $this->proposals_model->get_statuses();
+
+        $data['invoice_taxes']     = $this->distinct_taxes('invoice');
+        $data['estimate_taxes']    = $this->distinct_taxes('estimate');
+        $data['proposal_taxes']    = $this->distinct_taxes('proposal');
+        $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $data['title'] = _l('Exorbitant Costing vs Market');
+        $this->load->view('admin/reports/challenges', $data);
+    }
+
+
+    ///////////////////////////////////////////////////////// NEW CODE /////////////////////////////////////////////////
+
+
+    
     /* Sales reportts */
     public function sales()
     {
