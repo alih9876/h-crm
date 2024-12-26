@@ -78,9 +78,9 @@
 		?>
 
 		<div class="form-group">
-		    <label for="active_language" class="control-label"><?php echo _l('Current Fiscal Year'); ?></label>
+		    <label for="active_language" class="control-label"><?php echo _l('Current Financial Year'); ?></label>
 		    <select name="current_fiscal_year_id" data-live-search="true" id="current_fiscal_year_id" class="form-control selectpicker" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-			<option value=""><?php echo "Select Fiscal Year"; ?></option>
+			<option value=""><?php echo "Select Financial Year"; ?></option>
 				<?php foreach($fiscal_years as $fiscal_year){
 		            ?>
 		            <option value="<?php echo e($fiscal_year['id']); ?>"  <?php if($fiscal_year['id'] == $current_year_id){echo ' selected'; } ?>><?php echo e(ucfirst($fiscal_year['year'])); ?></option>

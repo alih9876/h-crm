@@ -44,7 +44,8 @@ class Leads extends AdminController
         $data['summary']  = get_leads_summary();
         $data['statuses'] = $this->leads_model->get_status();
         $data['sources']  = $this->leads_model->get_source();
-        $data['title']    = _l('leads');
+        // $data['title']    = _l('leads');
+        $data['title']    = _l('Enquiries');
         $data['table'] = App_table::find('leads');
         // in case accesed the url leads/index/ directly with id - used in search
         $data['leadid']   = $id;
@@ -53,7 +54,7 @@ class Leads extends AdminController
 
             $current_year_id = get_current_fiscal_year_id();
             if($current_year_id == null){
-                set_alert('warning', _l('Current Fiscal Year Not Set'));
+                set_alert('warning', _l('Current Financial Year Not Set'));
                 redirect(admin_url('settings'));
             }
 
@@ -105,10 +106,10 @@ class Leads extends AdminController
             if ($id == '') {
                 $current_year_id = get_current_fiscal_year_id();
                 if($current_year_id == null){
-                    // set_alert('warning', _l('Current Fiscal Year Not Set'));
+                    // set_alert('warning', _l('Current Financial Year Not Set'));
                     // redirect(admin_url('settings'));
                     header('HTTP/1.0 404 Not Found');
-                    echo _l('Current Fiscal Year Not Set');
+                    echo _l('Current Financial Year Not Set');
                     die;
                 }
                 // $data['fiscal_year_id'] = $current_year_id;
@@ -132,7 +133,8 @@ class Leads extends AdminController
                 $this->input->post()['sequence_no'] = $next_sequence_no;
             
                 $id      = $this->leads_model->add($this->input->post(),$current_year_id,$lead_no,$next_sequence_no);
-                $message = $id ? _l('added_successfully', _l('lead')) : '';
+                // $message = $id ? _l('added_successfully', _l('lead')) : '';
+                $message = $id ? _l('added_successfully', _l('Enquiry')) : '';
 
                 echo json_encode([
                     'success'  => $id ? true : false,
@@ -154,7 +156,7 @@ class Leads extends AdminController
                         'rel_type' => 'lead',
                         'rel_id'   => $id, ]) > 0 && ($emailOriginal != $emailNow) && $emailNow != '') ? true : false;
 
-                    $message = _l('updated_successfully', _l('lead'));
+                    $message = _l('updated_successfully', _l('Enquiry'));
                 }
                 echo json_encode([
                     'success'          => $success,
@@ -183,7 +185,7 @@ class Leads extends AdminController
 
         // $current_year_id = get_current_fiscal_year_id();
         // if($current_year_id == null){
-        //     set_alert('warning', _l('Current Fiscal Year Not Set'));
+        //     set_alert('warning', _l('Current Financial Year Not Set'));
         //     redirect(admin_url('settings'));
         // }
         // $data['fiscal_year_id'] = $current_year_id;
@@ -984,7 +986,8 @@ class Leads extends AdminController
             access_denied('Leads Sources');
         }
         $data['sources'] = $this->leads_model->get_source();
-        $data['title']   = 'Leads sources';
+        // $data['title']   = 'Leads sources';
+        $data['title']   = 'Enquiry sources';
         $this->load->view('admin/leads/manage_sources', $data);
     }
 
@@ -1006,7 +1009,7 @@ class Leads extends AdminController
 
                 if (!$inline) {
                     if ($id) {
-                        set_alert('success', _l('added_successfully', _l('lead_source')));
+                        set_alert('success', _l('added_successfully', _l('Enquiry Source')));
                     }
                 } else {
                     echo json_encode(['success' => $id ? true : false, 'id' => $id]);
@@ -1016,7 +1019,7 @@ class Leads extends AdminController
                 unset($data['id']);
                 $success = $this->leads_model->update_source($data, $id);
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('lead_source')));
+                    set_alert('success', _l('updated_successfully', _l('Enquiry Source')));
                 }
             }
         }
@@ -1033,11 +1036,12 @@ class Leads extends AdminController
         }
         $response = $this->leads_model->delete_source($id);
         if (is_array($response) && isset($response['referenced'])) {
-            set_alert('warning', _l('is_referenced', _l('lead_source_lowercase')));
+            // set_alert('warning', _l('is_referenced', _l('lead_source_lowercase')));
+            set_alert('warning', _l('is_referenced', _l('enquiry source')));
         } elseif ($response == true) {
-            set_alert('success', _l('deleted', _l('lead_source')));
+            set_alert('success', _l('deleted', _l('Enquiry Source')));
         } else {
-            set_alert('warning', _l('problem_deleting', _l('lead_source_lowercase')));
+            set_alert('warning', _l('problem_deleting', _l('enquiry source')));
         }
         redirect(admin_url('leads/sources'));
     }
@@ -1050,7 +1054,8 @@ class Leads extends AdminController
             access_denied('Leads Statuses');
         }
         $data['statuses'] = $this->leads_model->get_status();
-        $data['title']    = 'Leads statuses';
+        // $data['title']    = 'Leads statuses';
+        $data['title']    = 'Enquiry statuses';
         $this->load->view('admin/leads/manage_statuses', $data);
     }
 
@@ -1070,7 +1075,7 @@ class Leads extends AdminController
                 $id = $this->leads_model->add_status($data);
                 if (!$inline) {
                     if ($id) {
-                        set_alert('success', _l('added_successfully', _l('lead_status')));
+                        set_alert('success', _l('added_successfully', _l('Enquiry Status')));
                     }
                 } else {
                     echo json_encode(['success' => $id ? true : false, 'id' => $id]);
@@ -1080,7 +1085,7 @@ class Leads extends AdminController
                 unset($data['id']);
                 $success = $this->leads_model->update_status($data, $id);
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('lead_status')));
+                    set_alert('success', _l('updated_successfully', _l('Enquiry Status')));
                 }
             }
         }
@@ -1097,11 +1102,11 @@ class Leads extends AdminController
         }
         $response = $this->leads_model->delete_status($id);
         if (is_array($response) && isset($response['referenced'])) {
-            set_alert('warning', _l('is_referenced', _l('lead_status_lowercase')));
+            set_alert('warning', _l('is_referenced', _l('enquiry status')));
         } elseif ($response == true) {
-            set_alert('success', _l('deleted', _l('lead_status')));
+            set_alert('success', _l('deleted', _l('Enquiry Status')));
         } else {
-            set_alert('warning', _l('problem_deleting', _l('lead_status_lowercase')));
+            set_alert('warning', _l('problem_deleting', _l('enquiry status')));
         }
         redirect(admin_url('leads/statuses'));
     }
@@ -1234,7 +1239,8 @@ class Leads extends AdminController
 
             $success = $this->leads_model->update_email_integration($data);
             if ($success) {
-                set_alert('success', _l('leads_email_integration_updated'));
+                // set_alert('success', _l('leads_email_integration_updated'));
+                set_alert('success', _l('Enquiry Email Intregration'));
             }
             redirect(admin_url('leads/email_integration'));
         }
@@ -1247,10 +1253,10 @@ class Leads extends AdminController
             'is_not_staff' => 0,
         ]);
 
-        $data['title'] = _l('leads_email_integration');
+        $data['title'] = _l('Enquiry Email Intregration');
         $data['mail']  = $this->leads_model->get_email_integration();
 
-        $data['bodyclass'] = 'leads-email-integration';
+        $data['bodyclass'] = 'Enquiry Email Intregration';
         $this->load->view('admin/leads/email_integration', $data);
     }
 
@@ -1395,7 +1401,8 @@ class Leads extends AdminController
         }
 
         if ($this->input->post('mass_delete')) {
-            set_alert('success', _l('total_leads_deleted', $total_deleted));
+            // set_alert('success', _l('total_leads_deleted', $total_deleted));
+            set_alert('success', _l('Total enquiries deleted', $total_deleted));
         }
     }
 

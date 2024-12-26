@@ -10,7 +10,7 @@
                         <a href="<?php echo admin_url('fiscalyear/fiscalyear'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
                             <i class="fa-regular fa-plus tw-mr-1"></i>
-                            <?php echo _l('New Fiscal Year'); ?>
+                            <?php echo _l('New Financial Year'); ?>
                         </a>
                     <?php } ?>
     

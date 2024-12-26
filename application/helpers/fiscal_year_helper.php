@@ -23,7 +23,7 @@ function check_current_fiscal_year_id()
     $result= get_instance()->fiscal_year_model->get_fiscal_year_id();
    
     if( $result == null){
-        set_alert('warning', _l('Current Fiscal Year Not Set'));
+        set_alert('warning', _l('Current Financial Year Not Set'));
         redirect(admin_url('settings'));
     }
     // return get_instance()->fiscal_year_model->get_fiscal_year_id();

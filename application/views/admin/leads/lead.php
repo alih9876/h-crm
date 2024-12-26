@@ -9,12 +9,12 @@
     } elseif (!empty($lead->company)) {
         $name = $lead->company;
     } else {
-        $name = _l('lead');
+        $name = _l('Enquiry');
     }
     // echo '#' . $lead->id . ' - ' . $name;
     echo '#' . $lead->lead_no . ' - ' . $name;
 } else {
-    echo _l('add_new', _l('lead_lowercase'));
+    echo _l('add_new', _l('enquiry'));
 }
 
 if (isset($lead)) {

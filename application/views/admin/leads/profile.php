@@ -147,7 +147,7 @@
             <div class="col-md-4 col-xs-12 lead-information-col">
                 <div class="lead-info-heading">
                     <h4>
-                        <?php echo _l('lead_info'); ?>
+                        <?php echo _l('Enquiry Information'); ?>
                     </h4>
                 </div>
                 <dl>
@@ -175,7 +175,7 @@
                     <dd class="tw-text-neutral-900 tw-mt-1">
                         <?php echo(isset($lead) && $lead->phonenumber != '' ? '<a href="tel:' . e($lead->phonenumber) . '">' . e($lead->phonenumber) . '</a>' : '-') ?>
                     </dd>
-                    <dt class="lead-field-heading tw-font-medium tw-text-neutral-500"><?php echo _l('lead_value'); ?>
+                    <dt class="lead-field-heading tw-font-medium tw-text-neutral-500"><?php echo _l('Enquiry value'); ?>
                     </dt>
                     <dd class="tw-text-neutral-900 tw-mt-1">
                         <?php echo(isset($lead) && $lead->lead_value != 0 ? e(app_format_money($lead->lead_value, $base_currency->id)) : '-') ?>
@@ -540,7 +540,7 @@
                 $value = (isset($lead) ? $lead->phonenumber : ''); ?>
                 <?php echo render_input('phonenumber', 'lead_add_edit_phonenumber', $value); ?>
                 <div class="form-group">
-                    <label for="lead_value"><?php echo _l('lead_value'); ?></label>
+                    <label for="lead_value"><?php echo _l('Enquiry value'); ?></label>
                     <div class="input-group" data-toggle="tooltip" title="<?php echo _l('lead_value_tooltip'); ?>">
                         <input type="number" class="form-control" name="lead_value" value="<?php if (isset($lead)) {
                 echo $lead->lead_value;

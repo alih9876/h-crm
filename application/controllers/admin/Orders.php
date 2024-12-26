@@ -36,7 +36,7 @@ class Orders extends AdminController
 
         $current_year_id = get_current_fiscal_year_id();
         if($current_year_id == null){
-            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
       
@@ -68,7 +68,7 @@ class Orders extends AdminController
         }
         $current_year_id = get_current_fiscal_year_id();
         if($current_year_id == null){
-            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
 

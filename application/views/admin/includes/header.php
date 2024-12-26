@@ -149,7 +149,7 @@
                     <br>
                       <span
                             class="tw-leading-none tw-px-1 tw-py-0.5 tw-text-xs bg-warning tw-right-1 tw-top-2.5">
-                            <?php echo _l("Current Fisal Year : "); ?>
+                            <?php echo _l("Current Financial Year : "); ?>
                             <?php echo _l($current_fiscal_year ? $current_fiscal_year : 'Not Set'); ?>
                     </span>
                   

@@ -21,12 +21,13 @@
                         <div class="row">
                             <div class="col-md-3">
                                 <?php
-                                    echo render_select('view_status', $statuses, ['id', 'name'], '', '', ['data-width' => '100%', 'data-none-selected-text' => _l('leads_dt_status')]);
+                                                                    // echo render_select('view_status', $statuses, ['id', 'name'], '', '', ['data-width' => '100%', 'data-none-selected-text' => _l('leads_dt_status')]);
+                                    echo render_select('view_status', $statuses, ['id', 'name'], '', '', ['data-width' => '100%', 'data-none-selected-text' => _l('Enquiry dt status')]);
                                 ?>
                             </div>
                             <div class="col-md-3">
                                 <?php
-                                    echo render_select('view_source', $sources, ['id', 'name'], '', '', ['data-width' => '100%', 'data-none-selected-text' => _l('leads_source')]);
+                                    echo render_select('view_source', $sources, ['id', 'name'], '', '', ['data-width' => '100%', 'data-none-selected-text' => _l('Enquiry source')]);
                                 ?>
                             </div>
                             <div class="col-md-3">

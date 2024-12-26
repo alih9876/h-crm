@@ -54,7 +54,7 @@ class VisitPlans extends AdminController
         // $data['sources']  = $this->leads_model->get_source();
         $current_year_id = get_current_fiscal_year_id();
         if($current_year_id == null){
-            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
       
@@ -103,7 +103,7 @@ class VisitPlans extends AdminController
 
         $current_year_id = get_current_fiscal_year_id();
         if($current_year_id == null){
-            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
         

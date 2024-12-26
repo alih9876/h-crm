@@ -53,7 +53,8 @@ function app_init_admin_sidebar_menu_items()
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('leads', [
-            'name'     => _l('als_leads'),
+            // 'name'     => _l('als_leads'),
+            'name'     => _l('Enquiries'),
             'href'     => admin_url('leads'),
             'icon'     => 'fa fa-tty',
             'position' => 20,
@@ -101,7 +102,7 @@ function app_init_admin_sidebar_menu_items()
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('fiscal_year', [
-            'name'     => _l('Fiscal Year'),
+            'name'     => _l('Financial Year'),
             'href'     => admin_url('fiscalyear'),
             'icon'     => 'fa fa-tty',
             'position' => 40,
