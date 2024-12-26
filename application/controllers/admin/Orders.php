@@ -90,7 +90,8 @@ class Orders extends AdminController
                     $productCode = $getProduct->code;
                     // Get the next sequence number
                     $next_sequence_no = $this->orders_model->get_next_sequence_no();
-                    $order_no = $productCode.$current_year.$next_sequence_no;
+                    $lastTwoDigits = substr($current_year, -2); // Extract the last two digits
+                    $order_no = $productCode.$lastTwoDigits.$next_sequence_no;
                     $data['order_no'] = $order_no;
                     $data['sequence_no'] = $next_sequence_no;
                 }

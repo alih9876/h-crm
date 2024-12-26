@@ -42,7 +42,13 @@
                                                         <?php echo _l('Code'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Category'); ?>
+                                                        <?php echo _l('Type'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Quantity'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Amount'); ?>
                                                     </th>
                                                 </tr>
                                             </thead>
@@ -54,12 +60,17 @@
                                                         </td>
                                                     <td>
                                                     
-                                                            <span>
+                                                        <a
+                                                        href="<?php echo admin_url(); ?>products/view/<?php echo e($product['id']); ?>">
                                                             <?php echo e($product['name']); ?>
-                                                            </span>
+                                                        </a>
                                                      
                                                             <div class="row-options">
-                                                             
+                                                                <?php if (staff_can('view',  'products')) { ?>
+                                                                <a href="<?php echo admin_url(); ?>products/view/<?php echo e($product['id']); ?>" class="view-item-group">
+                                                                    <?php echo _l('view'); ?>
+                                                                </a>
+                                                                <?php } ?>
                                                                 <?php if (staff_can('edit',  'products')) { ?>
                                                                 | 
                                                                 <a href="<?php echo admin_url(); ?>products/product/<?php echo e($product['id']); ?>" class="edit-item-group">
@@ -88,6 +99,21 @@
                                                     <?php echo e($product['category_name']); ?>
                                                     </span>
                                                     </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($product['quantity']?$product['quantity'].' Nos':''); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($product['amount']?$product['amount'].' Mil' : ''); ?>
+                                                    </span>
+                                                    </td>
+
 
                                                         
                                                    </tr>
@@ -135,9 +161,9 @@
 
 
                                 <div class="form-group">
-                                        <label for="product_category_id" class="control-label"><?php echo _l('Category'); ?></label>
+                                        <label for="product_category_id" class="control-label"><?php echo _l('Type'); ?></label>
                                         <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
-                                        <option value=""><?php echo "Select Category"; ?></option>
+                                        <option value=""><?php echo "Select Type"; ?></option>
                                         <?php foreach($product_categories as $category){
 
                                             ?>
@@ -149,6 +175,26 @@
 
                      
                             
+
+                                <div class="form-group">
+                                                <?php echo render_input('quantity', 'Quantity', isset($product) ? $product->quantity : '', 'number'); ?>
+                                          
+                                </div>
+
+
+
+                                <div class="form-group">
+                                                <?php echo render_input('amount', 'Amount', isset($product) ? $product->amount : '', 'number'); ?>
+                                          
+                                </div>
+
+
+                                <div class="form-group">
+                                                <?php echo render_textarea('description', 'Description', isset($product) ? $product->description : ''); ?>
+
+
+                                </div>
+
                                 </div>
                                 <div class="modal-footer">
                                     <button type="button" class="btn btn-default" data-dismiss="modal"><?php echo _l('close'); ?></button>

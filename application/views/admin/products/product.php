@@ -39,7 +39,7 @@
                     <div>
                         <div class="col-md-12">
                         <div class="form-group">
-                            <label for="product_category_id" class=""><?php echo _l('Category'); ?></label>
+                            <label for="product_category_id" class=""><?php echo _l('Type'); ?></label>
                           
 
                             <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
@@ -54,6 +54,37 @@
                         </div>
                     </div>
 
+
+                    <div>
+                    <div class="col-md-12">
+                    <div class="form-group">
+                                <?php echo render_input('quantity', 'Quantity', isset($product) ? $product->quantity : '', 'number'); ?>
+                                          
+                    </div>
+                    </div>
+                    </div>
+
+
+
+                    <div>
+                    <div class="col-md-12">
+                    <div class="form-group">
+                                <?php echo render_input('amount', 'Amount', isset($product) ? $product->amount : '', 'number'); ?>
+                                          
+                    </div>
+                    </div>
+                    </div>
+
+
+                    <div>
+                    <div class="col-md-12">
+                    <div class="form-group">
+                                <?php echo render_textarea('description', 'Description', isset($product) ? $product->description : ''); ?>
+
+
+                    </div>
+                    </div>
+                    </div>
                               
                 </div>
                 </div>

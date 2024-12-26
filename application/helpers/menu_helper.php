@@ -114,8 +114,8 @@ function app_init_admin_sidebar_menu_items()
     
 
     if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('product_categories', [
-            'name'     => _l('Product Categories'),
+        $CI->app_menu->add_sidebar_menu_item('product_types', [
+            'name'     => _l('Product Types'),
             'href'     => admin_url('productcategories'),
             'icon'     => 'fa fa-tty',
             'position' => 45,

@@ -35,6 +35,38 @@ class Products_model extends App_Model
     }
 
 
+    public function get_attachments($id = '', $where = [])
+    {
+        $this->db->select(db_prefix() . 'products.name as product_name,' . db_prefix() . 'products.id as product_id,' . db_prefix() . 'product_attachments.id as attachment_id,' . db_prefix() . 'product_attachments.file_name as attachment_name,' . db_prefix() . 'product_attachments.filetype as attachment_type');
+        $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'product_attachments.product_id', 'left');
+
+        $this->db->where($where);
+     
+
+        if (is_numeric($id)) {
+            $this->db->where(db_prefix() . 'product_attachments.product_id', $id);
+            $attachments = $this->db->get(db_prefix() . 'product_attachments')->result_array();
+            return $attachments;
+        }
+
+        return $this->db->get(db_prefix() . 'product_attachments')->result_array();
+    }
+
+
+
+    public function is_exists_with_id($product_id)
+    {
+       
+        $member = total_rows(db_prefix() . 'products', [
+            'id' => $product_id,
+        ]);
+        if ($member > 0) {
+            return true;
+        }
+        return false;
+    }
+
+
 
 
 
@@ -71,6 +103,9 @@ class Products_model extends App_Model
         $data1['name'] = $data['name']; 
         $data1['code'] = $data['code']; 
         $data1['product_category_id'] = $data['product_category_id']; 
+        $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
+        $data1['amount'] = $data['amount']?$data['amount']:null; 
+        $data1['description'] = $data['description']; 
       
         $this->db->insert(db_prefix() . 'products', $data1);
         $insert_id = $this->db->insert_id();
@@ -88,7 +123,10 @@ class Products_model extends App_Model
     {
         $data1['name'] = $data['name']; 
         $data1['code'] = $data['code']; 
-        $data1['product_category_id'] = $data['product_category_id']; 
+        $data1['product_category_id'] = $data['product_category_id'];
+        $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
+        $data1['amount'] = $data['amount']?$data['amount']:null; 
+        $data1['description'] = $data['description']; 
 
         $this->db->where('id', $id);
         $this->db->update(db_prefix() . 'products', $data1);

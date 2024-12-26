@@ -141,6 +141,39 @@ class Products extends AdminController
 
  
 
+    public function view($id)
+    {
+      
+        if (staff_can('view', 'products') || $this->products_model->is_exists_with_id($id)) {
+          
+
+            close_setup_menu();
+            $product = $this->products_model->get_products($id);
+         
+
+            if (!$product) {
+                blank_page(_l('Product Not Found'));
+            }
+
+            $productAttachments = $this->products_model->get_attachments($product->id);
+      
+            $data['product_attachments'] = $productAttachments;
+            $data['product']  = $product;
+            $data['currency'] = $this->projects_model->get_currency($id);
+            $data['staff']   = $this->staff_model->get('', ['active' => 1]);
+        
+
+            $data['title']          = _l('Product Code.').$data['product']->code;
+        
+            $this->load->view('admin/products/view', $data);
+        } else {
+            access_denied('SaleReviewMeetings');
+        }
+    }
+
+
+
+
     public function delete_product($product_id)
     {
         if (staff_can('delete', 'products')) {

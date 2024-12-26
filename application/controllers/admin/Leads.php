@@ -117,11 +117,12 @@ class Leads extends AdminController
                 $product_id = $this->input->post()['product_id'];
                 if($product_id){
                     $current_year = get_current_fiscal_year();
+                    $lastTwoDigits = substr($current_year, -2); // Extract the last two digits
                     $getProduct =$this->products_model->get_products($product_id);
                     $productCode = $getProduct->code;
                     // Get the next sequence number
                     $next_sequence_no = $this->leads_model->get_next_sequence_no();
-                    $lead_no = $productCode.$current_year.$next_sequence_no;
+                    $lead_no = $productCode.$lastTwoDigits.$next_sequence_no;
                 }
                 else{
                     header('HTTP/1.0 404 Not Found');
