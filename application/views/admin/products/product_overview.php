@@ -79,44 +79,55 @@
 
 
 
-        <?php if(!empty($sale_meeting_updates)){ ?>
+        <?php if(!empty($product_attachments)){ ?>
                 <div class="row">
                     <hr class="hr-panel-separator" />
                     <div align="center" class="col-md-12">
                         <h5 class="tw-font-semibold tw-text-base tw-mb-4">
-                            <?php echo _l('Meeting Updates'); ?>
+                            <?php echo _l('Attachments'); ?>
                         </h5>
                         <hr class="hr-panel-separator" />
                     </div>
 
 
-                    <div class="col-md-12">
-                        <table class="table table-bordered table-striped tw-text-sm">
-                            <thead>
-                                <tr>
-                                    <th class="tw-text-neutral-500"><?php echo _l('#'); ?></th>
-                                    <th class="tw-text-neutral-500"><?php echo _l('Date'); ?></th>
-                                    <th class="tw-text-neutral-500"><?php echo _l('Edit By'); ?></th>
-                                    <th class="tw-text-neutral-500"><?php echo _l('Detail'); ?></th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <?php foreach ($sale_meeting_updates as $key=> $update) { ?>
-                                    <tr>
-                                        <td class="tw-text-neutral-900"><?php echo e($key+1); ?></td>
-                                        <td class="tw-text-neutral-900">
-                                            <?php
-                                                  $dateTime = new DateTime($update['meeting_update_date']);
-                                             ?>                                 
-                                            <?php  echo e($dateTime->format('d/m/Y')); ?>
-                                        </td>
-                                        <td class="tw-text-neutral-900"><?php echo e($update['member_first_name'].' '.$update['member_last_name']); ?></td>
-                                        <td class="tw-text-neutral-900"><?php echo e($update['meeting_update_detail']); ?></td>
-                                    </tr>
-                                <?php } ?>
-                            </tbody>
-                        </table>
-                    </div>
+        <?php if (count($product_attachments) > 0) {
+                        echo ' <div class="col-md-12">';
+                        foreach ($product_attachments as $attachment) {
+                           $path     = get_upload_path_by_type('product') . $product->id . '/' . $attachment['attachment_name'];
+                           $is_image = is_image($path);
+
+                           if ($is_image) {
+                               echo '<div class="preview_image">';
+                           } ?>
+                                        <a href="<?php echo site_url('download/file/product/' . $attachment['attachment_id']); ?>"
+                                            class="display-block mbot5" 
+                                            <?php if ($is_image) 
+                                        { ?>
+                                            data-lightbox="attachment-product-<?php echo e($product->id); ?>" 
+                                            <?php 
+                                        } ?>
+                                        >
+                                            <i class="<?php echo get_mime_class($attachment['attachment_type']); ?>"></i>
+                                            <?php echo e($attachment['attachment_name']); ?>
+                                            <?php if ($is_image) { ?>
+                                            <img class="mtop5"
+                                                src="<?php echo site_url('download/preview_image?path=' . protected_file_url_by_path($path) . '&type=' . $attachment['attachment_type']); ?>"
+                                                alt =<?php echo $attachment['attachment_name'] ?>>
+                                            <?php } ?>
+                                        </a>
+                                        <?php if ($is_image) {
+                               echo '</div>';
+                           }
+                           if (is_admin() || (!is_admin() && get_option('allow_non_admin_staff_to_delete_product_attachments') == '1')) {
+                               echo '<a href="' . admin_url('products/delete_attachment/' . $attachment['attachment_id']) . '" class="text-danger _delete">' . _l('delete') . '</a>';
+                           }
+                           echo '<hr />';
+                           echo '</div>'; 
+                   
+                   ?>
+                <?php
+               }
+        } ?>
                 </div>
         <?php  } ?>
             </div>

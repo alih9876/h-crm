@@ -871,7 +871,8 @@ class Tickets_model extends App_Model
             }
             if ($pipe_attachments != false) {
                 $this->process_pipe_attachments($pipe_attachments, $ticketid);
-            } else {
+            } 
+            else {
                 $attachments = handle_ticket_attachments($ticketid);
                 if ($attachments) {
                     $this->insert_ticket_attachments_to_database($attachments, $ticketid);

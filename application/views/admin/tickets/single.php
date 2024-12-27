@@ -615,12 +615,14 @@
                                     }
                                 ?>
                                 </div>
-                                <?php if (count($ticket->attachments) > 0) {
+
+
+        <?php if (count($ticket->attachments) > 0) {
                echo '<hr />';
                foreach ($ticket->attachments as $attachment) {
                    $path     = get_upload_path_by_type('ticket') . $ticket->ticketid . '/' . $attachment['file_name'];
                    $is_image = is_image($path);
-
+                    
                    if ($is_image) {
                        echo '<div class="preview_image">';
                    } ?>
@@ -643,7 +645,9 @@
                    echo '<hr />'; ?>
                                 <?php
                }
-           } ?>
+    } ?>
+
+
                             </div>
                         </div>
                     </div>

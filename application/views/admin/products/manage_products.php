@@ -144,7 +144,7 @@
                                     </button>
                                     <h4 class="modal-title" id="product_category_modal_label"><?php echo _l('New Product'); ?></h4>
                                 </div>
-                                <?php echo form_open($this->uri->uri_string().'/product', ['id' => 'product_form']); ?>
+                                <?php echo form_open_multipart($this->uri->uri_string().'/product', ['id' => 'product_form']); ?>
                                 <div class="modal-body">
                                 <div class="form-group">
                                                     <?php echo render_input('name', 'Name', isset($product) ? $product->name : '', 'text'); ?>
@@ -191,9 +191,29 @@
 
                                 <div class="form-group">
                                                 <?php echo render_textarea('description', 'Description', isset($product) ? $product->description : ''); ?>
-
-
                                 </div>
+
+                            <div class="row attachments">
+                                <div class="attachment">
+                                    <div class="form-group">
+                                                    <label for="attachment"
+                                                        class="control-label"><?php echo _l('Attachments'); ?></label>
+                                                    <div class="input-group">
+                                                        <input type="file"
+                                                            extension="<?php echo str_replace(['.', ' '], '', get_option('product_attachments_file_extensions')); ?>"
+                                                            filesize="<?php echo file_upload_max_size(); ?>"
+                                                            class="form-control" name="attachments[0]"
+                                                            accept="<?php echo get_product_form_accepted_mimes(); ?>">
+                                                        <span class="input-group-btn">
+                                                            <button class="btn btn-default add_more_attachments"
+                                                                data-max="<?php echo get_option('maximum_allowed_product_attachments'); ?>"
+                                                                type="button"><i class="fa fa-plus"></i></button>
+                                                        </span>
+                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                                     
 
                                 </div>
                                 <div class="modal-footer">

@@ -172,6 +172,7 @@
                                 </div>
                                 <div class="clearfix"></div>
                                 <?php echo render_textarea('message', '', '', [], [], '', 'tinymce'); ?>
+                                
                                 <div class="attachments_area">
                                     <div class="row attachments">
                                         <div class="attachment">

@@ -222,6 +222,27 @@ function get_ticket_form_accepted_mimes()
     return $all_form_ext;
 }
 
+
+function get_product_form_accepted_mimes()
+{
+    $product_allowed_extensions = get_option('product_attachments_file_extensions');
+
+    $_product_allowed_extensions = array_map(function ($ext) {
+        return trim($ext);
+    }, explode(',', $product_allowed_extensions));
+
+    $all_form_ext = str_replace([' '], '', $product_allowed_extensions);
+
+    if (is_array($_product_allowed_extensions)) {
+        foreach ($_product_allowed_extensions as $ext) {
+            $all_form_ext .= ',' . get_mime_by_extension($ext);
+        }
+    }
+
+    return $all_form_ext;
+}
+
+
 function ticket_message_save_as_predefined_reply_javascript()
 {
     if (!is_admin() && get_option('staff_members_save_tickets_predefined_replies') == '0') {

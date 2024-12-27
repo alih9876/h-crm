@@ -3,7 +3,7 @@
 <div id="wrapper">
     <div class="content">
         <div class="row">
-            <?php echo form_open($this->uri->uri_string(), ['id' => 'product_form']); ?>
+            <?php echo form_open_multipart($this->uri->uri_string(), ['id' => 'product_form']); ?>
 
             <div class="col-md-8 col-md-offset-2">
                 <h4 class="tw-mt-0 tw-font-semibold tw-text-lg tw-text-neutral-700">
@@ -86,7 +86,75 @@
                     </div>
                     </div>
                               
+
+                    <div>
+                    <div class="col-md-12">
+                    <div class="row attachments">
+                                <div class="attachment">
+                                    <div class="form-group">
+                                                    <label for="attachment"
+                                                        class="control-label"><?php echo _l('Attachments'); ?></label>
+                                                    <div class="input-group">
+                                                        <input type="file"
+                                                            extension="<?php echo str_replace(['.', ' '], '', get_option('product_attachments_file_extensions')); ?>"
+                                                            filesize="<?php echo file_upload_max_size(); ?>"
+                                                            class="form-control" name="attachments[0]"
+                                                            accept="<?php echo get_product_form_accepted_mimes(); ?>">
+                                                        <span class="input-group-btn">
+                                                            <button class="btn btn-default add_more_attachments"
+                                                                data-max="<?php echo get_option('maximum_allowed_product_attachments'); ?>"
+                                                                type="button"><i class="fa fa-plus"></i></button>
+                                                        </span>
+                                                    </div>
+                                    </div>
+                                </div>
+                    </div>
+                    </div>
+                    <hr class="hr-panel-separator" />
+        <?php if (count($product_attachments) > 0) {
+                        echo '<div class="row">';
+                        foreach ($product_attachments as $attachment) {
+                           $path     = get_upload_path_by_type('product') . $product->id . '/' . $attachment['attachment_name'];
+                           $is_image = is_image($path);
+
+                           if ($is_image) {
+                               echo '<div class="preview_image">';
+                           } ?>
+                                        <a href="<?php echo site_url('download/file/product/' . $attachment['attachment_id']); ?>"
+                                            class="display-block mbot5" 
+                                            <?php if ($is_image) 
+                                        { ?>
+                                            data-lightbox="attachment-product-<?php echo e($product->id); ?>" 
+                                            <?php 
+                                        } ?>
+                                        >
+                                            <i class="<?php echo get_mime_class($attachment['attachment_type']); ?>"></i>
+                                            <?php echo e($attachment['attachment_name']); ?>
+                                            <?php if ($is_image) { ?>
+                                            <img class="mtop5"
+                                                src="<?php echo site_url('download/preview_image?path=' . protected_file_url_by_path($path) . '&type=' . $attachment['attachment_type']); ?>"
+                                                alt =<?php echo $attachment['attachment_name'] ?>>
+                                            <?php } ?>
+                                        </a>
+                                        <?php if ($is_image) {
+                               echo '</div>';
+                           }
+                           if (is_admin() || (!is_admin() && get_option('allow_non_admin_staff_to_delete_product_attachments') == '1')) {
+                               echo '<a href="' . admin_url('products/delete_attachment/' . $attachment['attachment_id']) . '" class="text-danger _delete">' . _l('delete') . '</a>';
+                           }
+                           echo '<hr />';
+                           echo '</div>'; 
+                   
+                   ?>
+                <?php
+               }
+        } ?>
+
+                    </div>
+
+
                 </div>
+
                 </div>
                 </div>
       
@@ -100,6 +168,9 @@
             </div>
             <?php echo form_close(); ?>
         </div>
+
+
+     
     </div>
 </div>
 <?php init_tail(); ?>
