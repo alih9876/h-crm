@@ -57,23 +57,7 @@
                                 <td class="tw-bg-white">1</td>
                                 <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-bold">Sugar</td>
                                 <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
-                                <td class="tw-bg-white"></td>
+                                <td colspan="18" class="tw-bg-white"></td>
                             </tr>
                             <tr>
                                 <td class="tw-bg-white">2</td>
