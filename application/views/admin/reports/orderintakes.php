@@ -55,7 +55,7 @@
                         <tbody>
                             <tr>
                                 <td class="tw-bg-white">1</td>
-                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-medium">Sugar</td>
+                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-bold">Sugar</td>
                                 <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
                                 <td class="tw-bg-white"></td>
                                 <td class="tw-bg-white"></td>
@@ -81,63 +81,63 @@
                                 <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;">Two Roller Mills 28"x56" or 30"x60"</td>
 
                                 <!-- 1st Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
 
                                 <!-- 2nd Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
 
                                 <!-- 3rd Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium">75</td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium">75.0</td>
+                                <td class="tw-bg-white" class="tw-font-bold">75</td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold">75.0</td>
 
                                 <!-- 4th Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
 
                                 <!-- Total -->
-                                <td class="tw-bg-white" class="tw-font-medium">75.0</td>
+                                <td class="tw-bg-white" class="tw-font-bold">75.0</td>
                             </tr>
                             <tr>
                                 <td class="tw-bg-white">3</td>
-                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-medium"> Sub-Total Sugar </td>
+                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-bold"> Sub-Total Sugar </td>
                                 <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
 
                                 <!-- 1st Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
 
                                 <!-- 2nd Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
 
                                 <!-- 3rd Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium">75</td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium">75.0</td>
+                                <td class="tw-bg-white" class="tw-font-bold">75</td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold">75.0</td>
 
                                 <!-- 4th Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
-                                <td class="tw-bg-white" class="tw-font-medium"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
+                                <td class="tw-bg-white" class="tw-font-bold"></td>
 
                                 <!-- Total Quarter -->
-                                <td class="tw-bg-white" class="tw-font-medium">75.0</td>
+                                <td class="tw-bg-white" class="tw-font-bold">75.0</td>
                             </tr>
                         </tbody>
                     </table>
