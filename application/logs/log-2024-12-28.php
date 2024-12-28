@@ -10643,3 +10643,1453 @@ ERROR - 2024-12-28 19:17:37 --> Severity: Warning --> include_once(visit_plan_at
 ERROR - 2024-12-28 19:17:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
 ERROR - 2024-12-28 19:17:41 --> Could not find the language line "Current Fisal Year :"
 ERROR - 2024-12-28 19:17:41 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:18:37 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:18:38 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:18:39 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:39 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:39 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:39 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:40 --> Could not find the language line "#"
+ERROR - 2024-12-28 19:18:41 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:18:41 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 19:18:48 --> Could not find the language line "Project"
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 213
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 225
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 19:18:48 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 231
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 238
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 240
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 403
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 19:18:49 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:18:53 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:18:54 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:54 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:54 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:54 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:18:54 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:18:54 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:19:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:19:07 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:19:07 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:19:07 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:19:07 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:19:07 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:19:07 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:08 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:19:08 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:19:10 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:19:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:19:13 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:19:13 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:13 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:13 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:13 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:19:14 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:19:18 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:19:18 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:18 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:19:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:21:59 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:22:00 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:00 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:00 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:00 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:00 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:22:00 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:22:07 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:22:08 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:08 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:22:12 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:12 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:12 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:12 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:22:12 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:23:34 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:23:35 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:35 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:35 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:23:35 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:23:44 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:23:44 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:44 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:23:49 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:49 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:23:49 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:24:31 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:24:32 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:32 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:32 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:32 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:33 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:24:33 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:24:38 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:24:38 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:38 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:24:53 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:24:54 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:54 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:54 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:54 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:24:54 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:25:58 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:25:58 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:25:58 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:25:58 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:25:58 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:25:59 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:25:59 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:26:04 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:26:05 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:05 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:26:07 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:26:08 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:08 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:26:08 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:27:06 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:27:07 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:07 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:09 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:27:09 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:27:18 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:27:19 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:19 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:27:23 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:27:23 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:23 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:27:24 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:28:44 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:28:45 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:28:45 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:28:45 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:28:45 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:28:45 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:28:47 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:28:47 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:28:47 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:28:47 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:28:48 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:28:48 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:29:02 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:29:02 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:29:03 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:29:03 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:03 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:03 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:03 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:29:12 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:12 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:12 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:12 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:29:12 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:31:44 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:31:45 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:45 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:45 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:45 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:45 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:31:45 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:31:50 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:31:50 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:50 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:50 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:31:50 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:32:35 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:32:35 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:35 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:36 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:32:36 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:32:38 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:32:41 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:32:41 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:41 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:32:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:33:11 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:33:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:12 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:33:12 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:33:14 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:33:17 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:33:18 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:18 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:33:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:36:46 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:36:46 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:46 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:47 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:36:47 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:36:49 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:36:52 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:36:52 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:52 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:36:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:37:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:37:22 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:22 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:23 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:37:23 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:37:24 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:37:27 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:37:28 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:28 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:37:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:39:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:39:22 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:22 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:23 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:39:23 --> Could not find the language line "2024"
+ERROR - 2024-12-28 14:39:27 --> 404 Page Not Found: admin/Your-data-url/index
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:39:44 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:39:44 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:44 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:45 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:39:45 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:39:49 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:39:49 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:49 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:39:59 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:59 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:39:59 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:40:01 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:40:04 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:40:05 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:40:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:40:05 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:40:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:43:38 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:43:38 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:38 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:39 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:43:39 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:43:41 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:43:43 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:43:44 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:43:44 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:44 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:43:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:46:02 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:02 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:46:02 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:46:04 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:46:07 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:46:08 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:46:08 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:46:08 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:46:08 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:46:08 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:08 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:46:56 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:46:57 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:57 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:46:57 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:46:57 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:47:06 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:47:06 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:06 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:47:07 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:47:08 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:08 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:08 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:47:08 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:47:12 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:47:12 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:12 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:12 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:12 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:13 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:47:13 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:47:19 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:47:19 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:19 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:47:52 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:47:53 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:47:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:47:53 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:47:53 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:53 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:53 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:47:53 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:47:54 --> Could not find the language line "#"
+ERROR - 2024-12-28 19:47:54 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 19:47:54 --> Could not find the language line "Product"
+ERROR - 2024-12-28 19:47:54 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:47:57 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:47:58 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:58 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:58 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:47:58 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:48:36 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:48:36 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:36 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:36 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:36 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:37 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:48:37 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:48:41 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:48:42 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:42 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:42 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:48:42 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:49:09 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:09 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:09 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:09 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:49:09 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:49:14 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:49:14 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:14 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:14 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:49:14 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:51:32 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:51:33 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:33 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:33 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:33 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:34 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:51:34 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:51:39 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:51:39 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:39 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:39 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:51:39 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:52:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:52:23 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:23 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:23 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:52:23 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:52:28 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:52:28 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:28 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:52:39 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:52:40 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:40 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:40 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:52:40 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:52:46 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:52:46 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:46 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:52:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:53:06 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:06 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:06 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:53:07 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:53:10 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:53:10 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:10 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:10 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:10 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:11 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:53:11 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:53:17 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:53:17 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:17 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:53:42 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:53:42 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:42 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:42 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:42 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:43 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:53:43 --> Could not find the language line "2024"
+ERROR - 2024-12-28 19:53:45 --> Could not find the language line "abbreviation"
+ERROR - 2024-12-28 19:53:47 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:53:47 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:53:47 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:53:48 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
