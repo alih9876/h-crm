@@ -73,6 +73,12 @@ class SalePipelines extends AdminController
             access_denied('SalePipelines');
         }
 
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+        
         if ($this->input->post()) {
             $data                = $this->input->post();
             if ($id == '') {    // CREATE CASE
@@ -80,11 +86,7 @@ class SalePipelines extends AdminController
                     access_denied('Salepipelines');
                 }
              
-                $current_year_id = get_current_fiscal_year_id();
-                if($current_year_id == null){
-                    set_alert('warning', _l('Current Financial Year Not Set'));
-                    redirect(admin_url('settings'));
-                }
+               
                 $data['fiscal_year_id'] = $current_year_id;
                 $id = $this->sale_pipelines_model->add_pipeline($data);
                 if ($id) {

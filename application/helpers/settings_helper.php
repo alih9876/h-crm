@@ -191,14 +191,16 @@ function app_init_settings_tabs()
     ]);
 
     $CI->app_tabs->add_settings_tab('tickets', [
-        'name'     => _l('support'),
+        // 'name'     => _l('support'),
+        'name'     => _l('Customer Complaints'),
         'view'     => 'admin/settings/includes/tickets',
         'position' => 50,
         'icon'     => 'fa-regular fa-life-ring',
     ]);
 
     $CI->app_tabs->add_settings_tab('leads', [
-        'name'     => _l('leads'),
+        // 'name'     => _l('leads'),
+        'name'     => _l('Enquiries'),
         'view'     => 'admin/settings/includes/leads',
         'position' => 55,
         'icon'     => 'fa fa-tty',

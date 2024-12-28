@@ -45,6 +45,7 @@
                         <div class="row">
                             <div class="col-md-12">
                                 <div class="form-group">
+                                    
                                                         <label for="completion_status"><?php echo _l('Completion Status'); ?></label>
                                                         <div class="clearfix"></div>
                                     <select name="completion_status" id="completion_status" class="selectpicker" data-live-search="true" data-width="100%"

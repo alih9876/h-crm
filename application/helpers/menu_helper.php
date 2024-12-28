@@ -89,6 +89,17 @@ function app_init_admin_sidebar_menu_items()
 
 
     if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('quarters', [
+            'name'     => _l('Quarters'),
+            'href'     => admin_url('quarters'),
+            'icon'     => 'fa fa-tty',
+            'position' => 30,
+            'badge'    => [],
+        ]);
+    }
+
+
+    if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
             'href'     => admin_url('visitplans'),
@@ -376,7 +387,7 @@ function app_init_admin_sidebar_menu_items()
         $enable_badge = get_option('enable_support_menu_badges');
         $CI->app_menu->add_sidebar_menu_item('support', [
             'collapse' => $enable_badge ? true : null,
-            'name'     => _l('support'),
+            'name'     => _l('Customer Complaints'),
             'href'     => admin_url('tickets'),
             'icon'     => 'fa-regular fa-life-ring',
             'position' => 45,

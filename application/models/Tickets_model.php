@@ -763,6 +763,7 @@ class Tickets_model extends App_Model
      */
     public function add($data, $admin = null, $pipe_attachments = false)
     {
+        $data['equipment'] = $data['equipment']? $data['equipment']:null;
         if ($admin !== null) {
             $data['admin'] = $admin;
             unset($data['ticket_client_search']);
@@ -842,6 +843,7 @@ class Tickets_model extends App_Model
 
         $this->db->insert(db_prefix() . 'tickets', $data);
         $ticketid = $this->db->insert_id();
+
         if ($ticketid) {
             handle_tags_save($tags, $ticketid, 'ticket');
 

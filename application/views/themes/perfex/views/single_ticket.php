@@ -22,13 +22,17 @@
                         </h4>
                         <div class="tw-divide-solid tw-divide-y tw-divide-neutral-100 tw-mt-4 [&>p:last-child]:tw-pb-0">
                             <p class="tw-py-2.5 tw-mb-0 tw-text-neutral-500">
-                                <?php echo _l('clients_ticket_single_department', '<span class="tw-font-medium tw-text-neutral-700">' . e($ticket->department_name) . '</span>'); ?>
+                                <!-- <?php echo _l('clients_ticket_single_departmt', '<span class="tw-font-medium tw-text-neutral-700">' . e($ticket->department_name) . '</span>'); ?> -->
+                                <?php echo _l('Sector: ');  ?>
+                                <?php echo _l('<span class="tw-font-medium tw-text-neutral-700">' . e($ticket->department_name) . '</span>') ?>
+                              
                             </p>
                             <p class="tw-py-2.5 tw-mb-0 tw-text-neutral-500">
                                 <?php echo _l('clients_ticket_single_submitted', '<span class="tw-font-medium tw-text-neutral-700">' . e(_dt($ticket->date)) . '</span>'); ?>
                             </p>
                             <p class="tw-py-2.5 tw-mb-0 tw-text-neutral-500">
-                                <?php echo _l('ticket_dt_submitter'); ?>:
+                                <!-- <?php echo _l('ticket_dt_submitter'); ?>: -->
+                                <?php echo _l('Customer'); ?>:
                                 <span class="tw-font-medium tw-text-neutral-700">
                                     <?php echo e($ticket->submitter); ?>
                                 </span>

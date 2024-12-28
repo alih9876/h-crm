@@ -11,7 +11,8 @@
                     </h4>
                     <?php if (!isset($project_id) && !isset($contact)) { ?>
                     <a href="#" id="ticket_no_contact" class="label label-default">
-                        <i class="fa-regular fa-envelope tw-mr-1"></i> <?php echo _l('ticket_create_no_contact'); ?>
+                        <!-- <i class="fa-regular fa-envelope tw-mr-1"></i> <?php echo _l('ticket_create_no_contact'); ?> -->
+                        <i class="fa-regular fa-envelope tw-mr-1"></i> <?php echo _l('Ticket without customer'); ?>
                     </a>
                     <a href="#" class="hide label label-default" id="ticket_to_contact">
                         <i class="fa-regular fa-user tw-mr-1"></i>
@@ -25,8 +26,11 @@
                             <div class="col-md-6">
 
                                 <?php echo render_input('subject', 'ticket_settings_subject', '', 'text', ['required' => 'true']); ?>
+                            
+
                                 <div class="form-group select-placeholder" id="ticket_contact_w">
-                                    <label for="contactid"><?php echo _l('contact'); ?></label>
+                                    <!-- <label for="contactid"><?php echo _l('contact'); ?></label> -->
+                                    <label for="contactid"><?php echo _l('Customer'); ?></label>
                                     <select name="contactid" required="true" id="contactid" class="ajax-search"
                                         data-width="100%" data-live-search="true"
                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
@@ -38,6 +42,7 @@
                                     </select>
                                     <?php echo form_hidden('userid'); ?>
                                 </div>
+
                                 <div class="row">
                                     <div class="col-md-6">
                                         <?php echo render_input('name', 'ticket_settings_to', '', 'text', ['disabled' => true]); ?>
@@ -48,7 +53,7 @@
                                 </div>
                                 <div class="row">
                                     <div class="col-md-6">
-                                        <?php echo render_select('department', $departments, ['departmentid', 'name'], 'ticket_settings_departments', (count($departments) == 1) ? $departments[0]['departmentid'] : '', ['required' => 'true']); ?>
+                                        <?php echo render_select('department', $departments, ['departmentid', 'name'], 'Sector', (count($departments) == 1) ? $departments[0]['departmentid'] : '', ['required' => 'true']); ?>
                                     </div>
                                     <div class="col-md-6">
                                         <?php echo render_input('cc', 'CC'); ?>
@@ -73,19 +78,23 @@
                                         <option value=""><?php echo _l('ticket_settings_none_assigned'); ?></option>
                                         <?php foreach ($staff as $member) { ?>
                                         <option value="<?php echo e($member['staffid']); ?>" <?php if ($member['staffid'] == get_staff_user_id()) {
-    echo 'selected';
-} ?>>
+                                                echo 'selected';
+                                                } ?>>
                                             <?php echo e($member['firstname'] . ' ' . $member['lastname']); ?>
                                         </option>
                                         <?php } ?>
                                     </select>
                                 </div>
+
+                                <div class="form-group">
+                                    <?php echo render_input('equipment', 'Equipment', '', 'text'); ?>
+                                </div>
                                 <div class="row">
                                     <div class="col-md-<?php if (get_option('services') == 1) {
-    echo 6;
-} else {
-    echo 12;
-} ?>">
+                                    echo 6;
+                                } else {
+                                    echo 12;
+                                } ?>">
                                         <?php $priorities['callback_translate'] = 'ticket_priority_translate';
                                 echo render_select('priority', $priorities, ['priorityid', 'name'], 'ticket_settings_priority', hooks()->apply_filters('new_ticket_priority_selected', 2), ['required' => 'true']); ?>
                                     </div>
@@ -99,6 +108,8 @@
                                     ?>
                                     </div>
                                     <?php } ?>
+
+                                   
                                 </div>
 
                                 <div class="form-group projects-wrapper hide">
