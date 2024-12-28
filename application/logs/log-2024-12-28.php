@@ -7404,3 +7404,3242 @@ ERROR - 2024-12-28 17:40:22 --> Severity: Warning --> Undefined variable $projec
 ERROR - 2024-12-28 17:40:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
 ERROR - 2024-12-28 17:40:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
 ERROR - 2024-12-28 17:40:22 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:48:00 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:48:00 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:00 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:00 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:00 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:01 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:48:01 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:48:01 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Overview"
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:48:04 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 126
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 126
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 134
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 147
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 149
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 255
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 255
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 262
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 262
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 269
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 269
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 292
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 292
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 312
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:48:04 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:48:05 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:48:05 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:48:05 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:48:05 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:48:28 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:48:29 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:29 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:29 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:29 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:48:29 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:48:30 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:48:30 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Overview"
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:48:35 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 126
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 126
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 134
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 147
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 149
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 255
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 255
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 262
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 262
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 269
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 269
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 292
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 292
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 312
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:48:35 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:49:18 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:49:19 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:19 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:19 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:49:20 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:49:20 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:49:24 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 125
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 150
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 152
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 315
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:25 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:49:30 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:49:30 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:30 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:30 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:30 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:31 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:49:31 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:49:31 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:49:35 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 125
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 150
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 152
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 315
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:35 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:49:38 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:49:38 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:38 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:39 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:49:39 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:49:39 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:49:43 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 125
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 150
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 152
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 315
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:43 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:44 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:44 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:44 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:44 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:44 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:44 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:49:46 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:49:46 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:46 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:46 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:49:47 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:49:47 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:49:47 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:49:51 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 125
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 150
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 152
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 315
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:49:51 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:51:02 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:51:02 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:02 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:03 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:51:03 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:51:03 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:51:07 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 125
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 150
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 152
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 315
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:51:07 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:51:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:51:23 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:23 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:51:23 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:51:23 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:51:23 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:51:27 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 125
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 137
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 140
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 150
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 152
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 161
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 252
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:51:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 272
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 295
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 315
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:51:28 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:52:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:52:07 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:52:07 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:52:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:52:07 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:52:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:52:07 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:52:08 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:52:08 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:52:11 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:52:12 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 131
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 135
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 135
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 142
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 146
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 149
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 156
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 167
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 167
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 201
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 201
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 201
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 201
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 264
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 264
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 271
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 271
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 278
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 278
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 304
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 307
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 307
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 310
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 310
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 321
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:52:12 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:54:34 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:54:34 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:54:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:54:35 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:54:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:54:35 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:54:35 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:54:35 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:54:39 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 118
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 130
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 145
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 308
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:54:39 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:55:51 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:55:52 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:55:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:55:52 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:55:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:55:52 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:55:53 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:55:53 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:55:56 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:55:56 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 118
+ERROR - 2024-12-28 17:55:56 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:55:56 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:55:56 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:55:56 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 130
+ERROR - 2024-12-28 17:55:56 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 145
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 308
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:55:57 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:56:34 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:56:35 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:56:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:56:35 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:56:35 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:56:35 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:56:36 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:56:36 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:56:40 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 118
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 130
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 145
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 308
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:56:40 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:58:05 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:58:06 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:58:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:58:06 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:58:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:58:07 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:58:07 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:58:07 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:58:12 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 118
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 122
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 129
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 130
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 143
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 145
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 245
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 258
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 265
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 291
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 297
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 308
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:58:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:58:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:58:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:58:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:58:13 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Products"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 17:59:06 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 17:59:07 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:59:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:59:07 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:59:07 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 17:59:07 --> Could not find the language line "#"
+ERROR - 2024-12-28 17:59:08 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 17:59:08 --> Could not find the language line "2024"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "Product"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 17:59:12 --> Could not find the language line "Project"
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 108
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 112
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 112
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 119
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 120
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 123
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 126
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 133
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 135
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 144
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 144
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 178
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 178
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 178
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 178
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 235
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 235
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 241
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 241
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 248
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 248
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 255
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 255
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 278
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 278
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 281
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 281
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 284
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 284
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 298
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 17:59:12 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:00:05 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:00:06 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:00:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:00:06 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:00:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:00:06 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:00:07 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:00:07 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:00:10 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 109
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 113
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 113
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 120
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 121
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 124
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 127
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 134
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 136
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 145
+ERROR - 2024-12-28 18:00:10 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 145
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 179
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 179
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 179
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 179
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 236
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 236
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 242
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 242
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 256
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 256
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 279
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 279
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 282
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 282
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 285
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 285
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 288
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 299
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:00:11 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:06:05 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:06:05 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:06:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:06:05 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:06:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:06:06 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:06:06 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:06:06 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:06:10 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 147
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 159
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 162
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 165
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 172
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 174
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 337
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:06:10 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:06:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:06:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:06:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:06:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:06:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:06:11 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:07:08 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:07:09 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:09 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:09 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:09 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:09 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:07:10 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:07:10 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:07:13 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 147
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 159
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 162
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 165
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 172
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 174
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 337
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:07:13 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:07:14 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:07:57 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:07:57 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:57 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:07:58 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:07:58 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:07:58 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:08:02 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 147
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 159
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 162
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 165
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 172
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 174
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 337
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:08:02 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:08:26 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:08:27 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:08:27 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:08:27 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:08:27 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:08:27 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:08:28 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:08:28 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:08:32 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 147
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 151
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 159
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 162
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 165
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 172
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 174
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 183
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 280
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 323
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 326
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 337
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:08:32 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:09:54 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:09:55 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:09:55 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:09:55 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:09:55 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:09:55 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:09:56 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:09:56 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:09:56 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:10:00 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 154
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 158
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 165
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 166
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 169
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 172
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 179
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 181
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 190
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 190
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 281
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 281
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 287
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 294
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 301
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 327
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 327
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 333
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 333
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 344
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:10:00 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:12:23 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:12:24 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:12:26 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:12:26 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:12:26 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:12:26 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:12:26 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:12:26 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:12:34 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:12:34 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 184
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 184
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 196
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 196
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 199
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 199
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 202
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 202
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 209
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 209
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 211
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 211
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 220
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 220
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 220
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 220
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 311
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 311
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 311
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 311
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 363
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 363
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 363
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 363
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 374
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 374
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:12:35 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:13:24 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:13:25 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:13:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:13:25 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:13:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:13:25 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:13:26 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:13:26 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:13:30 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 184
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 188
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 196
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 199
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 202
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 209
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 211
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 220
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 220
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 254
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 311
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 311
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 317
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 324
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 363
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 363
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 374
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:13:30 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:14:50 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:14:50 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:14:50 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:14:50 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:14:50 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:14:51 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:14:51 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:14:51 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:14:54 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:14:54 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:14:54 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:14:55 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:14:55 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:14:55 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:14:55 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:14:55 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 180
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 184
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 184
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 191
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 195
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 198
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 205
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 216
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 216
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 250
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 250
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 250
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 250
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 307
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 307
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 313
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 313
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 320
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 327
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 327
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 356
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 356
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 359
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 359
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 370
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:14:55 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:15:33 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:15:34 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:15:34 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:15:34 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:15:34 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:15:34 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:15:34 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:15:34 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:15:38 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 181
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 185
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 185
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 192
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 193
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 196
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 199
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 206
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 208
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:15:38 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 251
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 308
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 308
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 314
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 314
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 321
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 321
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 328
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 328
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 351
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 351
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 354
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 357
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 371
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:15:39 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:19:21 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:19:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:19:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:19:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:19:22 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:19:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:19:22 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:19:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:19:22 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:19:23 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:19:23 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:19:27 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 204
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 208
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 208
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 215
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 216
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 219
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 222
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 229
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 231
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 240
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 240
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 274
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 331
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 337
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 337
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 344
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 344
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 351
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 351
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 374
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 374
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 377
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 377
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 380
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 380
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 394
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:19:27 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:21:14 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:21:15 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:21:15 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:21:15 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:21:15 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:21:15 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:21:16 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:21:16 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:21:16 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:21:20 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 203
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 214
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 215
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 218
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 221
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 230
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 239
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 239
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:21:20 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 336
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 336
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 343
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 343
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 373
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 373
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 376
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 376
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 379
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 379
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 382
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 382
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 393
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:21:21 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:22:03 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:22:04 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:22:04 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:22:04 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:22:04 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:22:04 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:22:05 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:22:05 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:22:11 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 203
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 214
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 215
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 218
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 221
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 230
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 239
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 239
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 336
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 336
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 343
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 343
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 373
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 373
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 376
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 376
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 379
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 379
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 382
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 382
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 393
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:22:11 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:23:17 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:23:17 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:23:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:23:17 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:23:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:23:18 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:23:18 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:23:18 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:23:22 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 203
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 207
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 214
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 215
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 218
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 221
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 230
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 239
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 239
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 273
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 330
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 336
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 336
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 343
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 343
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 350
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 373
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 373
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 376
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 376
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 379
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 379
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 382
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 382
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 393
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:23:22 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:23:23 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:25:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:25:24 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:25:24 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:25:24 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:25:24 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:25:24 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:25:25 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:25:25 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:25:25 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:25:29 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 213
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 225
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 231
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 238
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 240
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:25:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 403
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:25:30 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:34:43 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:34:44 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:34:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:34:44 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:34:44 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:34:45 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:34:45 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:35:14 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:35:15 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:15 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:15 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:15 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:16 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:35:16 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Name"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Email_ID"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Abbreviation"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Customer Type"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Customer Type Desc"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Industry Type"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Industry Type Desc"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "RegistrationDate"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Status"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Status_Desc"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Area"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Area Name"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Revenue_Authority"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Revenue_Authority_Desc"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Sales_Tax_Reg."
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Sales_Tax_Reg._Desc"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Sales_Tax_No"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Sales_Tax_Exemption"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "NTN"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "CNIC"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Address_1"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Address_2"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Address_3"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Landline"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Fax_No."
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Cell_No"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "URL"
+ERROR - 2024-12-28 18:35:21 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:35:25 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:35:26 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:26 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:26 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:35:26 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:36:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:36:22 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:22 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:23 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:36:23 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Name"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Email_ID"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Cell No"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Abbreviation"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Customer Type"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Customer Type Desc"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Industry Type"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Industry Type Desc"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "RegistrationDate"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Status"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Status Desc"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Area"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Area Name"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Revenue Authority"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Revenue Authority Desc"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Sales Tax Reg."
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Sales Tax Reg Desc"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Sale _Tax No"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Sales_Tax_Exemption"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "NTN"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "CNIC"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Address 1"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Address 2"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Address 3"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Landline"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Fax_No."
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "URL"
+ERROR - 2024-12-28 18:36:27 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:36:32 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:36:32 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:32 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:32 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:36:32 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:37:25 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:37:26 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:26 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:26 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:26 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:27 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:37:27 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:37:32 --> Could not find the language line "Name"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:37:39 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:37:40 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:37:41 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:41 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:37:49 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:37:49 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:49 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:49 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:37:51 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:37:51 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:38:02 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:38:03 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:38:03 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:38:03 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:38:03 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:39:05 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:39:05 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:05 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:07 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:39:07 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Name"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Contact Primary"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Email ID"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Cell No"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Customer Active"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Customer Groups"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Date Created"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Abbreviation"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Customer Type"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Customer Type Desc"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Industry Type"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Industry Type Desc"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "RegistrationDate"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Status"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Status Desc"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Area"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Area Name"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Revenue Authority"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Revenue Authority Desc"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Sales Tax Reg."
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Sales Tax Reg Desc"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Sale _Tax No"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Sales_Tax_Exemption"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "NTN"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "CNIC"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Address 1"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Address 2"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Address 3"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Landline"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Fax_No."
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "URL"
+ERROR - 2024-12-28 18:39:12 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:39:17 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:39:18 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:18 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:39:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:40:37 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:40:38 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:40:39 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:40:39 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:40:39 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:40:39 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:40:39 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:40:39 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:40:39 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:39 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:39 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:39 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:40 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:40:40 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:40 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:41 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:41 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:44 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:40:44 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:40:44 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:40:44 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:40:49 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 213
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 225
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 231
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 238
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 240
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 403
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:40:49 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:40:50 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:40:55 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:40:55 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:40:55 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:40:56 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:40:56 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:56 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:56 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:40:56 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:41:53 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:41:53 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:41:53 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:41:53 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:41:54 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:41:54 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:41:54 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:41:54 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:41:54 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:41:55 --> Could not find the language line "#"
+ERROR - 2024-12-28 18:41:55 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:41:55 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "Order No."
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "Lead"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "Proposal"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "Customer"
+ERROR - 2024-12-28 18:42:00 --> Could not find the language line "Project"
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 213
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 217
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/orders/order_overview.php 224
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/orders/order_overview.php 225
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 228
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 231
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 238
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/orders/order_overview.php 240
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/orders/order_overview.php 249
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/orders/order_overview.php 283
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 340
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 346
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 353
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 360
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 383
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 386
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 389
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/orders/order_overview.php 392
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/orders/order_overview.php 403
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:42:00 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-28 18:42:08 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:42:08 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:42:09 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:42:09 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:09 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:09 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:09 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:10 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:42:10 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:42:18 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:42:18 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:18 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:42:18 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:43:00 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:43:01 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:43:01 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:43:01 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:43:01 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:43:02 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:44:32 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:44:32 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:44:32 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:44:32 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:44:32 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:44:33 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:44:33 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:33 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:33 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:33 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:35 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:44:35 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:44:45 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:44:45 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:45 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:45 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:45 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:44:51 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:44:52 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:44:52 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:52 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:44:53 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:44:58 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:44:59 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:59 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:44:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:45:00 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:46:18 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:46:19 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:19 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:19 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:20 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:46:20 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:46:29 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:46:29 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:29 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:29 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:29 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:35 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:46:35 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:46:36 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:46:36 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:36 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:36 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:36 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:46:37 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:46:42 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:46:43 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:43 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:43 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:43 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "ORDER PROCESSING ADVICE"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:46:44 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 13:46:53 --> 404 Page Not Found: /index
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:52:09 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:52:10 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:10 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:10 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:10 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:11 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 18:52:11 --> Could not find the language line "2024"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:52:20 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:52:21 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:21 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Products"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 18:52:27 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 18:52:28 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:28 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:28 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "SALES & MARKETING DEPARTMENT"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Remarks"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Product"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Segment"
+ERROR - 2024-12-28 18:52:28 --> Could not find the language line "Sector"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:13:58 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:13:59 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:13:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:13:59 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:13:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Orders"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Fiscal Year"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Product Categories"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Products"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Attendance"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "TAM"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-28 19:17:33 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-28 19:17:37 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:17:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:17:37 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:17:37 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-28 19:17:41 --> Could not find the language line "Current Fisal Year :"
+ERROR - 2024-12-28 19:17:41 --> Could not find the language line "2024"

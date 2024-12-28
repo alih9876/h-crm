@@ -144,6 +144,137 @@
         <div class="lead-view<?php if (!isset($lead)) {
           echo ' hide';
       } ?>" id="leadViewWrapper">
+
+      <div align="center" class="col-md-12">
+        <h4 class="tw-font-semibold tw-text-base">
+            <?php echo _l('SALES & MARKETING DEPARTMENT'); ?>
+        </h4>
+    </div>
+    <div class="col-md-12">
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Format Code No:</div>
+                <div class="w-50">FT-4-01/2</div>
+            </div>
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Revision No:</div>
+                <div class="w-50">1</div>
+            </div>
+        </div>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Ref. No:</div>
+                <div class="w-50">S&M/Conf-2024/602502/</div>
+            </div>
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Dated:</div>
+                <div class="w-50">05-12-2024</div>
+            </div>
+        </div>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Enquiry No:</div>
+                <div class="w-50">E4125007</div>
+            </div>
+        </div>
+        <br>
+        <h5 class="tw-font-semibold tw-text-sm">
+            <?php echo _l('REQUISITION FOR COST ESTIMATE/BOM/BOQ/SPECIFICATIONS, LIST/ DETAILS AND PRICES OF IMPORTED/ LOCALLY PURCHASED ITEMS'); ?>
+        </h5>
+        <br>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Customer:</div>
+                <div class="w-50">Omni Group</div>
+            </div>
+        </div>
+        <br>
+        <div class="tw-w-full tw-font-bold">Address:   </div>
+        <div class="tw-w-full">address  </div>
+        <br>
+        <div class="tw-w-full tw-font-bold">Qty:   </div>
+        <div class="tw-w-full">01 Nonclick </div>
+        <br>
+        <div class="tw-w-full tw-font-bold">Description / Product:   </div>
+        <div class="tw-w-full">60 TPH, 29 Bar(g) Boiler  </div>
+        <br>
+        <div class="tw-w-full tw-font-bold">Capacity:  </div>
+        <div class="tw-w-full">As mentioned above </div>
+        <br>
+        <div class="tw-w-full tw-font-bold">Nature of Enquiry:  </div>
+        <div class="tw-w-full">
+            <ol>
+                <li>Direct Enquiry</li>
+                <li>Tender</li>
+                <li>Enquiry through Mis</li>
+            </ol>
+        </div>
+        <br>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Due date of tender/offer submission:</div>
+                <div class="w-50">Urgent</div>
+            </div>
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Date on which estimate/specs are required:</div>
+                <div class="w-50">Urgent</div>
+            </div>
+        </div>
+        <br>
+        <div class="tw-w-full tw-font-bold">Attachment:  </div>
+        <div class="tw-w-full">
+            <ol>
+                <li>Technical Details</li>
+                <li>Customer Enquiry</li>
+                <li>Tender Documents</li>
+                <li>Specifivation</li>
+                <li>Drawings</li>
+            </ol>
+        </div>
+        <br>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Phone No:</div>
+                <div class="w-50">123456789</div>
+            </div>
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Dated:</div>
+                <div class="w-50">21.11.2024</div>
+            </div>
+        </div>
+        <br>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">Note:</div>
+                <div class="w-50">Please arrange to provide specifications, Timeline & QD</div>
+            </div>
+        </div>
+        <br>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">To:</div>
+                <div class="w-50">HEAD(PPC)</div>
+            </div>
+        </div>
+        <br>
+        <div class="tw-w-full bottom-right">
+            <div class="tw-w-full tw-font-bold">Qasim Rehman Siddiqui</div>
+            <div class="tw-w-full">Dy. Manager (S&M)</div>
+        </div>
+        <br>
+        <div class="tw-w-full bottom-right">
+            <div class="tw-w-full tw-font-bold">Director (S&M)</div>
+        </div>
+        <br>
+        <div class="tw-w-full tw-flex">
+            <div class="w-50 tw-flex">
+                <div class="w-50 tw-font-bold">c.c to:</div>
+                <div class="w-50">COO</div>
+            </div>
+        </div>
+        <br>
+        
+    </div>
             <div class="col-md-4 col-xs-12 lead-information-col">
                 <div class="lead-info-heading">
                     <h4>
@@ -659,6 +790,23 @@
     <div class="clearfix"></div>
     <?php echo form_close(); ?>
 </div>
+<style>
+    .w-50 {
+        width: 50%;
+    }
+    .upper-right {
+        width: 26%;
+        margin-left: auto;
+    }
+    .bottom-right {
+        text-align: right;
+        padding-right: 4rem !important;
+    }
+    .num-list{
+        list-style: decimal;
+        margin-left: 1rem;
+    }
+</style>
 <?php if (isset($lead) && $lead_locked == true) { ?>
 <script>
 $(function() {
