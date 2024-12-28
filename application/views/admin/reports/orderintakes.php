@@ -1,6 +1,5 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <?php init_head(); ?>
-
 <div id="wrapper">
     <div class="content">
         <div class="">
@@ -14,14 +13,28 @@
                     </svg>
                     <?php echo _l('Orderintakes Report'); ?>
                 </h4>
-                <div class="tab-content tw-mt-5 tw-bg-white tw-p-4 tw-rounded-md"
-                    style="overflow-x: scroll">
+                <div class="tw-w-48">
+                    <div class="form-group" style="text-align: left;">
+                        <label for="active_language" class="control-label tw-pl-1">Fiscal Year</label>
+                        <div class="dropdown bootstrap-select form-control bs3">
+                            <select name="current_fiscal_year_id"
+                                data-live-search="true" id="current_fiscal_year_id" class="form-control selectpicker"
+                                data-none-selected-text="Nothing selected" tabindex="-98">
+                                <option value="">Select Fiscal Year</option>
+                                <option value="1" selected="">2024</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content tw-mt-5 tw-bg-white tw-p-4 tw-rounded-md" style="overflow-x: scroll">
                     <table class="table dt-table order-intake">
                         <thead>
                             <tr>
                                 <th><?php echo _l('#'); ?></th>
-                                <th style="min-width:12rem; position: sticky; left: 0; z-index: 9;"><?php echo _l('Customer'); ?></th>
-                                <th style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"><?php echo _l('Item Description'); ?></th>
+                                <th style="min-width:12rem; position: sticky; left: 0; z-index: 9;">
+                                    <?php echo _l('Customer'); ?></th>
+                                <th style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;">
+                                    <?php echo _l('Item Description'); ?></th>
                                 <th colspan="4"><?php echo _l('1st Qtr'); ?></th>
                                 <th colspan="4"><?php echo _l('2nd Qtr'); ?></th>
                                 <th colspan="4"><?php echo _l('3rd Qtr'); ?></th>
@@ -49,77 +62,74 @@
                                 <th><?php echo _l('June-24'); ?></th>
                                 <th><?php echo _l('Total'); ?></th>
                                 <th></th>
-                            </tbody>
+                                </tbody>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
                                 <td class="tw-bg-white">1</td>
-                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-bold">Sugar</td>
-                                <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
+                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;"
+                                    class="tw-font-bold">Sugar</td>
+                                <td class="tw-bg-white"
+                                    style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
                                 <td colspan="18" class="tw-bg-white"></td>
                             </tr>
                             <tr>
                                 <td class="tw-bg-white">2</td>
-                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;">Macca Sugar Mills</td>
-                                <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;">Two Roller Mills 28"x56" or 30"x60"</td>
-
+                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;">
+                                    Macca Sugar Mills</td>
+                                <td class="tw-bg-white"
+                                    style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;">Two Roller Mills
+                                    28"x56" or 30"x60"</td>
                                 <!-- 1st Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
-
                                 <!-- 2nd Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
-
                                 <!-- 3rd Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold">75</td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold">75.0</td>
-
                                 <!-- 4th Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
-
                                 <!-- Total -->
                                 <td class="tw-bg-white" class="tw-font-bold">75.0</td>
                             </tr>
                             <tr>
                                 <td class="tw-bg-white">3</td>
-                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;" class="tw-font-bold"> Sub-Total Sugar </td>
-                                <td class="tw-bg-white" style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
-
+                                <td class="tw-bg-white" style="min-width:12rem; position: sticky; left: 0; z-index: 9;"
+                                    class="tw-font-bold"> Sub-Total Sugar </td>
+                                <td class="tw-bg-white"
+                                    style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
                                 <!-- 1st Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
-
                                 <!-- 2nd Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
-
                                 <!-- 3rd Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold">75</td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold">75.0</td>
-
                                 <!-- 4th Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
                                 <td class="tw-bg-white" class="tw-font-bold"></td>
-
                                 <!-- Total Quarter -->
                                 <td class="tw-bg-white" class="tw-font-bold">75.0</td>
                             </tr>
@@ -132,7 +142,6 @@
 </div>
 </div>
 <?php init_tail(); ?>
-
 </body>
 
 </html>
