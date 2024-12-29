@@ -1,0 +1,268 @@
+<?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
+<?php init_head(); ?>
+<div id="wrapper">
+    <div class="content">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="_buttons tw-mb-2 sm:tw-mb-4">
+                
+                    <?php if (staff_can('create',  'tams')) { ?>
+                        <a href="#tam_modal" data-toggle="modal" class="btn btn-primary pull-left display-block mright5">
+                        <i class="fa-regular fa-plus tw-mr-1"></i>
+                        <?php echo _l('New TAM'); ?>
+                        </a>
+                    <?php } ?>
+    
+                    <div class="clearfix"></div>
+                </div>
+                <div class="<?php echo $isKanBan ? '' : 'panel_s' ; ?>">
+                    <div class="<?php echo $isKanBan ? '' : 'panel-body' ; ?>">
+                        <div class="tab-content">                 
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="panel_s">
+                                    <div class="panel-body">
+                                        <div class="table-responsive">
+                                        <table class="table dt-table" data-order-type="asc" data-order-col="0">
+                                            <thead>
+                                                <tr>
+                                                    <th>
+                                                        <?php echo _l('#'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Customer'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Item'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('TAM Mn (PKR)'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Materialization of Orders (%) (Chances to be pop in market)'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Success (%) (chances HMC may win)'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('HMC Share (Mn) (PKR) (if wins, how much)'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Backup (Mn) (PKR)'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Lost (Mn) (PKR)'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Remarks'); ?>
+                                                    </th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <?php foreach ($tams as $key=> $tam) { ?>
+                                                   <tr>
+                                                        <td>
+                                                            <?php echo e($key+1); ?>
+                                                        </td>
+                                                    <td>      
+                                                            <span>
+                                                            <?php echo e($tam['customer_name']); ?>
+                                                            </span>
+                                                     
+                                                            <div class="row-options">
+                                                             
+                                                                <?php if (staff_can('edit',  'sale_pipelines')) { ?>
+                                                                | 
+                                                                <a href="<?php echo admin_url(); ?>salepipelines/sale_pipeline/<?php echo e($pipeline['id']); ?>" class="edit-item-group">
+                                                                    <?php echo _l('edit'); ?>
+                                                                </a>
+                                                                <?php } ?>
+                                                                <?php if (staff_can('delete',  'sale_pipelines')) { ?>
+                                                                | <a href="<?php echo admin_url(); ?>salepipelines/delete_sale_pipeline/<?php echo e($pipeline['id']); ?>"
+                                                                    class="delete-item-group _delete text-danger">
+                                                                    <?php echo _l('delete'); ?>
+                                                                </a>
+                                                                <?php } ?>
+                                                            </div>
+                                                    </td>
+                                                     
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['item_description']); ?>
+                                                    </span>
+                                                    </td>
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['tam'].' Mn'); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['chances_of_orders'].' %'); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['success_chances_hmc'].' %'); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['hmc_share'].' Mn'); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['backup'].' Mn'); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['lost'].' Mn'); ?>
+                                                    </span>
+                                                    </td>
+
+                                                        
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($tam['remarks']); ?>
+                                                    </span>
+                                                    </td>
+
+                                                   </tr>
+                                              <?php   
+                                              }?>
+                                            </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!-- Product Category Modal -->
+                    <div class="modal fade" id="tam_modal" tabindex="-1" role="dialog" aria-labelledby="tam_modal_label">
+                        <div class="modal-dialog" role="document">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                        <span aria-hidden="true">&times;</span>
+                                    </button>
+                                    <h4 class="modal-title" id="sale_pipeline_modal_label"><?php echo _l('New Total Available Market (TAM)'); ?></h4>
+                                </div>
+                                <?php echo form_open($this->uri->uri_string().'/tam', ['id' => 'tam_form']); ?>
+                                <div class="modal-body">
+                        <div class="form-group select-placeholder">
+                                    <label for="clientid"
+                                        class="control-label"><?php echo _l('Customer'); ?></label>
+                                    <select id="clientid" name="clientid" data-live-search="true" data-width="100%"
+                                        class="ajax-search"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($tam) ? $tam->customer_id : '');
+                             if ($selected == '') {
+                                 $selected = (isset($customer_id) ? $customer_id: '');
+                             }
+                             if ($selected != '') {
+                                 $rel_data = get_relation_data('customer', $selected);
+                                 $rel_val  = get_relation_values($rel_data, 'customer');
+                                 echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
+                             } ?>
+                                    </select>
+                        </div>
+
+
+                                <div class="form-group">
+                                    <?php echo render_select_with_input_group('item_id', $items, ['id', 'description'], 'Item', '', '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_item();return false;"><i class="fa fa-plus"></i></a></div>'); ?>
+                                </div>
+
+
+                                <div class="form-group">
+                                    <?php echo render_input('achieved', 'Achieved', isset($sale_pipeline) ? $sale_pipeline->achieved : '', 'number'); ?>
+                                          
+
+                                </div>
+
+                     
+                            
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-default" data-dismiss="modal"><?php echo _l('close'); ?></button>
+                                    <button type="submit" class="btn btn-primary">
+                                        <?php echo _l('submit'); ?>
+                                    </button>
+                                </div>
+                                <?php echo form_close(); ?>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script id="hidden-columns-table-leads" type="text/json">
+
+</script>
+
+<?php $this->load->view('admin/tams/items/item'); ?>
+<?php init_tail(); ?>
+<script>
+var openProductID = '<?php echo e($product_id); ?>';
+$(function() {
+    leads_kanban();
+    $('#leads_bulk_mark_lost').on('change', function() {
+        $('#move_to_status_leads_bulk').prop('disabled', $(this).prop('checked') == true);
+        $('#move_to_status_leads_bulk').selectpicker('refresh')
+    });
+    $('#move_to_status_leads_bulk').on('change', function() {
+        if ($(this).selectpicker('val') != '') {
+            $('#leads_bulk_mark_lost').prop('disabled', true);
+            $('#leads_bulk_mark_lost').prop('checked', false);
+        } else {
+            $('#leads_bulk_mark_lost').prop('disabled', false);
+        }
+    });
+
+    appValidateForm($('form'), {
+        clientid: 'required',
+        item_id: 'required',
+    });
+
+    
+
+});
+
+
+$(document).ready(function() {
+    $("#sale_pipeline_modal").find('input[type=text],input[type=number], textarea,select').val('');
+    // Clear input fields when modal is closed
+    $('#sale_pipeline_modal').on('hidden.bs.modal', function () {
+        $(this).find('input[type=text],input[type=number], textarea,select').val('');
+    });
+
+ 
+});
+
+</script>
+</body>
+
+</html>

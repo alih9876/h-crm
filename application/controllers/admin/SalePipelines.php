@@ -83,7 +83,7 @@ class SalePipelines extends AdminController
             $data                = $this->input->post();
             if ($id == '') {    // CREATE CASE
                 if (staff_cant('create', 'sale_pipelines')) {
-                    access_denied('Salepipelines');
+                    access_denied('SalePipelines');
                 }
              
                

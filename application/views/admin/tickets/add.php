@@ -98,9 +98,10 @@
                                         <?php $priorities['callback_translate'] = 'ticket_priority_translate';
                                 echo render_select('priority', $priorities, ['priorityid', 'name'], 'ticket_settings_priority', hooks()->apply_filters('new_ticket_priority_selected', 2), ['required' => 'true']); ?>
                                     </div>
+
                                     <?php if (get_option('services') == 1) { ?>
                                     <div class="col-md-6">
-                                        <?php if (is_admin() || get_option('staff_members_create_inline_ticket_services') == '1') {
+                                <?php if (is_admin() || get_option('staff_members_create_inline_ticket_services') == '1') {
                                     echo render_select_with_input_group('service', $services, ['serviceid', 'name'], 'ticket_settings_service', '', '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_service();return false;"><i class="fa fa-plus"></i></a></div>');
                                 } else {
                                     echo render_select('service', $services, ['serviceid', 'name'], 'ticket_settings_service');

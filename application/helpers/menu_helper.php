@@ -88,15 +88,7 @@ function app_init_admin_sidebar_menu_items()
 
 
 
-    if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('quarters', [
-            'name'     => _l('Quarters'),
-            'href'     => admin_url('quarters'),
-            'icon'     => 'fa fa-tty',
-            'position' => 30,
-            'badge'    => [],
-        ]);
-    }
+ 
 
 
     if (is_staff_member()) {
@@ -121,6 +113,28 @@ function app_init_admin_sidebar_menu_items()
         ]);
     }
 
+
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('total_available_market', [
+            'name'     => _l('Total Available Market'),
+            'href'     => admin_url('tams'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('quarters', [
+            'name'     => _l('Quarters'),
+            'href'     => admin_url('quarters'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
 
     
 
