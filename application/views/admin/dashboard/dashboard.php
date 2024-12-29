@@ -62,6 +62,14 @@
                 <?php render_dashboard_widgets('bottom-right-4'); ?>
             </div>
 
+            <div class="col-md-12 mx-2" data-container="sales-team">
+                <?php $this->load->view('admin/dashboard/widgets/summary'); ?>
+            </div>
+
+            <div class="col-md-12 mx-2" data-container="sales-team">
+                <?php $this->load->view('admin/dashboard/widgets/meeting_calendar'); ?>
+            </div>
+
             <?php hooks()->do_action('after_dashboard'); ?>
         </div>
     </div>

@@ -9,13 +9,12 @@
                     <div class="row">
                         <div class="col-md-12 project-heading">
                             <div class="tw-flex tw-flex-wrap tw-items-center">
-                                <h3 class="project-name"><?php echo e('#').e($order->order_no); ?></h3>
-                             
+                                <!-- <h3 class="project-name"><?php echo e('#').e($order->order_no); ?></h3> -->
                                 <div class="visible-xs">
                                     <div class="clearfix"></div>
                                 </div>
 
-                                <div class="tw-items-center ltr:tw-space-x-2 tw-inline-flex">
+                                <!-- <div class="tw-items-center ltr:tw-space-x-2 tw-inline-flex">
                                  
                                     <a href="#" data-target="#add-edit-members" data-toggle="modal"
                                         class="tw-mt-1.5 rtl:tw-mr-3">
@@ -25,7 +24,7 @@
                                                 d="M8.25 4.5l7.5 7.5-7.5 7.5" />
                                         </svg>
                                     </a>
-                                </div>
+                                </div> -->
                              
                             </div>
                         </div>
@@ -48,7 +47,16 @@
 </div>
 </div>
 </div>
-
+<style>
+    .w-50 {
+        width: 50%;
+    }
+    .upper-right {
+        width: 26%;
+        margin-left: auto;
+        margin-bottom: 1rem;
+    }
+</style>
 
 
 

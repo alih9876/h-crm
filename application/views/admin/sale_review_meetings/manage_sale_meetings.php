@@ -29,32 +29,48 @@
                                     <div class="panel-body">
                                         <div class="table-responsive">
                                         <table class="table dt-table" data-order-type="asc" data-order-col="0">
-                                            <thead>
-                                                <tr>
-                                                <th>
-                                                        <?php echo _l('#'); ?>
-                                                    </th>
-                                                    <th>
-                                                        <?php echo _l('Action'); ?>
-                                                    </th>
-                                                      
-                                                    <th>
-                                                        <?php echo _l('Date'); ?>
-                                                    </th>
-                                                    <th>
-                                                        <?php echo _l('Officer Concerned'); ?>
-                                                    </th>
-                                                    <th>
-                                                        <?php echo _l('Deadline'); ?>
-                                                    </th>
-                                                    <th>
-                                                        <?php echo _l('Rev Deadline'); ?>
-                                                    </th>
-                                                    <th>
-                                                        <?php echo _l('Completion Status'); ?>
-                                                    </th>
-                                                </tr>
-                                            </thead>
+                                                <thead>
+                                                        <tr>
+                                                            <th>
+                                                            <?php echo _l('#'); ?>
+                                                        </th>
+                                                        <th style="min-width:6rem; position:sticky; left:0;">
+                                                            <?php echo _l('Action'); ?>
+                                                        </th>
+                                                        <th style="min-width:6rem; position:sticky; left:6rem;">
+                                                            <?php echo _l('Date'); ?>
+                                                        </th>
+                                                        <th style="min-width:6rem; position:sticky; left:12rem;">
+                                                            <?php echo _l('Officer Concerned'); ?>
+                                                        </th>
+                                                        <th style="min-width:6rem;">
+                                                            <?php echo _l('Deadline'); ?>
+                                                        </th>
+                                                        <th style="min-width:6rem;">
+                                                            <?php echo _l('Rev Deadline'); ?>
+                                                        </th>
+                                                        <th>
+                                                            <?php echo _l('Completion Status'); ?>
+                                                        </th>
+                                                        <th><?php echo _l('Update on 27/11/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 19/11/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 11/11/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 04/11/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 28/10/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 28/10/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 24/10/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 14/10/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 07/10/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 30/09/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 26/09/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 18/09/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 09/09/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 03/09/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 05/08/2024'); ?></th>
+                                                        <th><?php echo _l('Update on 05/08/2025'); ?></th>
+                                                    </tr>
+                                                </thead>
+                                                
                                             <tbody>
                                                 <?php foreach ($sale_meetings as $key=> $sale_meeting) { ?>
                                                    <tr>
@@ -180,7 +196,24 @@
 
                                                     <td>
                                                     <?php echo e($sale_meeting['completion_status']); ?>
-                                                    </td>                                                   
+                                                    </td>     
+                                                    <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>                                              
                                                </tr>
                                               <?php   
                                               }?>
