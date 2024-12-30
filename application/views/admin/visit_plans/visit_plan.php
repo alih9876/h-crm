@@ -183,7 +183,7 @@
 
                                     <div class="col-md-6">
                                     <label for="lead_id"
-                                    ><?php echo _l('Lead Generation'); ?></label>
+                                    ><?php echo _l('Enquiry'); ?></label>
                                     <select id="lead_id" name="lead_id" data-live-search="true" data-width="100%"
                                         class="selectpicker"
                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">

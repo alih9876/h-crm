@@ -127,6 +127,18 @@ function app_init_admin_sidebar_menu_items()
 
 
     if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('challenges', [
+            'name'     => _l('Challenges faced by S&M'),
+            'href'     => admin_url('challenges'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+
+    if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('quarters', [
             'name'     => _l('Quarters'),
             'href'     => admin_url('quarters'),
