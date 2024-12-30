@@ -20,7 +20,7 @@ class Quarters_model extends App_Model
 
     public function get_quarters($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'quarters.id,' .db_prefix() . 'quarters.month_from,' .db_prefix() . 'quarters.month_to,' .db_prefix() . 'quarters.year');
+        $this->db->select('*,' . db_prefix() . 'quarters.id,' .db_prefix() . 'quarters.month_from,' .db_prefix() . 'quarters.month_to,' .db_prefix() . 'quarters.quarter');
         
         $this->db->where($where);
 
@@ -40,7 +40,7 @@ class Quarters_model extends App_Model
         $exists = total_rows(db_prefix() . 'quarters', [
             'month_from' => $data['month_from'],
             'month_to' => $data['month_to'],
-            'year' => $data['year'],
+            'quarter' => $data['quarter'],
         ]);
         if ($exists > 0) {
             return true;
@@ -54,7 +54,7 @@ class Quarters_model extends App_Model
        
         $this->db->where('month_from', $data['month_from']);
         $this->db->where('month_to', $data['month_to']);
-        $this->db->where('year', $data['year']);
+        $this->db->where('quarter', $data['quarter']);
         $this->db->where('id !=', $id); // Ensures the ID is not equal to the specified value
         $query = $this->db->get(db_prefix() . 'quarters');
         
@@ -92,10 +92,10 @@ class Quarters_model extends App_Model
 
     public function add_quarter($data)
     {
-        $data1['quarter'] = $data['quarter_name']; 
+        $data1['quarter'] = $data['quarter']; 
         $data1['month_from'] = $data['month_from']; 
         $data1['month_to'] = $data['month_to']?$data['month_to']:null; 
-        $data1['year'] = $data['year']; 
+        // $data1['year'] = $data['year']; 
         
 
         $this->db->insert(db_prefix() . 'quarters', $data1);
@@ -111,10 +111,10 @@ class Quarters_model extends App_Model
 
     public function update_quarter($data, $id)
     {
-        $data1['quarter'] = $data['quarter_name']; 
+        $data1['quarter'] = $data['quarter']; 
         $data1['month_from'] = $data['month_from']; 
         $data1['month_to'] = $data['month_to']?$data['month_to']:null; 
-        $data1['year'] = $data['year']; 
+        // $data1['year'] = $data['year']; 
 
         $this->db->where('id', $id);
         $this->db->update(db_prefix() . 'quarters', $data1);

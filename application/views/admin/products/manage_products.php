@@ -44,12 +44,12 @@
                                                     <th>
                                                         <?php echo _l('Type'); ?>
                                                     </th>
-                                                    <th>
+                                                    <!-- <th>
                                                         <?php echo _l('Quantity'); ?>
                                                     </th>
                                                     <th>
                                                         <?php echo _l('Amount'); ?>
-                                                    </th>
+                                                    </th> -->
                                                 </tr>
                                             </thead>
                                             <tbody>
@@ -101,7 +101,7 @@
                                                     </td>
 
 
-                                                    <td>
+                                                    <!-- <td>
                                                     <span>
                                                     <?php echo e($product['quantity']?$product['quantity'].' Nos':''); ?>
                                                     </span>
@@ -112,7 +112,7 @@
                                                     <span>
                                                     <?php echo e($product['amount']?$product['amount'].' Mil' : ''); ?>
                                                     </span>
-                                                    </td>
+                                                    </td> -->
 
 
                                                         
@@ -176,7 +176,7 @@
                      
                             
 
-                                <div class="form-group">
+                                <!-- <div class="form-group">
                                                 <?php echo render_input('quantity', 'Quantity', isset($product) ? $product->quantity : '', 'number'); ?>
                                           
                                 </div>
@@ -186,11 +186,15 @@
                                 <div class="form-group">
                                                 <?php echo render_input('amount', 'Amount', isset($product) ? $product->amount : '', 'number'); ?>
                                           
-                                </div>
+                                </div> -->
 
 
                                 <div class="form-group">
-                                                <?php echo render_textarea('description', 'Description', isset($product) ? $product->description : ''); ?>
+                                    <p class="bold"><?php echo _l('Description'); ?></p>
+                                <?php
+                                        // onclick and onfocus used for convert ticket to task too
+                                    echo render_textarea('description', '', (isset($product) ? $product->description : ''), ['rows' => 6, 'placeholder' => _l('Add Description'), 'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($product) || isset($product) && $product->description == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')], [], 'no-mbot', 'tinymce-task'); ?>
+                                              
                                 </div>
 
                             <div class="row attachments">

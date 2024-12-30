@@ -37,7 +37,7 @@
 
                           
 
-                            <div class="sm:tw-col-span-1 project-overview-id">
+                            <!-- <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('Quantity'); ?> 
                                 </dt>
@@ -50,7 +50,7 @@
                                     <?php echo _l('Amount'); ?> 
                                 </dt>
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($product->amount?$product->amount.' Mil': '-'); ?></dd>
-                            </div>
+                            </div> -->
 
                           
                             <div class="clearfix"></div>
@@ -63,9 +63,13 @@
                         <dl class="tw-grid tw-grid-cols-1 tw-gap-x-4 tw-gap-y-5 sm:tw-grid-cols-2">
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php
+                                        $plainText = strip_tags($product->description);
+                                        $formattedText = wordwrap($plainText, 120, "\n", true);
+                                    ?>
                                     <?php echo _l('Description'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($product->description); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($formattedText); ?></dd>
                             </div>
                         </dl>
                     </div>

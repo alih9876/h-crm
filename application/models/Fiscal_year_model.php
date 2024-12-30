@@ -143,7 +143,8 @@ class Fiscal_year_model extends App_Model
     public function add_fiscal_year($data)
     {
       
-        $data1['year'] = (int)$data['year']; 
+        // $data1['year'] = (int)$data['year']; 
+        $data1['year'] = $data['year']; 
         $data1['status'] = (int)$data['status']; 
         $data1['start_from'] = $data['start_from']; 
         $data1['end_at'] = $data['end_at']; 
@@ -165,7 +166,8 @@ class Fiscal_year_model extends App_Model
 
     public function update_fiscal_year($data, $id)
     {
-        $data1['year'] = (int)$data['year']; 
+        // $data1['year'] = (int)$data['year']; 
+        $data1['year'] = $data['year']; 
         $data1['status'] = (int)$data['status']; 
         $data1['start_from'] = $data['start_from']; 
         $data1['end_at'] = $data['end_at']; 

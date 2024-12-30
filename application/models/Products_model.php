@@ -107,8 +107,8 @@ class Products_model extends App_Model
         $data1['name'] = $data['name']; 
         $data1['code'] = $data['code']; 
         $data1['product_category_id'] = $data['product_category_id']; 
-        $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
-        $data1['amount'] = $data['amount']?$data['amount']:null; 
+        // $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
+        // $data1['amount'] = $data['amount']?$data['amount']:null; 
         $data1['description'] = $data['description']; 
       
 
@@ -154,8 +154,8 @@ class Products_model extends App_Model
         $data1['name'] = $data['name']; 
         $data1['code'] = $data['code']; 
         $data1['product_category_id'] = $data['product_category_id'];
-        $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
-        $data1['amount'] = $data['amount']?$data['amount']:null; 
+        // $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
+        // $data1['amount'] = $data['amount']?$data['amount']:null; 
         $data1['description'] = $data['description']; 
 
         $this->db->where('id', $id);

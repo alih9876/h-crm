@@ -32,6 +32,12 @@
                                                     <th>
                                                         <?php echo _l('Quarter'); ?>
                                                     </th>
+                                                    <th>
+                                                        <?php echo _l('From'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('To'); ?>
+                                                    </th>
                                                 </tr>
                                             </thead>
                                             <tbody>
@@ -62,19 +68,23 @@
                                                             </div>
                                                     </td>
                                                      
-                                                    <!-- <td>
-                                                    <span>
-                                                            <?php echo e($quarter['month_to']); ?>
-                                                            </span>
-                                                    </td>
-
-
-
                                                     <td>
-                                                    <span>
-                                                            <?php echo e($quarter['year']); ?>
-                                                            </span>
-                                                    </td> -->
+                                                            <?php
+                                     
+                                                                $Object = DateTime::createFromFormat('!m', $quarter['month_from'])->format('M');
+                                                                echo $Object;
+                                                            ?>
+                                                        </td>
+
+
+
+                                                        <td>
+                                                            <?php
+                                     
+                                                                $Object = DateTime::createFromFormat('!m', $quarter['month_to'])->format('M');
+                                                                echo $Object;
+                                                            ?>
+                                                        </td>
 
                                                         
                                                    </tr>
@@ -243,9 +253,16 @@
                                 </div>
 
 
-                                 <div class="form-group">
+                                 <!-- <div class="form-group">
 
                                         <?php echo render_input('year', 'Year', '', 'number'); ?>
+                               
+                                </div> -->
+
+
+                                   <div class="form-group">
+
+                                        <?php echo render_input('quarter', 'Quarter', '', 'text'); ?>
                                
                                 </div>
 
@@ -290,7 +307,7 @@ $(function() {
 
     appValidateForm($('form'), {
         month_from: 'required',
-        year: 'required',
+        quarter: 'required',
     });
 
     

@@ -63,10 +63,10 @@ class Quarters extends AdminController
                 if (staff_cant('create', 'quarters')) {
                     access_denied('Quarters');
                 }
-                if($data['year'] < 1900 || $data['year'] > 2100 || !is_numeric($data['year'])){
-                    set_alert('warning', _l('Please enter valid year'));
-                    redirect(admin_url('quarters'));
-                }
+                // if($data['year'] < 1900 || $data['year'] > 2100 || !is_numeric($data['year'])){
+                //     set_alert('warning', _l('Please enter valid year'));
+                //     redirect(admin_url('quarters'));
+                // }
                 $check = $this->quarters_model->check_unique($data);
                 if($check){
                     set_alert('warning', _l('Quarter with given months and year already exists'));
@@ -79,12 +79,12 @@ class Quarters extends AdminController
                 else{
                     $to_month_name = null; 
                 }
-                if($to_month_name != null){
-                    $data['quarter_name'] = "( ".$from_month_name.'-'.$to_month_name.' '. $data['year']." )";
-                }
-                else{
-                    $data['quarter_name'] = "( ".$from_month_name.' '. $data['year']." )";
-                }
+                // if($to_month_name != null){
+                //     $data['quarter_name'] = "( ".$from_month_name.'-'.$to_month_name.' '. $data['year']." )";
+                // }
+                // else{
+                //     $data['quarter_name'] = "( ".$from_month_name.' '. $data['year']." )";
+                // }
               
                 $id = $this->quarters_model->add_quarter($data);
                 if ($id) {
@@ -103,10 +103,10 @@ class Quarters extends AdminController
               
               
 
-                if($data['year'] < 1900 || $data['year'] > 2100 || !is_numeric($data['year'])){
-                    set_alert('warning', _l('Please enter valid year'));
-                    redirect(admin_url('quarters/quarter/'.$id));
-                }
+                // if($data['year'] < 1900 || $data['year'] > 2100 || !is_numeric($data['year'])){
+                //     set_alert('warning', _l('Please enter valid year'));
+                //     redirect(admin_url('quarters/quarter/'.$id));
+                // }
              
                 $check = $this->quarters_model->check_unique_with_edit($data,$id);
                 if($check){

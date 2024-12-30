@@ -28,7 +28,7 @@
                               
                         <div>
                                 <div class="col-md-12">
-                                        <?php echo render_input('year', 'Year', isset($fiscal_year) ? $fiscal_year->year : '', 'number'); ?>
+                                        <?php echo render_input('year', 'Year', isset($fiscal_year) ? $fiscal_year->year : '', 'text'); ?>
                                 </div>
 
                         </div>

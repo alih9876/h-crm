@@ -232,7 +232,8 @@
                     <div>
                         <div class="col-md-12">
                             <br>
-                            <?php echo render_input('year', 'Year', isset($quarter) ? $quarter->year : '', 'number'); ?>
+                            <!-- <?php echo render_input('year', 'Year', isset($quarter) ? $quarter->year : '', 'number'); ?> -->
+                            <?php echo render_input('quarter', 'Quarter', isset($quarter) ? $quarter->quarter : '', 'text'); ?>
                         </div>
                     </div>
 
@@ -313,7 +314,7 @@ $(function() {
 
     appValidateForm($('form'), {
         month_from: 'required',
-        year: 'required',
+        quarter: 'required',
     });
 
 
