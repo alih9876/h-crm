@@ -119,41 +119,51 @@ class Tams_model extends App_Model
 
 
 
-    public function add_pipeline($data)
+    public function add_tam($data)
     {
         $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
-        $data1['quarter'] = $data['quarter']; 
-        $data1['budget_target'] = $data['budget_target']; 
-        if($data['achieved']){
-            $data1['achieved'] = $data['achieved']; 
-        }
+        $data1['customer_id'] = $data['clientid']; 
+        $data1['item_id'] = $data['item_id']; 
+        $data1['tam'] = $data['tam']; 
+        $data1['chances_of_orders'] = $data['chances_of_orders']; 
+        $data1['success_chances_hmc'] = $data['success_chances_hmc']; 
+        $data1['hmc_share'] = $data['hmc_share'] ? $data['hmc_share'] : null; 
+        $data1['backup'] = $data['backup'] ? $data['backup'] : null; 
+        $data1['lost'] = $data['lost'] ? $data['lost'] : null; 
+        $data1['remarks'] = $data['remarks'] ? $data['remarks'] : null; 
     
-      
-        $this->db->insert(db_prefix() . 'sale_pipelines', $data1);
+     
+        $this->db->insert(db_prefix() . 'tams', $data1);
         $insert_id = $this->db->insert_id();
         if ($insert_id) {
            
-            log_activity('New SalePipeline Added [ID: ' . $insert_id . ']');
-            hooks()->do_action('sale_pipeline_created', $insert_id);
+            log_activity('New TAM Added [ID: ' . $insert_id . ']');
+            hooks()->do_action('tam_created', $insert_id);
             return $insert_id;
         }
         return false;
     }
 
 
-    public function update_pipeline($data, $id)
+    public function update_tam($data, $id)
     {
-        $data1['quarter'] = $data['quarter']; 
-        $data1['budget_target'] = $data['budget_target']; 
-        $data1['achieved'] = $data['achieved']; 
+        $data1['customer_id'] = $data['clientid']; 
+        $data1['item_id'] = $data['item_id']; 
+        $data1['tam'] = $data['tam']; 
+        $data1['chances_of_orders'] = $data['chances_of_orders']; 
+        $data1['success_chances_hmc'] = $data['success_chances_hmc']; 
+        $data1['hmc_share'] = $data['hmc_share'] ? $data['hmc_share'] : null; 
+        $data1['backup'] = $data['backup'] ? $data['backup'] : null; 
+        $data1['lost'] = $data['lost'] ? $data['lost'] : null; 
+        $data1['remarks'] = $data['remarks'] ? $data['remarks'] : null; 
 
         $this->db->where('id', $id);
-        $this->db->update(db_prefix() . 'sale_pipelines', $data1);
+        $this->db->update(db_prefix() . 'tams', $data1);
             $update_id = $id;
     
             if ($update_id) {
-                log_activity('Sale Pipeline Updated [ID: ' . $update_id . ']');
-                hooks()->do_action('sale_pipeline_updated', $update_id);
+                log_activity('TAM Updated [ID: ' . $update_id . ']');
+                hooks()->do_action('tam_updated', $update_id);
                 return $update_id;
             }    
         return true;
@@ -161,14 +171,14 @@ class Tams_model extends App_Model
 
 
 
-    public function delete_pipeline($pipeline_id)
+    public function delete_tam($tam_id)
     {
      
-        $pipeline = $this->get_pipelines($pipeline_id);
-        $this->db->where('id', $pipeline_id);
-        $this->db->delete(db_prefix() . 'sale_pipelines');
+        $tam = $this->get_tams($tam_id);
+        $this->db->where('id', $tam_id);
+        $this->db->delete(db_prefix() . 'tams');
         if ($this->db->affected_rows() > 0) {
-            log_activity('Sale Pipeline Deleted [ID: ' . $pipeline->id . ', Quarter: ' . $pipeline->quarter . ']');
+            log_activity('TAM Deleted [ID: ' . $tam->id . ', TAM: ' . $tam->tam . ']');
 
             return true;
         }

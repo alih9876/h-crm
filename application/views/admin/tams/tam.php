@@ -54,9 +54,53 @@
 
                     <div>
                         <div class="col-md-12">
-                            <?php echo render_input('achieved', 'Achieved', isset($sale_pipeline) ? $sale_pipeline->achieved : '', 'number'); ?>    
+                            <?php echo render_input('tam', 'TAM Mn (PKR)', isset($tam) ? $tam->tam : '', 'number'); ?>
                         </div>
                     </div>
+
+                    <div>
+                        <div class="col-md-12">
+                            <?php echo render_input('chances_of_orders', 'Materialization of Orders (%) (Chances to be pop in market)', isset($tam) ? $tam->chances_of_orders : '', 'number'); ?>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <div class="col-md-12">
+                            <?php echo render_input('success_chances_hmc', 'Success (%) (chances HMC may win)', isset($tam) ? $tam->success_chances_hmc : '', 'number'); ?>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <div class="col-md-12">
+                            <?php echo render_input('hmc_share', 'HMC Share (Mn) (PKR) (if wins, how much)', isset($tam) ? $tam->hmc_share : '', 'number'); ?>
+                        </div>
+                    </div>
+
+
+                    <div>
+                        <div class="col-md-12">
+                            <?php echo render_input('backup', 'Backup (Mn) (PKR)', isset($tam) ? $tam->backup : '', 'number'); ?>
+                        </div>
+                    </div>
+
+
+
+                    <div>
+                        <div class="col-md-12">
+                            <?php echo render_input('lost', 'Lost (Mn) (PKR)', isset($tam) ? $tam->lost : '', 'number'); ?>
+                        </div>
+                    </div>
+
+
+
+                    <div>
+                        <div class="col-md-12">
+                            <?php echo render_textarea('remarks', 'Remarks', isset($tam) ? $tam->remarks : ''); ?>
+                        </div>
+                    </div>
+
 
                               
                 </div>
@@ -135,8 +179,11 @@ $(function() {
 
 
     appValidateForm($('form'), {
-        quarter: 'required',
-        budget_target: 'required',
+        clientid: 'required',
+        item_id: 'required',
+        tam :'required',
+        chances_of_orders :'required',
+        success_chances_hmc :'required',
     });
 
 

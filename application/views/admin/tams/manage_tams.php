@@ -71,14 +71,14 @@
                                                      
                                                             <div class="row-options">
                                                              
-                                                                <?php if (staff_can('edit',  'sale_pipelines')) { ?>
+                                                                <?php if (staff_can('edit',  'tams')) { ?>
                                                                 | 
-                                                                <a href="<?php echo admin_url(); ?>salepipelines/sale_pipeline/<?php echo e($pipeline['id']); ?>" class="edit-item-group">
+                                                                <a href="<?php echo admin_url(); ?>tams/tam/<?php echo e($tam['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
-                                                                <?php if (staff_can('delete',  'sale_pipelines')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salepipelines/delete_sale_pipeline/<?php echo e($pipeline['id']); ?>"
+                                                                <?php if (staff_can('delete',  'tams')) { ?>
+                                                                | <a href="<?php echo admin_url(); ?>tams/delete_tam/<?php echo e($tam['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>
@@ -117,28 +117,28 @@
 
                                                     <td>
                                                     <span>
-                                                    <?php echo e($tam['hmc_share'].' Mn'); ?>
+                                                    <?php echo e($tam['hmc_share'] ? $tam['hmc_share'].' Mn' : ''); ?>
                                                     </span>
                                                     </td>
 
 
                                                     <td>
                                                     <span>
-                                                    <?php echo e($tam['backup'].' Mn'); ?>
+                                                    <?php echo e($tam['backup'] ? $tam['backup'].' Mn' : ''); ?>
                                                     </span>
                                                     </td>
 
 
                                                     <td>
                                                     <span>
-                                                    <?php echo e($tam['lost'].' Mn'); ?>
+                                                    <?php echo e($tam['lost'] ? $tam['lost'].' Mn' : ''); ?>
                                                     </span>
                                                     </td>
 
                                                         
                                                     <td>
                                                     <span>
-                                                    <?php echo e($tam['remarks']); ?>
+                                                    <?php echo e($tam['remarks'] ? $tam['remarks']: ''); ?>
                                                     </span>
                                                     </td>
 
@@ -197,13 +197,44 @@
 
 
                                 <div class="form-group">
-                                    <?php echo render_input('achieved', 'Achieved', isset($sale_pipeline) ? $sale_pipeline->achieved : '', 'number'); ?>
-                                          
-
+                                    <?php echo render_input('tam', 'TAM Mn (PKR)', isset($tam) ? $tam->tam : '', 'number'); ?>
                                 </div>
 
                      
+
+                                <div class="form-group">
+                                    <?php echo render_input('chances_of_orders', 'Materialization of Orders (%) (Chances to be pop in market)', isset($tam) ? $tam->chances_of_orders : '', 'number'); ?>
+                                </div>
+
                             
+
+
+                                <div class="form-group">
+                                    <?php echo render_input('success_chances_hmc', 'Success (%) (chances HMC may win)', isset($tam) ? $tam->success_chances_hmc : '', 'number'); ?>
+                                </div>
+
+
+                                <div class="form-group">
+                                    <?php echo render_input('hmc_share', 'HMC Share (Mn) (PKR) (if wins, how much)', isset($tam) ? $tam->hmc_share : '', 'number'); ?>
+                                </div>
+
+
+                                <div class="form-group">
+                                    <?php echo render_input('backup', 'Backup (Mn) (PKR)', isset($tam) ? $tam->backup : '', 'number'); ?>
+                                </div>
+
+
+
+                                <div class="form-group">
+                                    <?php echo render_input('lost', 'Lost (Mn) (PKR)', isset($tam) ? $tam->lost : '', 'number'); ?>
+                                </div>
+
+
+                                <div class="form-group">
+                                    <?php echo render_textarea('remarks', 'Remarks', isset($tam) ? $tam->remarks : ''); ?>
+                                </div>
+
+                              
                                 </div>
                                 <div class="modal-footer">
                                     <button type="button" class="btn btn-default" data-dismiss="modal"><?php echo _l('close'); ?></button>
@@ -245,6 +276,9 @@ $(function() {
     appValidateForm($('form'), {
         clientid: 'required',
         item_id: 'required',
+        tam :'required',
+        chances_of_orders :'required',
+        success_chances_hmc :'required',
     });
 
     
@@ -253,9 +287,9 @@ $(function() {
 
 
 $(document).ready(function() {
-    $("#sale_pipeline_modal").find('input[type=text],input[type=number], textarea,select').val('');
+    $("#tam_modal").find('input[type=text],input[type=number], textarea,select').val('');
     // Clear input fields when modal is closed
-    $('#sale_pipeline_modal').on('hidden.bs.modal', function () {
+    $('#tam_modal').on('hidden.bs.modal', function () {
         $(this).find('input[type=text],input[type=number], textarea,select').val('');
     });
 

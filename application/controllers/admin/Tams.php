@@ -77,6 +77,7 @@ class Tams extends AdminController
              
                
                 $data['fiscal_year_id'] = $current_year_id;
+            
                 $id = $this->tams_model->add_tam($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Total Available Market (TAM)')));
@@ -155,20 +156,20 @@ class Tams extends AdminController
       }
 
 
-    public function delete_sale_pipeline($pipeline_id)
+    public function delete_tam($tam_id)
     {
-        if (staff_can('delete', 'sale_pipelines')) {
-            $success = $this->sale_pipelines_model->delete_pipeline($pipeline_id);
+        if (staff_can('delete', 'tams')) {
+            $success = $this->tams_model->delete_tam($tam_id);
           
             if ($success) {
-                set_alert('success', _l('deleted', _l('Sale Pipeline')));
+                set_alert('success', _l('deleted', _l('Total Available Market (TAM)')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('salepipelines'));
+                redirect(admin_url('tams'));
             } 
             else {
-                set_alert('warning', _l('problem_deleting', _l('Sale Pipeline')));
+                set_alert('warning', _l('problem_deleting', _l('Total Available Market (TAM)')));
                 // redirect(admin_url('projects/view/' . $project_id));
-                redirect(admin_url('salepipelines'));
+                redirect(admin_url('tams'));
             }
         }
     }
