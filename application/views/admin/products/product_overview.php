@@ -64,7 +64,8 @@
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php
-                                        $plainText = strip_tags($product->description);
+                                        $decodedString = html_entity_decode($product->description);
+                                        $plainText = strip_tags($decodedString);
                                         $formattedText = wordwrap($plainText, 120, "\n", true);
                                     ?>
                                     <?php echo _l('Description'); ?> 

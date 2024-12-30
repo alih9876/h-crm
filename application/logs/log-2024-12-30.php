@@ -5594,3 +5594,1174 @@ ERROR - 2024-12-30 16:05:55 --> Severity: Warning --> Undefined variable $projec
 ERROR - 2024-12-30 16:05:55 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
 ERROR - 2024-12-30 16:05:55 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
 ERROR - 2024-12-30 16:05:55 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:08:57 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:08:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:08:57 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:08:57 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:08:57 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:08:58 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:08:58 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:08:59 --> Could not find the language line "new_plan"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "New Visit Plan"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Visit No"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Month"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Week No"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Customer"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Time From"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Time To"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:09:00 --> Could not find the language line "Date"
+ERROR - 2024-12-30 16:09:00 --> Severity: Warning --> Undefined variable $fiscal_year_id /var/www/html/application/views/admin/visit_plans/manage_plans.php 289
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:09:13 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:09:14 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:09:14 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:09:14 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:09:14 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:09:14 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:09:14 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:09:14 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:09:16 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:09:16 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:09:16 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:09:16 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:12:53 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:12:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:12:53 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:12:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:12:53 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:12:55 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:12:55 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:12:55 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:12:55 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:12:55 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:13:38 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:13:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:13:38 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:13:38 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:13:38 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:13:39 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:13:39 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:13:40 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:13:40 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:13:40 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:13:40 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:13:40 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:13:40 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:14:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:14:06 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:06 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:06 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:14:06 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "new_plan"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "New Visit Plan"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Visit No"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Month"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Week No"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Customer"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Time From"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Time To"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:14:08 --> Could not find the language line "Date"
+ERROR - 2024-12-30 16:14:09 --> Severity: Warning --> Undefined variable $fiscal_year_id /var/www/html/application/views/admin/visit_plans/manage_plans.php 289
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:16 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:14:17 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:17 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:17 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:17 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:14:17 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:14:17 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:14:19 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:14:19 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:14:19 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:14:19 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:14:19 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:14:19 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:14:21 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:14:22 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:22 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:14:22 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:14:25 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:14:25 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:14:25 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:14:25 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:14:25 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:14:25 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:11 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:17:12 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:17:12 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "New Product"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "New Product"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Name"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Code"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Quantity"
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Amount"
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "New Product"
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Attempt to read property "name" on array /var/www/html/application/views/admin/products/manage_products.php 150
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Attempt to read property "code" on array /var/www/html/application/views/admin/products/manage_products.php 157
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Attempt to read property "quantity" on array /var/www/html/application/views/admin/products/manage_products.php 180
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Attempt to read property "amount" on array /var/www/html/application/views/admin/products/manage_products.php 187
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Attempt to read property "description" on array /var/www/html/application/views/admin/products/manage_products.php 196
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Add Description"
+ERROR - 2024-12-30 16:17:14 --> Severity: Warning --> Attempt to read property "description" on array /var/www/html/application/views/admin/products/manage_products.php 196
+ERROR - 2024-12-30 16:17:14 --> Could not find the language line "Attachments"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:21 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:21 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:21 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:21 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:22 --> Could not find the language line "Product"
+ERROR - 2024-12-30 16:17:22 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:17:22 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:17:23 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:17:23 --> Severity: Warning --> Undefined property: stdClass::$quantity /var/www/html/application/views/admin/products/product.php 61
+ERROR - 2024-12-30 16:17:23 --> Severity: Warning --> Undefined property: stdClass::$amount /var/www/html/application/views/admin/products/product.php 72
+ERROR - 2024-12-30 16:17:23 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:17:23 --> Could not find the language line "Add Description"
+ERROR - 2024-12-30 16:17:23 --> Could not find the language line "Attachments"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:25 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:26 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:26 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:26 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:26 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:26 --> Could not find the language line "Product Code."
+ERROR - 2024-12-30 16:17:26 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:17:26 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Overview"
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Name"
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Code"
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Quantity"
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Undefined property: stdClass::$quantity /var/www/html/application/views/admin/products/product_overview.php 44
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Amount"
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Undefined property: stdClass::$amount /var/www/html/application/views/admin/products/product_overview.php 52
+ERROR - 2024-12-30 16:17:28 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 140
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 144
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/products/product_overview.php 144
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/products/product_overview.php 151
+ERROR - 2024-12-30 16:17:28 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/products/product_overview.php 152
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 155
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 158
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 165
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 167
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 176
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/products/product_overview.php 176
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 267
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 267
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 273
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 273
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 280
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 280
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 287
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 287
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 310
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 310
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 313
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 313
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 316
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 316
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 319
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 319
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 330
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:17:29 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:17:58 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:17:59 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:59 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:59 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:17:59 --> Could not find the language line "Product Code."
+ERROR - 2024-12-30 16:17:59 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:17:59 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Overview"
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Name"
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Code"
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Quantity"
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined property: stdClass::$quantity /var/www/html/application/views/admin/products/product_overview.php 44
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Amount"
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined property: stdClass::$amount /var/www/html/application/views/admin/products/product_overview.php 52
+ERROR - 2024-12-30 16:18:02 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 140
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 144
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/products/product_overview.php 144
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/products/product_overview.php 151
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/products/product_overview.php 152
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 155
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 158
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 165
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 167
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 176
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/products/product_overview.php 176
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 267
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 267
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 273
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 273
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 280
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 280
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 287
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 287
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 310
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 310
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 313
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 313
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 316
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 316
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 319
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 319
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 330
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:18:02 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:18:49 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:18:50 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:50 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:50 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:50 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:50 --> Could not find the language line "Product"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:18:52 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:18:52 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:52 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:52 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:18:53 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:18:53 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:18:53 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "New Product"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "New Product"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Name"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Code"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Quantity"
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Amount"
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "quantity" /var/www/html/application/views/admin/products/manage_products.php 106
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Undefined array key "amount" /var/www/html/application/views/admin/products/manage_products.php 113
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "New Product"
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Attempt to read property "name" on array /var/www/html/application/views/admin/products/manage_products.php 150
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Attempt to read property "code" on array /var/www/html/application/views/admin/products/manage_products.php 157
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Attempt to read property "quantity" on array /var/www/html/application/views/admin/products/manage_products.php 180
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Attempt to read property "amount" on array /var/www/html/application/views/admin/products/manage_products.php 187
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Attempt to read property "description" on array /var/www/html/application/views/admin/products/manage_products.php 196
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Add Description"
+ERROR - 2024-12-30 16:18:55 --> Severity: Warning --> Attempt to read property "description" on array /var/www/html/application/views/admin/products/manage_products.php 196
+ERROR - 2024-12-30 16:18:55 --> Could not find the language line "Attachments"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:05 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:05 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:05 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:05 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:06 --> Could not find the language line "Product"
+ERROR - 2024-12-30 16:19:06 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:19:06 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:19:08 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:19:08 --> Severity: Warning --> Undefined property: stdClass::$quantity /var/www/html/application/views/admin/products/product.php 61
+ERROR - 2024-12-30 16:19:08 --> Severity: Warning --> Undefined property: stdClass::$amount /var/www/html/application/views/admin/products/product.php 72
+ERROR - 2024-12-30 16:19:08 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:19:08 --> Could not find the language line "Add Description"
+ERROR - 2024-12-30 16:19:08 --> Could not find the language line "Attachments"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:22 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:23 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:23 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:23 --> Could not find the language line "Product Code."
+ERROR - 2024-12-30 16:19:23 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:19:23 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Overview"
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Name"
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Code"
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Type"
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Quantity"
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined property: stdClass::$quantity /var/www/html/application/views/admin/products/product_overview.php 44
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Amount"
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined property: stdClass::$amount /var/www/html/application/views/admin/products/product_overview.php 52
+ERROR - 2024-12-30 16:19:25 --> Could not find the language line "Description"
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 140
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 144
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/products/product_overview.php 144
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/products/product_overview.php 151
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/products/product_overview.php 152
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 155
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 158
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 165
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/products/product_overview.php 167
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 176
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/products/product_overview.php 176
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/products/product_overview.php 210
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 267
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 267
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 273
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 273
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 280
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 280
+ERROR - 2024-12-30 16:19:25 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 287
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 287
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 310
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 310
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 313
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 313
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 316
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 316
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 319
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/products/product_overview.php 319
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/products/product_overview.php 330
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:19:26 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:19:52 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:53 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:53 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:53 --> Could not find the language line "Visit Plan"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:19:55 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:19:56 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:56 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:56 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:56 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:19:56 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:19:56 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:19:56 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "new_plan"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "New Visit Plan"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Visit No"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Month"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Week No"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Customer"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Time From"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Time To"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:19:58 --> Could not find the language line "Date"
+ERROR - 2024-12-30 16:19:58 --> Severity: Warning --> Undefined variable $fiscal_year_id /var/www/html/application/views/admin/visit_plans/manage_plans.php 289
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:20:07 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:20:08 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:20:08 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:20:08 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:08 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:08 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:08 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:20:08 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:20:08 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:20:10 --> Could not find the language line "plan"
+ERROR - 2024-12-30 16:20:10 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:20:10 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:20:10 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:20:10 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:20:10 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:20:23 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 240
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/models/Projects_model.php 159
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> Attempt to read property "progress_from_tasks" on null /var/www/html/application/models/Projects_model.php 163
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> Attempt to read property "progress" on null /var/www/html/application/models/Projects_model.php 167
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Visit Plan No."
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-30 16:20:24 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:20:24 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:20:26 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/views/admin/visit_plans/view.php 31
+ERROR - 2024-12-30 16:20:26 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/view.php 39
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Visit No."
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Month"
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Week No."
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Visit Date"
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Time From"
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Time To"
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:20:26 --> Could not find the language line "Visit Members"
+ERROR - 2024-12-30 16:20:27 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:20:27 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 210
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 217
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 218
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 221
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 224
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 231
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 233
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 242
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 276
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 276
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 333
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 339
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 346
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 353
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 376
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 379
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 382
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 385
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:20:27 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:21:33 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:21:33 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:21:33 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:21:33 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:21:33 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:21:34 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 240
+ERROR - 2024-12-30 16:21:34 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/models/Projects_model.php 159
+ERROR - 2024-12-30 16:21:34 --> Severity: Warning --> Attempt to read property "progress_from_tasks" on null /var/www/html/application/models/Projects_model.php 163
+ERROR - 2024-12-30 16:21:34 --> Severity: Warning --> Attempt to read property "progress" on null /var/www/html/application/models/Projects_model.php 167
+ERROR - 2024-12-30 16:21:34 --> Could not find the language line "Visit Plan No."
+ERROR - 2024-12-30 16:21:34 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-30 16:21:34 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-30 16:21:34 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:21:34 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/views/admin/visit_plans/view.php 31
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/view.php 39
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Visit No."
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Month"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Week No."
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Visit Date"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Time From"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Time To"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Visit Members"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:21:36 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 214
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 221
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 222
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 225
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 228
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 235
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 237
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 246
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 280
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 280
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 337
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 343
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 350
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 357
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 380
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 383
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 386
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 389
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:21:36 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:23:25 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:23:25 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:23:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:23:25 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:23:25 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:23:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 240
+ERROR - 2024-12-30 16:23:26 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/models/Projects_model.php 159
+ERROR - 2024-12-30 16:23:26 --> Severity: Warning --> Attempt to read property "progress_from_tasks" on null /var/www/html/application/models/Projects_model.php 163
+ERROR - 2024-12-30 16:23:26 --> Severity: Warning --> Attempt to read property "progress" on null /var/www/html/application/models/Projects_model.php 167
+ERROR - 2024-12-30 16:23:26 --> Could not find the language line "Visit Plan No."
+ERROR - 2024-12-30 16:23:26 --> Severity: Warning --> Undefined variable $project /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-30 16:23:26 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/controllers/admin/Visitplans.php 303
+ERROR - 2024-12-30 16:23:26 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:23:26 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "status" on null /var/www/html/application/views/admin/visit_plans/view.php 31
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/view.php 39
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Visit No."
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Month"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Week No."
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Visit Date"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Sector"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Time From"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Time To"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Visit Type"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Visit Members"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Lead Generation"
+ERROR - 2024-12-30 16:23:28 --> Could not find the language line "Meeting Minutes"
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 221
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Undefined variable $tasks_not_completed /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 228
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Undefined variable $total_tasks /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 229
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 232
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 235
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 242
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Undefined variable $tasks_not_completed_progress /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 244
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 253
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 287
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "billing_type" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 287
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 344
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 350
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 357
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 364
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 387
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 390
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 393
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/visit_plans/visit_plan_overview.php 396
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 17
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 20
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "start_date" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "deadline" on null /var/www/html/application/views/admin/projects/milestone.php 21
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "settings" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "view_milestones" on null /var/www/html/application/views/admin/projects/milestone.php 27
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/milestone.php 36
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "id" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 11
+ERROR - 2024-12-30 16:23:28 --> Severity: Warning --> Attempt to read property "clientid" on null /var/www/html/application/views/admin/projects/_mark_tasks_finished.php 27
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:24:02 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:24:02 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:24:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:24:02 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:24:02 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:24:03 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:24:03 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:24:03 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "New TAM"
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Undefined variable $isKanBan /var/www/html/application/views/admin/tams/manage_tams.php 18
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Undefined variable $isKanBan /var/www/html/application/views/admin/tams/manage_tams.php 19
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Customer"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Item"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "TAM Mn (PKR)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Materialization of Orders (%) (Chances to be pop in market)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Success (%) (chances HMC may win)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "HMC Share (Mn) (PKR) (if wins, how much)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Backup (Mn) (PKR)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Lost (Mn) (PKR)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Remarks"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "New Total Available Market (TAM)"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Customer"
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "customer_id" on array /var/www/html/application/views/admin/tams/manage_tams.php 181
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "tam" on array /var/www/html/application/views/admin/tams/manage_tams.php 200
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "chances_of_orders" on array /var/www/html/application/views/admin/tams/manage_tams.php 206
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "success_chances_hmc" on array /var/www/html/application/views/admin/tams/manage_tams.php 213
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "hmc_share" on array /var/www/html/application/views/admin/tams/manage_tams.php 218
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "backup" on array /var/www/html/application/views/admin/tams/manage_tams.php 223
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "lost" on array /var/www/html/application/views/admin/tams/manage_tams.php 229
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Attempt to read property "remarks" on array /var/www/html/application/views/admin/tams/manage_tams.php 234
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "Item Edit"
+ERROR - 2024-12-30 16:24:05 --> Could not find the language line "New Item"
+ERROR - 2024-12-30 16:24:05 --> Severity: Warning --> Undefined variable $product_id /var/www/html/application/views/admin/tams/manage_tams.php 260
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:25:10 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:25:11 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:11 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:11 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:11 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:25:11 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:25:11 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "New Sale Review Meeting"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "#"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Action"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Date"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Officer Concerned"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Deadline"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Rev Deadline"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Completion Status"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 27/11/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 19/11/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 11/11/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 04/11/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 28/10/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 28/10/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 24/10/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 14/10/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 07/10/2024"
+ERROR - 2024-12-30 16:25:13 --> Could not find the language line "Update on 30/09/2024"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Update on 26/09/2024"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Update on 18/09/2024"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Update on 09/09/2024"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Update on 03/09/2024"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Update on 05/08/2024"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Update on 05/08/2025"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "Add Update"
+ERROR - 2024-12-30 16:25:14 --> Could not find the language line "New Meeting Update"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Orders"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Sale Review Meetings"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Sale Pipelines"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Visit Plans"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Financial Year"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Total Available Market"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Quarters"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Product Types"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Products"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Attendance"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Orderintake"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "TAM"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Lost Order Analysis- Feasible"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Lost Enquiry Analysis- Not Feasible"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Hit Rate"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Challenges of S&M"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Customer Complaints"
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Enquiries"
+ERROR - 2024-12-30 16:25:23 --> Severity: Warning --> include_once(visit_plans.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:23 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:23 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+ERROR - 2024-12-30 16:25:23 --> Could not find the language line "Sale Review Meeting"
+ERROR - 2024-12-30 16:25:24 --> Could not find the language line "Current Financial Year :"
+ERROR - 2024-12-30 16:25:24 --> Could not find the language line "2025"
+ERROR - 2024-12-30 16:25:26 --> Could not find the language line "Completion Status"

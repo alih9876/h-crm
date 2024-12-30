@@ -204,8 +204,10 @@
                           
                               
                         <div class="form-group">
-                                 <?php echo render_input('meeting_minutes', 'Meeting Minutes', isset($visit_plan) ? $visit_plan->meeting_minutes : '', 'text'); ?>
-                               
+                                <p class="bold"><?php echo _l('Meeting Minutes'); ?></p>
+                                <?php echo render_textarea('meeting_minutes', '', (isset($visit_plan) ? $visit_plan->meeting_minutes : ''), ['rows' => 6, 'placeholder' => _l('Meeting Minutes'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($visit_plan) || isset($visit_plan) && $visit_plan->meeting_minutes == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                              
+                                
                         </div>
 
                             
