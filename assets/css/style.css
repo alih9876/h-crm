@@ -3755,7 +3755,7 @@ li.task.overdue-task .panel-body {
 }
 
 .top_stats_wrapper {
-  padding: 12px 22px 20px 22px;
+  padding: 12px;
   background: #fff;
   border-radius: 7px;
   box-shadow: 0 1px 7px 1px rgb(90 90 90 / 5%);
