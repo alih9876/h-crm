@@ -48,7 +48,20 @@
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('Completion Status'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->completion_status); ?></dd>
+                                <?php
+                                $status = $sale_meeting->completion_status;
+                                $bgClass = "";
+                                if ($status == "Closed") {
+                                    $bgClass = "tw-bg-success-500";
+                                    } elseif ($status == "Overdue") {
+                                    $bgClass = "tw-bg-danger-500";
+                                    } elseif ($status == "Open") {
+                                    $bgClass = "tw-bg-warning-500";
+                                    } else {
+                                    $bgClass = "tw-bg-warning-500";
+                                    }
+                                ?>
+                                <dd style="max-width:max-content;" class="tw-mt-1 tw-p-1 tw-text-sm tw-text-neutral-900 tw-text-white <?php echo $bgClass; ?>"> <?php echo e($sale_meeting->completion_status); ?></dd>
                             </div>
 
 
