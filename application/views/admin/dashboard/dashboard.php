@@ -2,7 +2,7 @@
 <?php init_head(); ?>
 <div id="wrapper">
     <div class="screen-options-area"></div>
-    <div class="screen-options-btn">
+    <div class="screen-options-btn" style="margin: 0.5rem 0;">
         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
             class="tw-w-5 tw-h-5 tw-mr-1">
             <path stroke-linecap="round" stroke-linejoin="round"
@@ -13,7 +13,7 @@
         <?php echo _l('dashboard_options'); ?>
     </div>
     <div class="content">
-        <div class="row">
+        <div class="row" style="margin-top: 1rem;">
             <?php $this->load->view('admin/includes/alerts'); ?>
 
             <?php hooks()->do_action('before_start_render_dashboard_content'); ?>
