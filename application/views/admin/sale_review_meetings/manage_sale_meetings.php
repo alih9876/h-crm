@@ -80,7 +80,12 @@
                                                     <td>
                                                         <a
                                                         href="<?php echo admin_url(); ?>salereviewmeetings/view/<?php echo e($sale_meeting['id']); ?>">
-                                                            <?php echo e($sale_meeting['action']); ?>
+                                                            <?php
+                                                                 $decodedString = html_entity_decode($sale_meeting['action']);
+                                                                 $plainText = strip_tags($decodedString);
+                                                                 $formattedText = wordwrap($plainText, 120, "\n", true);
+                                                             ?>
+                                                            <?php echo e($formattedText); ?>
                                                         </a>
                                                             <div class="row-options">
                                                                 <?php if (staff_can('view',  'sale_review_meetings')) { ?>

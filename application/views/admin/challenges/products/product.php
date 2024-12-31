@@ -75,11 +75,13 @@
             // if(ticketArea) {
                response = JSON.parse(response);
                if(response.success == true && typeof(response.id) != 'undefined'){
-                window.location.reload();
-                var group = $('select#product_category_id');
+                // window.location.reload();
+                var group = $('select#product_id');
+            
                 group.find('option:first').after('<option value="'+response.id+'">'+response.name+'</option>');
                 group.selectpicker('val',response.id);
                 group.selectpicker('refresh');
+            
                 $('#challenge-product-modal').modal('hide');
                 $('#additional').html('');
                 $('#additional2').html('');

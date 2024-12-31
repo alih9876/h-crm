@@ -95,21 +95,49 @@ class VisitPlans extends AdminController
         echo $this->load->view('admin/leads/kan-ban', $data, true);
     }
 
+
+    public function member($id = '')
+    {
+        if (staff_cant('view', 'staff')) {
+            access_denied('VisitPlans');
+        }
+        $this->load->model('departments_model');
+        $this->load->model('staff_model');
+        if ($this->input->post()) {
+            $post_data                = $this->input->post();
+            if (!$this->input->post('id')) {
+            $post_data['password'] = $this->input->post('password', false);
+                if (staff_cant('create', 'staff')) {
+                    access_denied('staff');
+                }
+                $id = $this->staff_model->add_with_visit($post_data);
+                if ($id) {
+                    if($id == 'non_unique_email'){
+                        set_alert('warning', _l('Given Email Already Exists'));
+                        echo json_encode(['success' => false, 'id' => 0, 'first_name' => $post_data['firstname'], 'last_name' => $post_data['lastname']]);
+                    }
+                    else{
+                        handle_staff_profile_image_upload($id);
+                        echo json_encode(['success' => $id ? true : false, 'id' => $id, 'first_name' => $post_data['firstname'], 'last_name' => $post_data['lastname']]);
+                    }
+                  
+                    // set_alert('success', _l('added_successfully', _l('staff_member')));
+                    // redirect(admin_url('staff/member/' . $id));
+                }
+            } 
+          
+            die;
+        }
+    }
     public function visitplan($id = '')
     {
         if (staff_cant('edit', 'visit_plans') && staff_cant('create', 'visit_plans')) {
             access_denied('VisitPlans');
         }
-
-        $current_year_id = get_current_fiscal_year_id();
-        if($current_year_id == null){
-            set_alert('warning', _l('Current Financial Year Not Set'));
-            redirect(admin_url('settings'));
-        }
-        
+      
+     
         if ($this->input->post()) {
             $data                = $this->input->post();
-          
             if ($id == '') {    // CREATE CASE
              
                 if (staff_cant('create', 'visit_plans')) {
