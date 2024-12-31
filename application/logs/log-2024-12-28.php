@@ -12095,6 +12095,9 @@ ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(): Failed ope
 ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
 ERROR - 2024-12-28 19:53:48 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 25eb2b47b4a73d2043725d2031c72c3552a99609
 ERROR - 2024-12-28 19:57:55 --> Could not find the language line "Orders"
 ERROR - 2024-12-28 19:57:55 --> Could not find the language line "Sale Review Meetings"
 ERROR - 2024-12-28 19:57:55 --> Could not find the language line "Sale Pipelines"
@@ -12610,6 +12613,7 @@ ERROR - 2024-12-28 20:01:53 --> Severity: Warning --> include_once(visit_plans.p
 ERROR - 2024-12-28 20:01:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plans.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
 ERROR - 2024-12-28 20:01:53 --> Severity: Warning --> include_once(visit_plan_attendees.php): Failed to open stream: No such file or directory /var/www/html/application/libraries/App_table.php 153
 ERROR - 2024-12-28 20:01:53 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/usr/local/lib/php') /var/www/html/application/libraries/App_table.php 153
+<<<<<<< HEAD
 =======
 =======
 ERROR - 2024-12-28 10:21:41 --> Could not find the language line "Orders"
@@ -12726,3 +12730,5 @@ ERROR - 2024-12-28 10:43:22 --> Severity: Warning --> include_once(visit_plan_at
 ERROR - 2024-12-28 10:43:22 --> Severity: Warning --> include_once(): Failed opening 'visit_plan_attendees.php' for inclusion (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') /home/u739164482/domains/codiro.co/public_html/crm/application/libraries/App_table.php 153
 >>>>>>> ddaeea96338a537be9d37f2bf65ea0a39c316f48
 >>>>>>> af202d1a0bc5789174645036afe4f02adb139653
+=======
+>>>>>>> 25eb2b47b4a73d2043725d2031c72c3552a99609
