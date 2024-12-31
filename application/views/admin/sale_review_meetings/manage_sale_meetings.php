@@ -7,7 +7,7 @@
                 <div class="_buttons tw-mb-2 sm:tw-mb-4">
                
                     <?php if (staff_can('create',  'sale_review_meetings')) { ?>
-                        <a href="<?php echo admin_url('salereviewmeetings/salereviewmeeting'); ?>"
+                        <a href="<?php echo admin_url('SaleReviewMeetings/salereviewmeeting'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
                             <i class="fa-regular fa-plus tw-mr-1"></i>
                             <?php echo _l('New Sale Review Meeting'); ?>
@@ -79,7 +79,7 @@
                                                         </td>
                                                     <td style="min-width:16rem; position:sticky; left:0; background: white !important;">
                                                         <a
-                                                        href="<?php echo admin_url(); ?>salereviewmeetings/view/<?php echo e($sale_meeting['id']); ?>">
+                                                        href="<?php echo admin_url(); ?>SaleReviewMeetings/view/<?php echo e($sale_meeting['id']); ?>">
                                                             <?php
                                                                  $decodedString = html_entity_decode($sale_meeting['action']);
                                                                  $plainText = strip_tags($decodedString);
@@ -89,17 +89,17 @@
                                                         </a>
                                                             <div class="row-options">
                                                                 <?php if (staff_can('view',  'sale_review_meetings')) { ?>
-                                                                <a href="<?php echo admin_url(); ?>salereviewmeetings/view/<?php echo e($sale_meeting['id']); ?>" class="view-item-group">
+                                                                <a href="<?php echo admin_url(); ?>SaleReviewMeetings/view/<?php echo e($sale_meeting['id']); ?>" class="view-item-group">
                                                                     <?php echo _l('view'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('edit',  'sale_review_meetings')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salereviewmeetings/salereviewmeeting/<?php echo e($sale_meeting['id']); ?>" class="edit-item-group">
+                                                                | <a href="<?php echo admin_url(); ?>SaleReviewMeetings/salereviewmeeting/<?php echo e($sale_meeting['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('delete',  'sale_review_meetings')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salereviewmeetings/delete_sale_meeting/<?php echo e($sale_meeting['id']); ?>"
+                                                                | <a href="<?php echo admin_url(); ?>SaleReviewMeetings/delete_sale_meeting/<?php echo e($sale_meeting['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>

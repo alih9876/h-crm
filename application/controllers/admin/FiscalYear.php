@@ -82,13 +82,13 @@ class FiscalYear extends AdminController
                 $isExists = $this->fiscal_year_model->is_exists($year);
                 if($isExists){
                     set_alert('warning', _l('Financial Year Already Exists'));
-                    redirect(admin_url('fiscalyear'));
+                    redirect(admin_url('FiscalYear'));
                 }
 
                 $id = $this->fiscal_year_model->add_fiscal_year($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Financial Year')));
-                    redirect(admin_url('fiscalyear'));
+                    redirect(admin_url('FiscalYear'));
                 }
             } 
             else {      // EDIT CASE
@@ -102,7 +102,7 @@ class FiscalYear extends AdminController
                 $isExists = $this->fiscal_year_model->is_exists_with_edit($year,$id);
                 if($isExists){
                     set_alert('warning', _l('Financial Year Already Exists'));
-                    redirect(admin_url('fiscalyear'));
+                    redirect(admin_url('FiscalYear'));
                 }
 
                 $success = $this->fiscal_year_model->update_fiscal_year($data, $id);
@@ -110,7 +110,7 @@ class FiscalYear extends AdminController
                 if ($success) {
                     set_alert('success', _l('updated_successfully', _l('Financial Year')));
                 }
-                redirect(admin_url('fiscalyear'));
+                redirect(admin_url('FiscalYear'));
             }
         }
         if ($id == '') {
@@ -148,7 +148,7 @@ class FiscalYear extends AdminController
             $can_be_deleted  = $this->fiscal_year_model->can_be_deleted($fiscal_year_id);
             if(!$can_be_deleted){
                 set_alert('warning', _l('Last Financial Year Can Not Be Deleted'));
-                redirect(admin_url('fiscalyear'));
+                redirect(admin_url('FiscalYear'));
             }
          
             $success = $this->fiscal_year_model->delete_fiscal_year($fiscal_year_id);
@@ -156,12 +156,12 @@ class FiscalYear extends AdminController
             if ($success) {
                 set_alert('success', _l('deleted', _l('Financial Year')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('fiscalyear'));
+                redirect(admin_url('FiscalYear'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Financial Year')));
                 // redirect(admin_url('projects/view/' . $project_id));
-                redirect(admin_url('fiscalyear'));
+                redirect(admin_url('FiscalYear'));
             }
         }
     }

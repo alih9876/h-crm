@@ -7,6 +7,7 @@ class Clients extends AdminController
     /* List all clients */
     public function index()
     {
+      
         if (staff_cant('view', 'customers')) {
             if (!have_assigned_customers() && staff_cant('create', 'customers')) {
                 access_denied('customers');

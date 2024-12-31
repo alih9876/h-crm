@@ -99,13 +99,13 @@ class SalePipelines extends AdminController
                 $id = $this->sale_pipelines_model->add_pipeline($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Sale Pipeline')));
-                    redirect(admin_url('salepipelines'));
+                    redirect(admin_url('SalePipelines'));
                 }
             } 
             else {      // EDIT CASE
               
                 if (staff_cant('edit', 'sale_pipelines')) {
-                    access_denied('Salepipelines');
+                    access_denied('SalePipelines');
                 }
             
              
@@ -114,7 +114,7 @@ class SalePipelines extends AdminController
                 if ($success) {
                     set_alert('success', _l('updated_successfully', _l('Sale Pipeline')));
                 }
-                redirect(admin_url('salepipelines'));
+                redirect(admin_url('SalePipelines'));
             }
         }
 
@@ -152,12 +152,12 @@ class SalePipelines extends AdminController
             if ($success) {
                 set_alert('success', _l('deleted', _l('Sale Pipeline')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('salepipelines'));
+                redirect(admin_url('SalePipelines'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Sale Pipeline')));
                 // redirect(admin_url('projects/view/' . $project_id));
-                redirect(admin_url('salepipelines'));
+                redirect(admin_url('SalePipelines'));
             }
         }
     }

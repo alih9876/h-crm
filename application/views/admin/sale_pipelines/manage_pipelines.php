@@ -55,12 +55,12 @@
                                                              
                                                                 <?php if (staff_can('edit',  'sale_pipelines')) { ?>
                                                                 | 
-                                                                <a href="<?php echo admin_url(); ?>salepipelines/sale_pipeline/<?php echo e($pipeline['id']); ?>" class="edit-item-group">
+                                                                <a href="<?php echo admin_url(); ?>SalePipelines/sale_pipeline/<?php echo e($pipeline['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('delete',  'sale_pipelines')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salepipelines/delete_sale_pipeline/<?php echo e($pipeline['id']); ?>"
+                                                                | <a href="<?php echo admin_url(); ?>SalePipelines/delete_sale_pipeline/<?php echo e($pipeline['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>

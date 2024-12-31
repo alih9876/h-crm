@@ -13,6 +13,8 @@ class Products extends AdminController
 {
     public function __construct()
     {
+        // print_r("11");
+        // exit;
         parent::__construct();
         $this->load->model('products_model');
         $this->load->model('product_categories_model');

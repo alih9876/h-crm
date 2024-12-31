@@ -152,7 +152,7 @@ class VisitPlans extends AdminController
 
                 if(!isset($data['members_visited'])){
                     set_alert('warning', _l('Please Select At Least One Visit Member'));
-                    redirect(admin_url('visitplans/visitplan'));
+                    redirect(admin_url('VisitPlans/visitplan'));
                 }
              
               
@@ -160,8 +160,8 @@ class VisitPlans extends AdminController
                 $id = $this->visit_plans_model->add_visit($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Visit Plan')));
-                    // redirect(admin_url('visitplans/view/' . $id));
-                    redirect(admin_url('visitplans'));
+                    // redirect(admin_url('VisitPlans/view/' . $id));
+                    redirect(admin_url('VisitPlans'));
                 }
             } 
             else {      // EDIT CASE
@@ -172,15 +172,15 @@ class VisitPlans extends AdminController
             
                 if(!isset($data['members_visited'])){
                     set_alert('warning', _l('Please Select At Least One Visit Member'));
-                    redirect(admin_url('visitplans/visitplan/'.$id));
+                    redirect(admin_url('VisitPlans/visitplan/'.$id));
                 }
                 $success = $this->visit_plans_model->update_visit($data, $id);
              
                 if ($success) {
                     set_alert('success', _l('updated_successfully', _l('Visit Plan')));
                 }
-                // redirect(admin_url('visitplans/view/' . $id));
-                redirect(admin_url('visitplans'));
+                // redirect(admin_url('VisitPlans/view/' . $id));
+                redirect(admin_url('VisitPlans'));
             }
         }
         if ($id == '') {
@@ -352,12 +352,12 @@ class VisitPlans extends AdminController
             if ($success) {
                 set_alert('success', _l('deleted', _l('Visit Plan')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('visitplans'));
+                redirect(admin_url('VisitPlans'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Visit Plan')));
                 // redirect(admin_url('projects/view/' . $project_id));
-                redirect(admin_url('visitplans'));
+                redirect(admin_url('VisitPlans'));
             }
         }
     }

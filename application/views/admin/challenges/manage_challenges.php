@@ -204,7 +204,7 @@
 
 
                                 <div class="form-group">
-                                    <?php echo render_select_with_input_group('item_id', $items, ['id', 'description'], 'Item', $tam->item_id, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_item();return false;"><i class="fa fa-plus"></i></a></div>'); ?>
+                                    <!-- <?php echo render_select_with_input_group('item_id', $items, ['id', 'description'], 'Item', $tam->item_id, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_item();return false;"><i class="fa fa-plus"></i></a></div>'); ?> -->
                                     <label for="department_id"
                                         ><?php echo _l('Sector'); ?></label>
                                         <select id="department_id" name="department_id" data-live-search="true" data-width="100%"
