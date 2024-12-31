@@ -5,7 +5,7 @@
     <table class="tw-mt-5 tw-mx-auto">
         <tr>
             <td>
-                <div class="day"></div>
+                <div class="day first_day"></div>
                 <div class="day">Mon</div>
                 <div class="day">Tue</div>
                 <div class="day">Wed</div>
@@ -146,10 +146,9 @@
     }
 
     function dayOfWeek(day, month, year) {
-        leap = isLeap(year);
-        jdtbl = leap ? jdtbll : jdtbln;
-        var dow = (year + julianDay(day, month) + Math.floor((year - 1) / 4) - Math.floor((year - 1) / 100) + Math.floor((year - 1) / 400)) % 7;
-        return dow === 0 ? 7 : dow;
+        var date = new Date(year, month - 1, day);
+        var dow = date.getDay();
+        return dow === 0 ? 7 : dow; 
     }
 
     function renderMonth(parent, month, year) {
@@ -190,25 +189,35 @@
         document.querySelector("#mtoprow").style.display = "block";
     }
 
-    function renderCalendar(startMonth, stopMonth, year) {
-        year = parseInt(year);
-
+    function renderCalendar() {
+        var year = 2024;
         timeDiff.setStartTime();
         var seqargs = 0;
         var monthHtml = document.querySelector("span#m0").innerHTML;
         var monthseq = getMonthSequence(seqargs);
 
         document.title = year;
-        var prev = document.querySelector('#prev');
 
+        var prev = document.querySelector('#prev');
         var next = document.querySelector('#next');
 
-        for (var ix = startMonth - 1; ix < stopMonth; ix++) {
+        // Render the last 6 months of 2024 (July to December)
+        for (var ix = 6; ix < 12; ix++) {
             var newId = getIdPrefix(ix) + ix;
             var element = document.querySelector(newId);
             if (element) {
                 element.innerHTML = monthHtml;
-                renderMonth(newId, monthseq[ix] + 1, year);
+                renderMonth(newId, monthseq[ix] + 1, 2024); // Rendering 2024 months (July - December)
+            }
+        }
+
+        // Render the first 6 months of 2025 (January to June)
+        for (var ix = 0; ix < 6; ix++) {
+            var newId = getIdPrefix(ix) + ix;
+            var element = document.querySelector(newId);
+            if (element) {
+                element.innerHTML = monthHtml;
+                renderMonth(newId, monthseq[ix] + 1, 2025); // Rendering 2025 months (January - June)
             }
         }
 
@@ -243,24 +252,15 @@
     }
 
     window.addEventListener('hashchange', function () {
-        var hash = window.location.hash.replace('#', '');
-        if (/^\d{4}$/.test(hash)) {
-            renderCalendar(1, 12, hash);
-        } else {
-            renderCalendar(1, 12, year);
-        }
+        renderCalendar(); // Always render the last 6 months of 2024 and first 6 months of 2025
     });
 
     document.addEventListener('DOMContentLoaded', function () {
-        var hash = window.location.hash.replace('#', '');
-        if (/^\d{4}$/.test(hash)) {
-            renderCalendar(1, 12, hash);
-        } else {
-            renderCalendar(1, 12, new Date().getFullYear());
-        }
+        renderCalendar(); // Always render the last 6 months of 2024 and first 6 months of 2025
         startTime();
     });
 </script>
+
 
 <style>
     * {
@@ -299,13 +299,27 @@
         color: #555;
     }
 
+    .first_day{
+        border: 0 !important;
+    }
+
     .day,
     .dt {
-        margin-bottom: 5px;
+        border: 1px solid gray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 
     .mo {
-        margin-bottom: 20px;
+        border: 1px solid gray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    table{
+        border-collapse: collapse;
     }
 
     table,
