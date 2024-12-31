@@ -66,7 +66,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('sale_review_meetings', [
             'name'     => _l('Sale Review Meetings'),
-            'href'     => admin_url('salereviewmeetings'),
+            'href'     => admin_url('SaleReviewMeetings'),
             'icon'     => 'fa fa-tty',
             'position' => 25,
             'badge'    => [],
@@ -79,7 +79,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
             'name'     => _l('Sale Pipelines'),
-            'href'     => admin_url('salepipelines'),
+            'href'     => admin_url('SalePipelines'),
             'icon'     => 'fa fa-tty',
             'position' => 30,
             'badge'    => [],
@@ -94,7 +94,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
-            'href'     => admin_url('visitplans'),
+            'href'     => admin_url('VisitPlans'),
             'icon'     => 'fa fa-tty',
             'position' => 35,
             'badge'    => [],
@@ -106,7 +106,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('fiscal_year', [
             'name'     => _l('Financial Year'),
-            'href'     => admin_url('fiscalyear'),
+            'href'     => admin_url('FiscalYear'),
             'icon'     => 'fa fa-tty',
             'position' => 40,
             'badge'    => [],
@@ -153,7 +153,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('product_types', [
             'name'     => _l('Product Types'),
-            'href'     => admin_url('productcategories'),
+            'href'     => admin_url('ProductCategories'),
             'icon'     => 'fa fa-tty',
             'position' => 45,
             'badge'    => [],

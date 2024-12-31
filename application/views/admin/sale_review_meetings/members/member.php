@@ -1,7 +1,7 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <div class="modal fade" id="salereview-officer-modal" tabindex="-1" role="dialog">
     <div class="modal-dialog">
-        <?php echo form_open(admin_url('salereviewmeetings/member'), ['id' => 'salereview-officer-form']); ?>
+        <?php echo form_open(admin_url('SaleReviewMeetings/member'), ['id' => 'salereview-officer-form']); ?>
         <div class="modal-content">
             <div class="modal-header">
                 <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>

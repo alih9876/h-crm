@@ -81,13 +81,13 @@ class ProductCategories extends AdminController
                 // $isExists = $this->product_categories_model->is_exists($category_name);
                 // if($isExists){
                 //     set_alert('warning', _l('Category With Given Name Already Exists'));
-                //     redirect(admin_url('productcategories'));
+                //     redirect(admin_url('ProductCategories'));
                 // }
             
                 $id = $this->product_categories_model->add_category($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Product Type')));
-                    redirect(admin_url('productcategories'));
+                    redirect(admin_url('ProductCategories'));
                 }
             } 
             else {      // EDIT CASE
@@ -101,7 +101,7 @@ class ProductCategories extends AdminController
                 if ($success) {
                     set_alert('success', _l('updated_successfully', _l('Product Type')));
                 }
-                redirect(admin_url('productcategories'));
+                redirect(admin_url('ProductCategories'));
             }
         }
         if ($id == '') {
@@ -136,18 +136,18 @@ class ProductCategories extends AdminController
           
             if($success1){
                 set_alert('warning', _l('Given Product Type Has Its Related Products Present. Delete Them First'));
-                redirect(admin_url('productcategories'));
+                redirect(admin_url('ProductCategories'));
             }
             $success2 = $this->product_categories_model->delete_category($product_category_id);
   
             if ($success2) {
                 set_alert('success', _l('deleted', _l('Product Type')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('productcategories'));
+                redirect(admin_url('ProductCategories'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Product Type')));
-                redirect(admin_url('productcategories'));
+                redirect(admin_url('ProductCategories'));
             }
         }
     }

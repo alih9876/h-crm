@@ -14,6 +14,7 @@ class SaleReviewMeetings extends AdminController
     public function __construct()
     {
         parent::__construct();
+     
         check_current_fiscal_year_id();
         $this->load->library('session'); // Ensure the session library is loaded
         $this->load->model('sale_review_meetings_model');
@@ -137,7 +138,7 @@ class SaleReviewMeetings extends AdminController
                     ///////////////////////////////////
                     if (staff_cant('edit', 'tasks') && staff_cant('create', 'tasks')) {
                         set_alert('success',  _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Because User Has No Permission Of It'));
-                        redirect(admin_url('salereviewmeetings'));
+                        redirect(admin_url('SaleReviewMeetings'));
                         ajax_access_denied();
                     }
                     $task_data = [];
@@ -186,16 +187,16 @@ class SaleReviewMeetings extends AdminController
                     
                         if($update){
                             set_alert('success', _l('Sale Review Meeting Added Successfully With Its Relevant Task'));
-                            redirect(admin_url('salereviewmeetings'));
+                            redirect(admin_url('SaleReviewMeetings'));
                         }
                         else{
                             set_alert('success', _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Due To Some Issue'));
-                            redirect(admin_url('salereviewmeetings'));
+                            redirect(admin_url('SaleReviewMeetings'));
                         }
                     }
                     else{
                         set_alert('success', _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Due To Some Issue'));
-                        redirect(admin_url('salereviewmeetings'));
+                        redirect(admin_url('SaleReviewMeetings'));
                     }
                     ///////////////////////////////////
                  
@@ -216,7 +217,7 @@ class SaleReviewMeetings extends AdminController
                     ///////////////////////////////////////////////////////////
                     if (staff_cant('edit', 'tasks')) {
                         set_alert('success',  _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Because User Has No Permission Of It'));
-                        redirect(admin_url('salereviewmeetings'));
+                        redirect(admin_url('SaleReviewMeetings'));
                         ajax_access_denied();
                     }
                     $task_data = [];
@@ -264,12 +265,12 @@ class SaleReviewMeetings extends AdminController
                         if ($task_id) {
                          
                             set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
-                            redirect(admin_url('salereviewmeetings'));
+                            redirect(admin_url('SaleReviewMeetings'));
                           
                         }
                         else{
                             set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
-                            redirect(admin_url('salereviewmeetings'));
+                            redirect(admin_url('SaleReviewMeetings'));
                         }
                     }
                     else{
@@ -278,19 +279,19 @@ class SaleReviewMeetings extends AdminController
                             $data2['task_id'] = $task_id;
                             $update = $this->sale_review_meetings_model->update_sale_review_meeting_with_task_id($data2,$id);
                             set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
-                            redirect(admin_url('salereviewmeetings'));
+                            redirect(admin_url('SaleReviewMeetings'));
                             if($update){
                                 set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
-                                redirect(admin_url('salereviewmeetings'));
+                                redirect(admin_url('SaleReviewMeetings'));
                             }
                             else{
                                 set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
-                                redirect(admin_url('salereviewmeetings'));
+                                redirect(admin_url('SaleReviewMeetings'));
                             }
                         }
                         else{
                             set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
-                            redirect(admin_url('salereviewmeetings'));
+                            redirect(admin_url('SaleReviewMeetings'));
                         }
                     }
                   
@@ -298,7 +299,7 @@ class SaleReviewMeetings extends AdminController
 
                 }
                 // redirect(admin_url('visitplans/view/' . $id));
-                redirect(admin_url('salereviewmeetings'));
+                redirect(admin_url('SaleReviewMeetings'));
             }
         }
         if ($id == '') {
@@ -361,7 +362,7 @@ class SaleReviewMeetings extends AdminController
                 $id = $this->sale_review_meetings_model->add_sale_review_meeting_update($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Sale Review Meeting Update')));
-                    redirect(admin_url('salereviewmeetings'));
+                    redirect(admin_url('SaleReviewMeetings'));
                 }
           
         }
@@ -410,11 +411,11 @@ class SaleReviewMeetings extends AdminController
             if ($success) {
                 set_alert('success', _l('deleted', _l('Sale Review Meeting')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('salereviewmeetings'));
+                redirect(admin_url('SaleReviewMeetings'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Sale Review Meeting')));
-                redirect(admin_url('salereviewmeetings'));
+                redirect(admin_url('SaleReviewMeetings'));
             }
         }
     }

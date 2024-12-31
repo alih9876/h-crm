@@ -12,7 +12,7 @@
                     </a> -->
 
                     <?php if (staff_can('create',  'visit_plans')) { ?>
-                        <a href="<?php echo admin_url('visitplans/visitplan'); ?>"
+                        <a href="<?php echo admin_url('VisitPlans/visitplan'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
                             <i class="fa-regular fa-plus tw-mr-1"></i>
                             <?php echo _l('New Visit Plan'); ?>
@@ -179,22 +179,22 @@
                                                         </td>
                                                     <td>
                                                         <a
-                                                        href="<?php echo admin_url(); ?>visitplans/view/<?php echo e($plan['id']); ?>">
+                                                        href="<?php echo admin_url(); ?>VisitPlans/view/<?php echo e($plan['id']); ?>">
                                                             <?php echo e($plan['visit_no']); ?>
                                                         </a>
                                                             <div class="row-options">
                                                                 <?php if (staff_can('view',  'visit_plans')) { ?>
-                                                                <a href="<?php echo admin_url(); ?>visitplans/view/<?php echo e($plan['id']); ?>" class="view-item-group">
+                                                                <a href="<?php echo admin_url(); ?>VisitPlans/view/<?php echo e($plan['id']); ?>" class="view-item-group">
                                                                     <?php echo _l('view'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('edit',  'visit_plans')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>visitplans/visitplan/<?php echo e($plan['id']); ?>" class="edit-item-group">
+                                                                | <a href="<?php echo admin_url(); ?>VisitPlans/visitplan/<?php echo e($plan['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('delete',  'visit_plans')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>visitplans/delete_plan/<?php echo e($plan['id']); ?>"
+                                                                | <a href="<?php echo admin_url(); ?>VisitPlans/delete_plan/<?php echo e($plan['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>
