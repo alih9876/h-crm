@@ -164,20 +164,13 @@
         document.querySelector(parent + " div.mo").innerHTML = mnames[month - 1];
     }
 
-    function getMonthSequence(mainMonth) {
-        var tmp = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
-        if (mainMonth === 0) return tmp;
-
-        var monthseq = [mainMonth];
-        if (mainMonth === 11) {
-            monthseq.push(9, 10);
-            tmp.splice(9, 3);
-        } else {
-            monthseq.push(mainMonth - 1, mainMonth + 1);
-            tmp.splice(mainMonth - 1, 3);
-        }
-        return monthseq.concat(tmp);
+function getMonthSequence(mainMonth) {
+    var monthseq = [];
+    for (var i = 0; i < 12; i++) {
+        monthseq.push((mainMonth + i) % 12); // This ensures that the sequence wraps around after December
     }
+    return monthseq;
+}
 
     function getIdPrefix(ix) {
         return "#p";
@@ -189,40 +182,40 @@
         document.querySelector("#mtoprow").style.display = "block";
     }
 
-    function renderCalendar() {
-        var year = 2024;
-        timeDiff.setStartTime();
-        var seqargs = 0;
-        var monthHtml = document.querySelector("span#m0").innerHTML;
-        var monthseq = getMonthSequence(seqargs);
+function renderCalendar() {
+    var year = 2024;
+    timeDiff.setStartTime();
+    var seqargs = 6;  // Start from July (month index 6)
+    var monthHtml = document.querySelector("span#m0").innerHTML;
+    var monthseq = getMonthSequence(seqargs);  // Get the correct month sequence
 
-        document.title = year;
+    document.title = year;
 
-        var prev = document.querySelector('#prev');
-        var next = document.querySelector('#next');
+    var prev = document.querySelector('#prev');
+    var next = document.querySelector('#next');
 
-        // Render the last 6 months of 2024 (July to December)
-        for (var ix = 6; ix < 12; ix++) {
-            var newId = getIdPrefix(ix) + ix;
-            var element = document.querySelector(newId);
-            if (element) {
-                element.innerHTML = monthHtml;
-                renderMonth(newId, monthseq[ix] + 1, 2024); // Rendering 2024 months (July - December)
-            }
+    // Render the months from July to December (second half of 2024)
+    for (var ix = 0; ix < 6; ix++) {
+        var newId = getIdPrefix(ix) + ix;
+        var element = document.querySelector(newId);
+        if (element) {
+            element.innerHTML = monthHtml;
+            renderMonth(newId, monthseq[ix] + 1, 2024); // Rendering months starting from July
         }
-
-        // Render the first 6 months of 2025 (January to June)
-        for (var ix = 0; ix < 6; ix++) {
-            var newId = getIdPrefix(ix) + ix;
-            var element = document.querySelector(newId);
-            if (element) {
-                element.innerHTML = monthHtml;
-                renderMonth(newId, monthseq[ix] + 1, 2025); // Rendering 2025 months (January - June)
-            }
-        }
-
-        showSelective();
     }
+
+    // Render the months from January to June (first half of 2025)
+    for (var ix = 0; ix < 6; ix++) {
+        var newId = getIdPrefix(ix + 6) + (ix + 6);  // Adjusting the id for the second set of months
+        var element = document.querySelector(newId);
+        if (element) {
+            element.innerHTML = monthHtml;
+            renderMonth(newId, (ix) + 1, 2025); // Rendering months starting from January for 2025
+        }
+    }
+
+    showSelective();
+}
 
     function convertToHHMM(info) {
         var hrs = parseInt(Number(info));
