@@ -135,6 +135,12 @@ class VisitPlans extends AdminController
             access_denied('VisitPlans');
         }
       
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
      
         if ($this->input->post()) {
             $data                = $this->input->post();
@@ -205,7 +211,7 @@ class VisitPlans extends AdminController
         $leads                = $this->leads_model->get('',[],$current_year_id);
         $data['leads'] = $leads;
      
-
+     
         $data['last_project_settings'] = $this->projects_model->get_last_project_settings();
 
         if (count($data['last_project_settings'])) {

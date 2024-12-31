@@ -9,7 +9,7 @@
                         <?php echo _l('switch_to_general_report'); ?>
                     </a>
                     <p class="text-info inline-block" data-placement="bottom" data-toggle="tooltip"
-                        data-title="<?php echo _l('leads_report_converted_notice'); ?>">
+                        data-title="<?php echo _l('enquiries_report_converted_notice'); ?>">
                         <i class="fa-regular fa-circle-question fa-lg"></i>
                     </p>
                 </div>
@@ -17,7 +17,8 @@
             <div class="col-md-6 animated fadeIn">
                 <div class="panel_s">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><?php echo _l('report_this_week_leads_conversions'); ?></h3>
+                        <!-- <h3 class="panel-title"><?php echo _l('report_this_week_leads_conversions'); ?></h3> -->
+                        <h3 class="panel-title"><?php echo _l('This Week Enquiries Conversions'); ?></h3>
                     </div>
                     <div class="panel-body">
                         <canvas class="leads-this-week" height="150" id="leads-this-week"></canvas>
