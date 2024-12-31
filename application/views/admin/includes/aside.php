@@ -13,7 +13,7 @@
              if ((isset($item['collapse']) && $item['collapse']) && count($item['children']) === 0) {
                  continue;
              } ?>
-        <li class="menu-item-<?php echo e($item['slug']); ?>"
+        <li class="menu-item menu-item-<?php echo e($item['slug']); ?>"
             <?php echo _attributes_to_string(isset($item['li_attributes']) ? $item['li_attributes'] : []); ?>>
             <a href="<?php echo count($item['children']) > 0 ? '#' : $item['href']; ?>" aria-expanded="false"
                 <?php echo _attributes_to_string(isset($item['href_attributes']) ? $item['href_attributes'] : []); ?>>
@@ -36,7 +36,7 @@
             <?php if (count($item['children']) > 0) { ?>
             <ul class="nav nav-second-level collapse" aria-expanded="false">
                 <?php foreach ($item['children'] as $submenu) { ?>
-                <li class="sub-menu-item-<?php echo e($submenu['slug']); ?>"
+                <li class="sub-menu-item sub-menu-item-<?php echo e($submenu['slug']); ?>"
                     <?php echo _attributes_to_string(isset($submenu['li_attributes']) ? $submenu['li_attributes'] : []); ?>>
                     <a href="<?php echo e($submenu['href']); ?>"
                         <?php echo _attributes_to_string(isset($submenu['href_attributes']) ? $submenu['href_attributes'] : []); ?>>
@@ -88,60 +88,84 @@
             overflow: hidden !important;
         }
 
-        .sidebar .nav>li>a:focus, .sidebar .nav>li>a:hover{
+        .sidebar .nav>li>a:focus,
+        .sidebar .nav>li>a:hover{
             background: none !important;
         }
 
-        .sidebar li.active>a,.sidebar li.active>a:focus,.sidebar li.active>a:hover {
+        .sidebar li>a{
+            background: rgb(30 41 59 / var(--tw-text-opacity)) !important;
+        }
+
+        .sidebar li.active>a,
+        .sidebar li.active>a:focus,
+        .sidebar li.active>a:hover,
+        .sidebar li .nav-second-level li.active a {
             color: rgb(30 41 59 / var(--tw-text-opacity)) !important;
             background: #f1f5f9 !important;
             border-radius: 20px 0px 0px 20px !important;
         }
 
-        .sidebar li.active>a::before {
-            content: "";
-            width: 80px;
-            height: 40px;
-            position: absolute;
-            top: -1.976rem;
-            right: -3.46rem;
-            background: rgb(30 41 59 / var(--tw-text-opacity)) !important;
-            clip-path: circle(50% at 0 0);
-            z-index: 9;
+        .sidebar li .nav-second-level li.active a {
+            width: 84% !important;
         }
 
-        .sidebar li.active>a::after {
-            content: "";
-            width: 80px;
-            height: 40px;
-            position: absolute;
-            bottom: -1.987rem;
-            right: -3.46rem;
-            background: rgb(30 41 59 / var(--tw-text-opacity)) !important;
-            clip-path: circle(50% at 0 100%);
-            z-index: 9;
-        }
-        .sidebar .nav>li.active::after {
-            z-index: 8;
+        .sidebar li.menu-item.active::after {
+            z-index: 14;
             content: " ";
             display: block;
             position: absolute;
-            right: -0.45rem;
-            top: 50%;
+            right: -2.4rem;
+            top: 1.1rem;
             transform: translateY(-50%);
             font-size: 12px;
-            width: 30px;
-            height: 6rem;
-            background: #f1f5f9;
+            width: 3.8rem;
+            height: 5.9rem;
+            background: radial-gradient(circle 30px at top left, #0000 98%, #f1f5f9) top left, radial-gradient(circle 30px at bottom left, #0000 98%, #f1f5f9) bottom left;
+            background-size: 51% 51%;
+            background-repeat: no-repeat;
         }
 
-        .sidebar .nav>li>a{
-            height: 2.2rem !important;
-            margin-top: 0;
+        .sidebar li.sub-menu-item.active::after {
+            z-index: 14;
+            content: " ";
+            display: block;
+            position: absolute;
+            right: -2.4rem;
+            top: 1.45rem;
+            transform: translateY(-50%);
+            font-size: 12px;
+            width: 3.8rem;
+            height: 5.6rem;
+            background: radial-gradient(circle 30px at top left, #0000 98%, #f1f5f9) top left, radial-gradient(circle 30px at bottom left, #0000 98%, #f1f5f9) bottom left;
+            background-size: 51% 51%;
+            background-repeat: no-repeat;
         }
 
-        li.menu-item-dashboard.active {
-            margin-top: -1px;
+        .sidebar li.sub-menu-item.sub-menu-item-lost-order-analysis-feasible-reports.active::after,
+        .sidebar li.sub-menu-item.sub-menu-item-lost-enquiry-analysis-not-feasible-reports.active::after {
+            z-index: 14;
+            content: " ";
+            display: block;
+            position: absolute;
+            right: -2.4rem;
+            top: 2.1rem;
+            transform: translateY(-50%);
+            font-size: 12px;
+            width: 3.8rem;
+            height: 6.8rem;
+            background: radial-gradient(circle 30px at top left, #0000 98%, #f1f5f9) top left, radial-gradient(circle 30px at bottom left, #0000 98%, #f1f5f9) bottom left;
+            background-size: 51% 51%;
+            background-repeat: no-repeat;
         }
+
+        .sidebar .arrow {
+            position: relative;
+            z-index: 15 !important;
+        }
+            
     </style>
+
+
+
 </aside>
