@@ -39,7 +39,7 @@
                                                     </th>
                                                       
                                                     <th>
-                                                        <?php echo _l('Lead'); ?>
+                                                        <?php echo _l('Enquiry'); ?>
                                                     </th>
                                                     <th>
                                                         <?php echo _l('Proposal'); ?>

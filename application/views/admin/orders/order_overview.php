@@ -136,7 +136,7 @@
                             </div>
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Lead'); ?>
+                                    <?php echo _l('Enquiry'); ?>
                                 </dt>
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
                                     <?php echo e($order->lead_name ? $order->lead_name : '-'); ?></dd>

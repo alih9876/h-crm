@@ -30,7 +30,7 @@
                             <div class="col-md-6">
                                 <?php
                                  $selected = (isset($order) ? $order->lead_id : '');
-                                echo render_select('lead_id', $leads, ['id', ['name']], 'Lead', $selected, ['data-actions-box' => true], [], '', '', false);
+                                echo render_select('lead_id', $leads, ['id', ['name']], 'Enquiry', $selected, ['data-actions-box' => true], [], '', '', false);
                                 ?>
                             </div>
 

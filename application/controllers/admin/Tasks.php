@@ -302,6 +302,7 @@ class Tasks extends AdminController
                 ];
             }
         }
+        
         if ($this->input->get('start_date')) {
             $data['start_date'] = $this->input->get('start_date');
         }

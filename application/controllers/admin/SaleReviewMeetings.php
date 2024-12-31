@@ -72,6 +72,41 @@ class SaleReviewMeetings extends AdminController
     }
 
  
+    public function member($id = '')
+    {
+        if (staff_cant('view', 'staff')) {
+            access_denied('SaleReviewMeetings');
+        }
+        $this->load->model('departments_model');
+        $this->load->model('staff_model');
+        if ($this->input->post()) {
+            $post_data                = $this->input->post();
+            if (!$this->input->post('id')) {
+            $post_data['password'] = $this->input->post('password', false);
+                if (staff_cant('create', 'staff')) {
+                    access_denied('staff');
+                }
+                $id = $this->staff_model->add_with_visit($post_data);
+                if ($id) {
+                    if($id == 'non_unique_email'){
+                        set_alert('warning', _l('Given Email Already Exists'));
+                        echo json_encode(['success' => false, 'id' => 0, 'first_name' => $post_data['firstname'], 'last_name' => $post_data['lastname']]);
+                    }
+                    else{
+                        handle_staff_profile_image_upload($id);
+                        echo json_encode(['success' => $id ? true : false, 'id' => $id, 'first_name' => $post_data['firstname'], 'last_name' => $post_data['lastname']]);
+                    }
+                  
+                    // set_alert('success', _l('added_successfully', _l('staff_member')));
+                    // redirect(admin_url('staff/member/' . $id));
+                }
+            } 
+          
+            die;
+        }
+    }
+
+
 
     public function salereviewmeeting($id = '')
     {
@@ -97,13 +132,77 @@ class SaleReviewMeetings extends AdminController
                 $data['fiscal_year_id'] = $current_year_id;
              
                 $id = $this->sale_review_meetings_model->add_sale_review_meeting($data);
+                // $id = 7;
                 if ($id) {
-                    set_alert('success', _l('added_successfully', _l('Sale Review Meeting')));
-                    redirect(admin_url('salereviewmeetings'));
+                    ///////////////////////////////////
+                    if (staff_cant('edit', 'tasks') && staff_cant('create', 'tasks')) {
+                        set_alert('success',  _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Because User Has No Permission Of It'));
+                        redirect(admin_url('salereviewmeetings'));
+                        ajax_access_denied();
+                    }
+                    $task_data = [];
+                   
+                    if ($data['date']) {
+                        $task_data['startdate'] = to_sql_date($data['date']);
+                    }
+                    if ($data['deadline']) {
+                        $task_data['duedate'] = to_sql_date($data['deadline']);
+                    }
+                    $task_data['dateadded']             = date('Y-m-d H:i:s');
+                    $task_data['name'] = _l('Sale Review Meeting No. '.$id.' Task');
+                    $task_data['description'] = $data['action'];
+                    $task_data['addedfrom']             = get_staff_user_id();
+                    $task_data['is_added_from_contact'] = 0;
+                    $defaultStatus = get_option('default_task_status');
+                    if ($defaultStatus == 'auto') {
+                        if (date('Y-m-d') >= $task_data['startdate']) {
+                            $task_data['status'] = 4;
+                        } else {
+                            $task_data['status'] = 1;
+                        }
+                    } else {
+                        $task_data['status'] = $defaultStatus;
+                    }
+                    $task_data['is_public'] = 1;
+                    $task_data['priority'] = 2;
+                    $task_data['recurring']    = 0;
+                    $task_data['repeat_every'] = null;
+                    $task_data['visible_to_client'] = 0;
+                    $task_data['billable'] = 0;
+                    $task_data['milestone'] = 0;
+                    $task_data['sale_review_meeting_id'] = $id;
+                    if (isset($data['staff_id'])) {
+                        $assignees[] = $data['staff_id'];
+                        unset($data['assignees']);
+                    }
+                    else{
+                        $assignees = array();
+                    }
+                    $task_id      = $this->tasks_model->add_sale_review_task($task_data,$assignees);
+                
+                    if ($task_id) {
+                        $data2['task_id'] = $task_id;
+                        $update = $this->sale_review_meetings_model->update_sale_review_meeting_with_task_id($data2,$id);
+                    
+                        if($update){
+                            set_alert('success', _l('Sale Review Meeting Added Successfully With Its Relevant Task'));
+                            redirect(admin_url('salereviewmeetings'));
+                        }
+                        else{
+                            set_alert('success', _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Due To Some Issue'));
+                            redirect(admin_url('salereviewmeetings'));
+                        }
+                    }
+                    else{
+                        set_alert('success', _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Due To Some Issue'));
+                        redirect(admin_url('salereviewmeetings'));
+                    }
+                    ///////////////////////////////////
+                 
                 }
             } 
             else {      // EDIT CASE
-              
+                
                 if (staff_cant('edit', 'sale_review_meetings')) {
                     access_denied('SaleReviewMeetings');
                 }
@@ -113,9 +212,90 @@ class SaleReviewMeetings extends AdminController
                 //     redirect(admin_url('visitplans/visitplan/'.$id));
                 // }
                 $success = $this->sale_review_meetings_model->update_sale_review_meeting($data, $id);
-             
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('Sale Review Meeting')));
+                    ///////////////////////////////////////////////////////////
+                    if (staff_cant('edit', 'tasks')) {
+                        set_alert('success',  _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Because User Has No Permission Of It'));
+                        redirect(admin_url('salereviewmeetings'));
+                        ajax_access_denied();
+                    }
+                    $task_data = [];
+                   
+                    if ($data['date']) {
+                        $task_data['startdate'] = to_sql_date($data['date']);
+                    }
+                    if ($data['deadline']) {
+                        $task_data['duedate'] = to_sql_date($data['deadline']);
+                    }
+                    $task_data['dateadded']             = date('Y-m-d H:i:s');
+                    $task_data['name'] = _l('Sale Review Meeting No. '.$id.' Task');
+                    $task_data['description'] = $data['action'];
+                    $task_data['addedfrom']             = get_staff_user_id();
+                    $task_data['is_added_from_contact'] = 0;
+                    $defaultStatus = get_option('default_task_status');
+                    if ($defaultStatus == 'auto') {
+                        if (date('Y-m-d') >= $task_data['startdate']) {
+                            $task_data['status'] = 4;
+                        } else {
+                            $task_data['status'] = 1;
+                        }
+                    } else {
+                        $task_data['status'] = $defaultStatus;
+                    }
+                    $task_data['is_public'] = 1;
+                    $task_data['priority'] = 2;
+                    $task_data['recurring']    = 0;
+                    $task_data['repeat_every'] = null;
+                    $task_data['visible_to_client'] = 0;
+                    $task_data['billable'] = 0;
+                    $task_data['milestone'] = 0;
+                    $task_data['sale_review_meeting_id'] = $id;
+                    if (isset($data['staff_id'])) {
+                        $assignees[] = $data['staff_id'];
+                        unset($data['assignees']);
+                    }
+                    else{
+                        $assignees = array();
+                    }
+                    $saleMeeting = $this->sale_review_meetings_model->get_sale_meetings($id);
+                    
+                    if($saleMeeting->task_id){
+                        $task_id      = $this->tasks_model->update_sale_review_task($task_data,$saleMeeting->task_id,$assignees);
+                        if ($task_id) {
+                         
+                            set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
+                            redirect(admin_url('salereviewmeetings'));
+                          
+                        }
+                        else{
+                            set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
+                            redirect(admin_url('salereviewmeetings'));
+                        }
+                    }
+                    else{
+                        $task_id      = $this->tasks_model->add_sale_review_task($task_data,$assignees);
+                        if ($task_id) {
+                            $data2['task_id'] = $task_id;
+                            $update = $this->sale_review_meetings_model->update_sale_review_meeting_with_task_id($data2,$id);
+                            set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
+                            redirect(admin_url('salereviewmeetings'));
+                            if($update){
+                                set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
+                                redirect(admin_url('salereviewmeetings'));
+                            }
+                            else{
+                                set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
+                                redirect(admin_url('salereviewmeetings'));
+                            }
+                        }
+                        else{
+                            set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
+                            redirect(admin_url('salereviewmeetings'));
+                        }
+                    }
+                  
+                  
+
                 }
                 // redirect(admin_url('visitplans/view/' . $id));
                 redirect(admin_url('salereviewmeetings'));

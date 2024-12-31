@@ -21,7 +21,9 @@
                      
                         <div class="row">
                                 <div class="col-md-12">
-                                        <?php echo render_input('action', 'Action', isset($sale_review_meeting) ? $sale_review_meeting->action : '', 'text'); ?>
+                                <p class="bold"><?php echo _l('Action'); ?></p>
+                                <?php echo render_textarea('action', '', (isset($sale_review_meeting) ? $sale_review_meeting->action : ''), ['rows' => 6, 'placeholder' => _l('Action'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($sale_review_meeting) || isset($sale_review_meeting) && $sale_review_meeting->action == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                                        <!-- <?php echo render_input('action', 'Action', isset($sale_review_meeting) ? $sale_review_meeting->action : '', 'text'); ?> -->
                                 </div>
                         </div>
                         <div class="row">
@@ -34,7 +36,8 @@
                             <div class="col-md-6">
                                 <?php
                                  $selected = (isset($sale_review_meeting) ? $sale_review_meeting->staff_id : '');
-                                echo render_select('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Officer Concerned', $selected, ['data-actions-box' => true], [], '', '', false);
+                                 echo render_select_with_input_group('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Officer Concerned', $selected, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_officer();return false;"><i class="fa fa-plus"></i></a></div>',['data-actions-box' => true],[], '', '',false);
+                                // echo render_select('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Officer Concerned', $selected, ['data-actions-box' => true], [], '', '', false);
                                 ?>
                             </div>
                           
@@ -113,6 +116,7 @@
         </div>
     </div>
 </div>
+<?php $this->load->view('admin/sale_review_meetings/members/member'); ?>
 <?php init_tail(); ?>
 <script>
 <?php if (isset($project)) { ?>

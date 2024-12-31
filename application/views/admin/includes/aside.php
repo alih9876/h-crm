@@ -1,11 +1,11 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <aside id="menu" class="sidebar sidebar">
-    <ul class="nav metis-menu" id="side-menu">
-        <li class="tw-mt-[63px] sm:tw-mt-0 -tw-mx-2 tw-overflow-hidden sm:tw-bg-neutral-900/50">
+    <div class="tw-mt-[63px] sm:tw-mt-0 -tw-mx-2 tw-overflow-hidden" style="position:relative; z-index: 10;">
             <div id="logo" class="tw-py-2 tw-px-2 tw-h-[63px] tw-flex tw-items-center">
-                <?php echo get_company_logo(get_admin_uri() . '/', '!tw-mt-0')?>
-            </div>
-        </li>
+                <?php echo get_company_logo(get_admin_uri() . '/', '!tw-mt-0') ?>
+        </div>
+    </div>
+    <ul class="nav metis-menu" id="side-menu" style="margin-top: 1rem">
         <?php
          hooks()->do_action('before_render_aside_menu');
          ?>
@@ -82,4 +82,66 @@
             <?php hooks()->do_action('after_render_aside_menu'); ?>
             <?php $this->load->view('admin/projects/pinned'); ?>
     </ul>
+
+    <style>
+        .sidebar{
+            overflow: hidden !important;
+        }
+
+        .sidebar .nav>li>a:focus, .sidebar .nav>li>a:hover{
+            background: none !important;
+        }
+
+        .sidebar li.active>a,.sidebar li.active>a:focus,.sidebar li.active>a:hover {
+            color: rgb(30 41 59 / var(--tw-text-opacity)) !important;
+            background: #f1f5f9 !important;
+            border-radius: 20px 0px 0px 20px !important;
+        }
+
+        .sidebar li.active>a::before {
+            content: "";
+            width: 80px;
+            height: 40px;
+            position: absolute;
+            top: -1.976rem;
+            right: -3.46rem;
+            background: rgb(30 41 59 / var(--tw-text-opacity)) !important;
+            clip-path: circle(50% at 0 0);
+            z-index: 9;
+        }
+
+        .sidebar li.active>a::after {
+            content: "";
+            width: 80px;
+            height: 40px;
+            position: absolute;
+            bottom: -1.987rem;
+            right: -3.46rem;
+            background: rgb(30 41 59 / var(--tw-text-opacity)) !important;
+            clip-path: circle(50% at 0 100%);
+            z-index: 9;
+        }
+        .sidebar .nav>li.active::after {
+            z-index: 8;
+            content: " ";
+            display: block;
+            position: absolute;
+            right: -0.45rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 12px;
+            width: 30px;
+            height: 6rem;
+            background: #f1f5f9;
+        }
+
+        .sidebar .nav>li>a{
+            height: 2.2rem !important;
+            margin-top: 0;
+        }
+
+        li.menu-item-dashboard.active {
+            margin-top: -1px;
+        }
+    </style>
 </aside>

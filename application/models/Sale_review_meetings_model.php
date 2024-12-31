@@ -121,6 +121,27 @@ class Sale_review_meetings_model extends App_Model
 
 
 
+
+    public function update_sale_review_meeting_with_task_id($data,$id)
+    {
+      
+      
+      
+        $this->db->where('id', $id);
+        $this->db->update(db_prefix() . 'sale_review_meetings', $data);
+        $update_id = $id;
+      
+        if ($update_id) {
+         
+            return $update_id;
+        }
+       
+        return false;
+    }
+
+
+
+
     public function update_sale_review_meeting($data,$id)
     {
       

@@ -16,6 +16,9 @@ class SalePipelines extends AdminController
         parent::__construct();
         check_current_fiscal_year_id();
         $this->load->model('sale_pipelines_model');
+        $this->load->model('departments_model');
+        $this->load->model('products_model');
+ 
         $this->load->helper('date');
     }
 
@@ -55,6 +58,11 @@ class SalePipelines extends AdminController
         $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
             $this->session->userdata('leads_kanban_view') == 'true';
       
+            $departments                = $this->departments_model->get();
+            $data['departments'] = $departments;
+            $products                = $this->products_model->get_products();
+            $data['products'] = $products;
+
         $this->load->view('admin/sale_pipelines/manage_pipelines', $data);
     }
 
@@ -126,6 +134,10 @@ class SalePipelines extends AdminController
         }
         $data['staff']    = $this->staff_model->get('', ['active' => 1]);
         $data['title'] = $title;
+        $departments                = $this->departments_model->get();
+        $data['departments'] = $departments;
+        $products                = $this->products_model->get_products();
+        $data['products'] = $products;
       
         $this->load->view('admin/sale_pipelines/sale_pipeline', $data);
     }

@@ -34,13 +34,13 @@
                                                             <th>
                                                             <?php echo _l('#'); ?>
                                                         </th>
-                                                        <th style="min-width:6rem; position:sticky; left:0;">
+                                                        <th style="min-width:16rem; position:sticky; left:0;">
                                                             <?php echo _l('Action'); ?>
                                                         </th>
-                                                        <th style="min-width:6rem; position:sticky; left:6rem;">
+                                                        <th style="min-width:6rem; position:sticky; left:16rem;">
                                                             <?php echo _l('Date'); ?>
                                                         </th>
-                                                        <th style="min-width:6rem; position:sticky; left:12rem;">
+                                                        <th style="min-width:6rem; position:sticky; left:22rem;">
                                                             <?php echo _l('Officer Concerned'); ?>
                                                         </th>
                                                         <th style="min-width:6rem;">
@@ -77,10 +77,15 @@
                                                         <td>
                                                             <?php echo e($key+1); ?>
                                                         </td>
-                                                    <td>
+                                                    <td style="min-width:16rem; position:sticky; left:0; background: white !important;">
                                                         <a
                                                         href="<?php echo admin_url(); ?>salereviewmeetings/view/<?php echo e($sale_meeting['id']); ?>">
-                                                            <?php echo e($sale_meeting['action']); ?>
+                                                            <?php
+                                                                 $decodedString = html_entity_decode($sale_meeting['action']);
+                                                                 $plainText = strip_tags($decodedString);
+                                                                 $formattedText = wordwrap($plainText, 120, "\n", true);
+                                                             ?>
+                                                            <?php echo e($formattedText); ?>
                                                         </a>
                                                             <div class="row-options">
                                                                 <?php if (staff_can('view',  'sale_review_meetings')) { ?>
@@ -159,15 +164,15 @@
                                                             </div>
                                                     </td>
 
-                                                    <td>
+                                                    <td style="min-width:6rem; position:sticky; left:16rem; background: white !important;">
                                                         <?php
                                                               $dateTime = new DateTime($sale_meeting['date']);
                                                          ?>                                 
                                                         <?php  echo e($dateTime->format('d-M-Y')); ?>
                                                     </td>
-                                                        <td>
-                                                            <?php echo e($sale_meeting['member_first_name'].' '.$sale_meeting['member_last_name']); ?>
-                                                        </td>
+                                                    <td style="min-width:6rem; position:sticky; left:22rem; background: white !important; ">
+                                                        <?php echo e($sale_meeting['member_first_name'].' '.$sale_meeting['member_last_name']); ?>
+                                                    </td>
                                                     <td>
 
                                                         <?php
@@ -193,8 +198,22 @@
                                                          ?>                                 
                                                        
                                                     </td>
+                                                    <?php
+                                                        $status = $sale_meeting['completion_status']; 
+                                                        $bgClass = "";
+                                                        if ($status == "Closed") {
+                                                            $bgClass = "tw-bg-success-500";
+                                                            } elseif ($status == "Overdue") {
+                                                            $bgClass = "tw-bg-danger-500";
+                                                            } elseif ($status == "Open") {
+                                                            $bgClass = "tw-bg-warning-500";
+                                                            } else {
+                                                            $bgClass = "tw-bg-warning-500"; 
+                                                            }
+                                                        ?>
 
-                                                    <td>
+
+                                                    <td style="color: white !important; display: flex;justify-content: center;align-items: center;" class="<?php echo $bgClass; ?>">
                                                     <?php echo e($sale_meeting['completion_status']); ?>
                                                     </td>     
                                                     <td></td>

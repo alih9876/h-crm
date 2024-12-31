@@ -27,6 +27,7 @@
                     $quickActions = collect($this->app->get_quick_actions_links())->reject(function ($action) {
                         return isset($action['permission']) && staff_cant('create', $action['permission']);
                     });
+                
                 ?>
                     <?php if ($quickActions->isNotEmpty()) { ?>
                     <li class="icon tw-relative ltr:tw-mr-1.5 rtl:tw-ml-1.5" title="<?php echo _l('quick_create'); ?>"
@@ -67,7 +68,14 @@
                                         class="<?php echo e($item['icon']); ?> tw-text-neutral-400 group-hover:tw-text-neutral-600 tw-h-5 tw-w-5"></i>
                                     <?php } ?>
                                     <span>
-                                        <?php echo e($item['name']); ?>
+                                        <?php if($item['name'] == 'Lead'){
+                                            $itemName = _l('Enquiry');
+                                        }
+                                        else{
+                                            $itemName = $item['name'];
+                                        }
+                                        ?>
+                                        <?php echo e($itemName); ?>
                                     </span>
                                 </a>
                             </li>

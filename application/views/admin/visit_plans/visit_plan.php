@@ -177,13 +177,14 @@
                          } else {
                              array_push($selected, get_staff_user_id());
                          }
-                        echo render_select('members_visited[]', $staff, ['staffid', ['firstname', 'lastname']], 'Members Visited', $selected, ['multiple' => true, 'data-actions-box' => true], [], '', '', false);
+                        echo render_select_with_input_group('members_visited[]', $staff, ['staffid', ['firstname', 'lastname']], 'Members Visited', $selected, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_member();return false;"><i class="fa fa-plus"></i></a></div>',['multiple' => true, 'data-actions-box' => true],[], '', '',false);
+                        // echo render_select('members_visited[]', $staff, ['staffid', ['firstname', 'lastname']], 'Members Visited', $selected, ['multiple' => true, 'data-actions-box' => true], [], '', '', false);
                         ?>
                                     </div>
 
                                     <div class="col-md-6">
                                     <label for="lead_id"
-                                    ><?php echo _l('Lead Generation'); ?></label>
+                                    ><?php echo _l('Enquiry'); ?></label>
                                     <select id="lead_id" name="lead_id" data-live-search="true" data-width="100%"
                                         class="selectpicker"
                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
@@ -228,6 +229,7 @@
         </div>
     </div>
 </div>
+<?php $this->load->view('admin/visit_plans/members/member'); ?>
 <?php init_tail(); ?>
 <script>
 <?php if (isset($project)) { ?>
