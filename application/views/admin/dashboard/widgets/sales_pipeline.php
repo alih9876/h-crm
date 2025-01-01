@@ -15,14 +15,59 @@
                         <tr>
                             <th><?php echo _l('#'); ?></th>
                             <th><?php echo _l('Segment'); ?></th>
-                            <th><?php echo _l('Lead Type'); ?></th>
-                            <th><?php echo _l('Customers'); ?></th>
+                            <th><?php echo _l('Sector'); ?></th>
+                            <th><?php echo _l('Customer'); ?></th>
                             <th><?php echo _l('Remarks'); ?></th>
-                            <th><?php echo _l('Lead Status'); ?></th>
+                            <th><?php echo _l('Enquiry Status'); ?></th>
                         </tr>
                         </thead>
                         <tbody>
-                        <tr>
+                        <?php foreach ($sales_pipelines as $key=> $pipeline) {
+                                if($key + 1 > 5){
+                                    break;
+                                }
+                            ?>
+                            <tr>
+                                <td>
+                                    <?php echo e($key+1); ?>
+                                </td>
+                                <td>      
+                                    <span>
+                                        <?php echo e($pipeline['segment']); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($pipeline['sector_name']); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($pipeline['customer_name']); ?>
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <span>
+                                        <?php
+                                            $decodedString = html_entity_decode($pipeline['remarks']);
+                                            $plainText = strip_tags($decodedString);
+                                            $formattedText = wordwrap($plainText, 120, "\n", true);
+                                        ?>
+                                        <?php echo e($pipeline['remarks'] ? $formattedText : ''); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                <div class="circular-progress" data-percent="<?php echo $pipeline['enquiry_status'] ?>"
+                                    data-total="100" data-color=" #6f7e92" data-light-color="#c9d4e1">
+                                    <div class="inner-circle">
+                                        <?php echo e($pipeline['enquiry_status']); ?>
+                                    </div>
+                                </div>
+                                </td>
+                            </tr>
+                        <?php } ?>
+                        <!-- <tr>
                             <td>1.</td>
                             <td>Commercial</td>
                             <td>Boilers</td>
@@ -36,7 +81,7 @@
                                     </div>
                                 </div>
                             </td>
-                        </tr>
+                        </tr> -->
                         </tbody>
                     </table>
             </div>
@@ -86,14 +131,19 @@
                 const color = bar.dataset.color || "#1bcfb4";
                 const lightColor = bar.dataset.lightColor || "#A8ECE2";
 
+                // const gradient = `conic-gradient(
+                //     ${ color } ${ percent }%, 
+                //     ${ lightColor } ${ percent }%
+                // )`;
                 const gradient = `conic-gradient(
-                    ${ color } ${ percent }%, 
-                    ${ lightColor } ${ percent }%
+                    ${ color } ${ percent }, 
+                    ${ lightColor } ${ percent }
                 )`;
 
                 bar.style.background = gradient;
 
-                bar.querySelector( ".inner-circle" ).textContent = `${ Math.round( percent ) }%`;
+                // bar.querySelector( ".inner-circle" ).textContent = `${ Math.round( percent ) }%`;
+                bar.querySelector( ".inner-circle" ).textContent = `${ Math.round( percent ) }`;
             } );
         } );
 
