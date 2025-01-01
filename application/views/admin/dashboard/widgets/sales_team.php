@@ -16,7 +16,7 @@
                             <th><?php echo _l('#'); ?></th>
                             <th><?php echo _l('Name'); ?></th>
                             <th><?php echo _l('Designation'); ?></th>
-                            <!-- <th><?php echo _l('Sectors'); ?></th> -->
+                            <th><?php echo _l('Sectors'); ?></th>
                             <th><?php echo _l('Email'); ?></th>
                             <th><?php echo _l('Picture'); ?></th>
                         </tr>
@@ -43,9 +43,16 @@
                             </td>
                             <td>
                                 <span>
+                                <?php echo get_staff_departments($member['staffid']); ?>
+                                    <!-- <?php echo e($member['staffid']); ?> -->
+                                </span>
+                            </td>
+                            <td>
+                                <span>
                                     <?php echo e($member['email']); ?>
                                 </span>
                             </td>
+                          
                             <td>
                                 <?php echo staff_profile_image($member['staffid'], ['img', 'img-responsive','tw-w-10','tw-h-10','tw-rounded-full'], 'thumb'); ?>
                             </td>

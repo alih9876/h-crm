@@ -31,13 +31,66 @@
                             </tr>
                         </thead>
                         <!-- Group 1-->
-                        <thead>
+                        <!-- <thead>
                             <tr>
                                 <th><?php echo _l('A'); ?></th>
                                 <th colspan="9"><?php echo _l('Sugar'); ?></th>
                             </tr>
-                        </thead>
+                        </thead> -->
                         <tbody>
+                        <!-- <?php foreach ($tams as $key=> $tam) { ?>
+                            <tr>
+                                <td>
+                                    <?php echo e($key+1); ?>
+                                </td>
+                                <td>      
+                                    <span>
+                                        <?php echo e($tam['customer_name']); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['item_description']); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['tam'].' Mn'); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                    <?php echo e($tam['chances_of_orders'].' %'); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['success_chances_hmc'].' %'); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['hmc_share'] ? $tam['hmc_share'].' Mn' : ''); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['backup'] ? $tam['backup'].' Mn' : ''); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['lost'] ? $tam['lost'].' Mn' : ''); ?>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span>
+                                        <?php echo e($tam['remarks'] ? $tam['remarks']: ''); ?>
+                                    </span>
+                                </td>
+                            </tr>
+
+                        <?php } ?> -->
                             <tr>
                                 <td rowspan="2">1</td>
                                 <td rowspan="2">Indus Sugar Mills</td>
@@ -72,7 +125,7 @@
                             </tr>
                         </tbody>
 
-                        <!-- Group 2-->
+                      
                         <thead>
                             <tr>
                                 <th><?php echo _l('B'); ?></th>

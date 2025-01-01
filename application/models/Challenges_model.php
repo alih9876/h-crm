@@ -16,7 +16,29 @@ class Challenges_model extends App_Model
      * @param  string $id Optional - leadid
      * @return mixed
      */
- 
+    public function get_challenges_with_type($id = '', $where = [],$current_year_id = null,$type = null)
+    {
+        $this->db->select('*,' . db_prefix() . 'challenges.id,' .db_prefix() . 'challenges.hmc_cost,' .db_prefix() . 'departments.name as sector_name,' . db_prefix() . 'clients.company as customer_name,' .db_prefix() . 'products.name as product_name');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'challenges.sector_id', 'left');
+        $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'challenges.product_id', 'left');
+        $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'challenges.customer_id', 'left');
+        
+        $this->db->where($where);
+
+        if (is_numeric($id)) {
+            $this->db->where(db_prefix() . 'challenges.id', $id);
+            $challenges = $this->db->get(db_prefix() . 'challenges')->row();
+            return $challenges;
+        }
+        $this->db->where(db_prefix() . 'challenges.fiscal_year_id', $current_year_id);
+        if($type != null){
+            $this->db->where(db_prefix() . 'challenges.type', $type);
+        }
+      
+        return $this->db->get(db_prefix() . 'challenges')->result_array();
+    }
+
+
 
     public function get_challenges($id = '', $where = [],$current_year_id = null)
     {
@@ -141,6 +163,7 @@ class Challenges_model extends App_Model
         $data1['customer_id'] = $data['clientid']; 
         $data1['product_id'] = $data['product_id']; 
         $data1['sector_id'] = $data['department_id']; 
+        $data1['type'] = $data['ch_type']; 
         $data1['hmc_cost'] = $data['hmc_cost'] ? $data['hmc_cost'] : null; 
         $data1['market_price'] = $data['market_price'] ? $data['market_price'] : null; 
         $data1['reason'] = $data['reason'] ? $data['reason'] : null; 
@@ -164,6 +187,7 @@ class Challenges_model extends App_Model
         $data1['customer_id'] = $data['clientid']; 
         $data1['product_id'] = $data['product_id']; 
         $data1['sector_id'] = $data['department_id']; 
+        $data1['type'] = $data['ch_type']; 
         $data1['hmc_cost'] = $data['hmc_cost'] ? $data['hmc_cost'] : null; 
         $data1['market_price'] = $data['market_price'] ? $data['market_price'] : null; 
         $data1['reason'] = $data['reason'] ? $data['reason'] : null; 

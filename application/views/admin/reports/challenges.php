@@ -20,20 +20,52 @@
                                 <th><?php echo _l('#'); ?></th>
                                 <th><?php echo _l('Customer'); ?></th>
                                 <th><?php echo _l('Product'); ?></th>
-                                <th><?php echo _l('Segment'); ?></th>
+                                <th><?php echo _l('Sector'); ?></th>
                                 <th><?php echo _l('HMC Cost'); ?></th>
                                 <th><?php echo _l('Market Price'); ?></th>
                             </tr>
                         </thead>
                         <tbody>
+                        <?php foreach ($challenges_1 as $key=> $ch) { ?>
                             <tr>
+                                    <td>
+                                         <?php echo e($key+1); ?>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['customer_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['product_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['sector_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['hmc_cost'] ? $ch['hmc_cost'] : '-'); ?>
+                                        </span>
+                                    </td> 
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['market_price'] ? $ch['market_price'] : '-'); ?>
+                                        </span>
+                                    </td> 
+                            </tr>
+                        <?php } ?>    
+                            <!-- <tr>
                                 <td>1</td>
                                 <td>SPD/ MWO</td>
                                 <td>Piling/ Casing</td>
                                 <td>Defense <br> Sector MW</td>
                                 <td>4.55</td>
                                 <td>2.4</td>
-                            </tr>
+                            </tr> -->
                         </tbody>
                     </table>
                 </div>
@@ -57,16 +89,38 @@
                                 <th><?php echo _l('#'); ?></th>
                                 <th><?php echo _l('Customer'); ?></th>
                                 <th><?php echo _l('Product'); ?></th>
-                                <th><?php echo _l('Segment'); ?></th>
+                                <th><?php echo _l('Sector'); ?></th>
                             </tr>
                         </thead>
                         <tbody>
+                        <?php foreach ($challenges_2 as $key=> $ch) { ?>
                             <tr>
+                                    <td>
+                                         <?php echo e($key+1); ?>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['customer_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['product_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['sector_name']); ?>
+                                        </span>
+                                    </td>
+                            </tr>
+                        <?php } ?>    
+                            <!-- <tr>
                                 <td>1</td>
                                 <td>POF, JBH</td>
                                 <td>C.I. Bottle for Acetone Material Cast Iron</td>
                                 <td>Defense <br> Sector MW</td>
-                            </tr>
+                            </tr> -->
                         </tbody>
                     </table>
                 </div>
@@ -90,20 +144,72 @@
                                 <th><?php echo _l('#'); ?></th>
                                 <th><?php echo _l('Customer'); ?></th>
                                 <th><?php echo _l('Product'); ?></th>
-                                <th><?php echo _l('Segment'); ?></th>
+                                <th><?php echo _l('Sector'); ?></th>
                                 <th><?php echo _l('Reason'); ?></th>
                                 <th><?php echo _l('Outcome'); ?></th>
                             </tr>
                         </thead>
                         <tbody>
+                        <?php foreach ($challenges_3 as $key=> $ch) { ?>
                             <tr>
+                                    <td>
+                                         <?php echo e($key+1); ?>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['customer_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['product_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                            <?php echo e($ch['sector_name']); ?>
+                                        </span>
+                                    </td>
+                                    <td> 
+                                        <span>
+                                                <?php
+                                                        if($ch['reason']){
+                                                        $decodedString = html_entity_decode($ch['reason']);
+                                                        $plainText = strip_tags($decodedString);
+                                                        $formattedText = wordwrap($plainText, 120, "\n", true);
+                                                            echo e($formattedText );
+                                                        }
+                                                        else{
+                                                            echo e('-');
+                                                        }
+                                                ?>
+                                        </span>
+                                    </td> 
+                                    <td> 
+                                        <span>
+                                            <?php
+                                                        if($ch['outcome']){
+                                                        $decodedString = html_entity_decode($ch['outcome']);
+                                                        $plainText = strip_tags($decodedString);
+                                                        $formattedText = wordwrap($plainText, 120, "\n", true);
+                                                            echo e($formattedText );
+                                                        }
+                                                        else{
+                                                            echo e('-');
+                                                        }
+                                            ?>
+                                        </span>
+                                    </td> 
+                            </tr>
+                        <?php } ?>    
+                            <!-- <tr>
                                 <td>1</td>
                                 <td>OGDCL</td>
                                 <td>HP Mud Circulation System</td>
                                 <td>Gen Engg <br> Sector MW</td>
                                 <td>Design Capabilities not available in house</td>
                                 <td>Potential Business Loss</td>
-                            </tr>
+                            </tr> -->
                         </tbody>
                     </table>
                 </div>

@@ -232,6 +232,15 @@ function staff_profile_image_url($staff_id, $type = 'small')
     return $url;
 }
 
+function get_staff_departments($staffid)
+{
+  
+   get_instance()->load->model('departments_model');
+   return get_instance()->departments_model->get_staff_departments_string($staffid);
+ 
+// return $staffid;
+
+}
 /**
  * Staff profile image with href
  * @param  boolean $id        staff id
