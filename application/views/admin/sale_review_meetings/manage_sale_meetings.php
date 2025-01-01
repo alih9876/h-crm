@@ -105,55 +105,7 @@
                                                                         <i class="fa-regular fa-plus tw-mr-1"></i>
                                                                         <?php echo _l('Add Update'); ?>
                                                                     </a>
-                                                                    <!-- Sale Meeting Update Modal -->
-                                                                    <div class="modal fade" class="sale_review_meeting_update_modal_class" id="sale_review_meeting_update_modal_<?php echo $sale_meeting['id'] ?>" tabindex="-1" role="dialog" aria-labelledby="sale_review_meeting_update_modal_label">
-                                                                        <div class="modal-dialog" role="document">
-                                                                            <div class="modal-content">
-                                                                                <div class="modal-header">
-                                                                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                                                                        <span aria-hidden="true">&times;</span>
-                                                                                    </button>
-                                                                                    <h4 class="modal-title" id="sale_review_meeting_update_modal_label"><?php echo _l('New Meeting Update'); ?></h4>
-                                                                                </div>
-                                                                             
-                                                                                <?php echo form_open($this->uri->uri_string().'/sale_review_meeting_update', ['id' => 'sale_review_meeting_update_form_'.$sale_meeting['id']]); ?>
-                                                                                <div class="modal-body">
-
-                                                                             
-                                                                                <div class="form-group">
-                                                                                                    <?php echo render_input('sale_review_meeting_id', '', $sale_meeting['id'], 'hidden'); ?>
-
-
-                                                                                </div>
-
-                                                                                <div class="form-group">
-                                                                                        <?php echo render_date_input('date', 'Date', _d(date('Y-m-d'))); ?>
-
-
-                                                                                </div>
-
-                                                                                <br>
-                                                                                <br>
-                                                                                <div class="form-group">
-                                                                                        <?php echo render_textarea('update_detail', 'Update Detail', ''); ?>
-
-
-                                                                                </div>
-
-
-                                                                                        
-                                                                                        
-                                                                                </div>
-                                                                                <div class="modal-footer">
-                                                                                    <button type="button" class="btn btn-default clear_data" data-dismiss="modal"><?php echo _l('close'); ?></button>
-                                                                                    <button type="submit" class="btn btn-primary">
-                                                                                        <?php echo _l('submit'); ?>
-                                                                                    </button>
-                                                                                </div>
-                                                                                <?php echo form_close(); ?>
-                                                                            </div>
-                                                                        </div>
-                                                                    </div>
+                                                                
                                                                                         
                                                                 <?php } ?>
                                                             </div>
@@ -247,7 +199,43 @@
 
 
 
-
+    <!-- Sale Meeting Update Modal -->
+                                                                    <div class="modal fade" class="sale_review_meeting_update_modal_class" id="sale_review_meeting_update_modal_<?php echo $sale_meeting['id'] ?>" tabindex="-1" role="dialog"
+        aria-labelledby="sale_review_meeting_update_modal_label">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <h4 class="modal-title" id="sale_review_meeting_update_modal_label">
+                        <?php echo _l('New Meeting Update'); ?></h4>
+                </div>
+                <?php echo form_open($this->uri->uri_string() . '/sale_review_meeting_update', ['id' => 'sale_review_meeting_update_form_' . $sale_meeting['id']]); ?>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <?php echo render_input('sale_review_meeting_id', '', $sale_meeting['id'], 'hidden'); ?>
+                    </div>
+                    <div class="form-group">
+                        <?php echo render_date_input('date', 'Date', _d(date('Y-m-d'))); ?>
+                    </div>
+                    <br>
+                    <br>
+                    <div class="form-group">
+                        <?php echo render_textarea('update_detail', 'Update Detail', ''); ?>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default clear_data"
+                        data-dismiss="modal"><?php echo _l('close'); ?></button>
+                    <button type="submit" class="btn btn-primary">
+                        <?php echo _l('submit'); ?>
+                    </button>
+                </div>
+                <?php echo form_close(); ?>
+            </div>
+        </div>
+    </div>
                 
 
 
