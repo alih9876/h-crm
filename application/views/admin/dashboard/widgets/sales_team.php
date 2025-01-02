@@ -16,13 +16,42 @@
                             <th><?php echo _l('#'); ?></th>
                             <th><?php echo _l('Name'); ?></th>
                             <th><?php echo _l('Designation'); ?></th>
-                            <th><?php echo _l('Sector'); ?></th>
+                            <!-- <th><?php echo _l('Sectors'); ?></th> -->
                             <th><?php echo _l('Email'); ?></th>
                             <th><?php echo _l('Picture'); ?></th>
                         </tr>
                         </thead>
                         <tbody>
+                        <?php foreach ($sales_members as $key=> $member) {
+                                if($key + 1 > 5){
+                                    break;
+                                }
+                            ?>
                         <tr>
+                            <td>
+                                <?php echo e($key+1); ?>
+                            </td>
+                            <td>
+                                <span>
+                                    <?php echo e($member['firstname'].' '.$member['lastname']); ?>
+                                </span>
+                            </td>
+                            <td>
+                                <span>
+                                    <?php echo e($member['designation'] ? $member['designation'] : '-'); ?>
+                                </span>
+                            </td>
+                            <td>
+                                <span>
+                                    <?php echo e($member['email']); ?>
+                                </span>
+                            </td>
+                            <td>
+                                <?php echo staff_profile_image($member['staffid'], ['img', 'img-responsive','tw-w-10','tw-h-10','tw-rounded-full'], 'thumb'); ?>
+                            </td>
+                        </tr>
+                        <?php } ?>
+                        <!-- <tr>
                             <td>1.</td>
                             <td>Name</td>
                             <td>Director</td>
@@ -31,7 +60,7 @@
                             <td>
                                 <img class="tw-w-10 tw-h-10 tw-rounded-full" src="https://freesvg.org/img/1459344336.png" alt="">
                             </td>
-                        </tr>
+                        </tr> -->
                         </tbody>
                     </table>
             </div>

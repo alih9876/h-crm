@@ -26,7 +26,7 @@ class Sale_pipelines_model extends App_Model
         $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'sale_pipelines.product_id', 'left');
         $this->db->join(db_prefix() . 'quarters', db_prefix() . 'quarters.id=' . db_prefix() . 'sale_pipelines.quarter_id', 'left');
         $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_pipelines.staff_id', 'left');
-
+        $this->db->order_by(db_prefix() . 'sale_pipelines.id', 'DESC'); // 
         $this->db->where($where);
 
         if (is_numeric($id)) {
