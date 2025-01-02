@@ -23,33 +23,58 @@
                             <div class="col-md-6">
                                 <?php
                                  $selected = (isset($order) ? $order->product_id : '');
-                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
                                 ?>
                             </div>
 
                             <div class="col-md-6">
-                                <?php
-                                 $selected = (isset($order) ? $order->lead_id : '');
-                                echo render_select('lead_id', $leads, ['id', ['name']], 'Enquiry', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
+                                <label for="department_id"
+                                    ><?php echo _l('Sector'); ?></label>
+                                    <select id="department_id" name="department_id" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($order) ? $order->sector_id : '');
+                                         ?>
+                                         <option value=""><?php echo _l('----Select Sector----'); ?></option>
+                                         <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+                                </select>
                             </div>
-
+                        
                         </div>
                         <div class="row">
-                            <div class="col-md-6">
-                                <?php
-                                 $selected = (isset($order) ? $order->proposal_id : '');
-                                echo render_select('proposal_id', $proposals, ['id', ['subject']], 'Proposal', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
-                            </div>
-
-                            <div class="col-md-6">
-                                <?php
+                        <div class="col-md-12">
+                                <div class="f_client_id">
+                                    <div class="form-group select-placeholder">
+                                                <label for="clientid"
+                                                    class="control-label"><?php echo _l('estimate_select_customer'); ?></label>
+                                                <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search<?php if (isset($estimate) && empty($estimate->clientid)) {
+                                        echo ' customer-removed';
+                                    } ?>" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                                    <?php $selected = (isset($estimate) ? $estimate->clientid : '');
+                                         if ($selected == '') {
+                                             $selected = (isset($customer_id) ? $customer_id: '');
+                                         }
+                                         if ($selected != '') {
+                                             $rel_data = get_relation_data('customer', $selected);
+                                             $rel_val  = get_relation_values($rel_data, 'customer');
+                                             echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
+                                         } ?>
+                                                </select>
+                                    </div>
+                                </div>
+                                <!-- <?php
                                  $selected = (isset($order) ? $order->client_id : '');
                                 echo render_select('client_id', $clients, ['userid', ['firstname','lastname']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
+                                ?> -->
                             </div>
-
                         </div>
                        
                       
@@ -65,6 +90,24 @@
 
 
                         
+                        <div  class="row">
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($order) ? $order->lead_id : '');
+                                echo render_select('lead_id', $leads, ['id', ['name']], 'Enquiry', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($order) ? $order->proposal_id : '');
+                                echo render_select('proposal_id', $proposals, ['id', ['subject']], 'Proposal', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+
+                          
+
+                        </div>
                            
                               
                   
@@ -158,6 +201,7 @@ $(function() {
 
     appValidateForm($('form'), {
         product_id: 'required',
+        department_id: 'required',
     });
 
 
