@@ -1,5 +1,5 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
-<aside id="menu" class="sidebar sidebar">
+<aside id="menu" class="sidebar sidebar" style="max-height: max-content;">
     <div class="sm:tw-mt-0 -tw-mx-2 tw-overflow-hidden" style="margin-top: 0.6rem;">
             <div id="logo" class="tw-py-2 tw-px-2 tw-h-[63px] tw-flex tw-items-center">
                 <?php echo get_company_logo(get_admin_uri() . '/', '!tw-mt-0') ?>

@@ -43,7 +43,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('orders', [
             'name'     => _l('Orders'),
             'href'     => admin_url('orders'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-list-check',
             'position' => 15,
             'badge'    => [],
         ]);
@@ -56,7 +56,7 @@ function app_init_admin_sidebar_menu_items()
             // 'name'     => _l('als_leads'),
             'name'     => _l('Enquiries'),
             'href'     => admin_url('leads'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-envelopes-bulk',
             'position' => 20,
             'badge'    => [],
         ]);
@@ -67,7 +67,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('sale_review_meetings', [
             'name'     => _l('Sale Review Meetings'),
             'href'     => admin_url('SaleReviewMeetings'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-users',
             'position' => 25,
             'badge'    => [],
         ]);
@@ -80,7 +80,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
             'name'     => _l('Sale Pipelines'),
             'href'     => admin_url('SalePipelines'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-dollar-sign',
             'position' => 30,
             'badge'    => [],
         ]);
@@ -94,7 +94,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
-            'href'     => admin_url('VisitPlans'),
+            'href'     => admin_url('fa-solid fa-calendar-check'),
             'icon'     => 'fa fa-tty',
             'position' => 35,
             'badge'    => [],
@@ -107,7 +107,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('fiscal_year', [
             'name'     => _l('Financial Year'),
             'href'     => admin_url('FiscalYear'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-calendar-days',
             'position' => 40,
             'badge'    => [],
         ]);
@@ -119,7 +119,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('total_available_market', [
             'name'     => _l('Total Available Market'),
             'href'     => admin_url('tams'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-square-poll-vertical',
             'position' => 45,
             'badge'    => [],
         ]);
@@ -130,7 +130,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('challenges', [
             'name'     => _l('Challenges faced by S&M'),
             'href'     => admin_url('challenges'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-flag-checkered',
             'position' => 45,
             'badge'    => [],
         ]);
@@ -142,7 +142,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('quarters', [
             'name'     => _l('Quarters'),
             'href'     => admin_url('quarters'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-circle-half-stroke',
             'position' => 45,
             'badge'    => [],
         ]);
@@ -154,7 +154,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('product_types', [
             'name'     => _l('Product Types'),
             'href'     => admin_url('ProductCategories'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-th-large',
             'position' => 45,
             'badge'    => [],
         ]);
@@ -165,7 +165,7 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('products', [
             'name'     => _l('Products'),
             'href'     => admin_url('products'),
-            'icon'     => 'fa fa-tty',
+            'icon'     => 'fa-solid fa-box-open',
             'position' => 45,
             'badge'    => [],
         ]);
