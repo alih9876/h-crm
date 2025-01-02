@@ -5,7 +5,7 @@
     <table class="tw-mt-5 tw-mx-auto">
         <tr>
             <td>
-                <div class="day"></div>
+                <div class="day first_day"></div>
                 <div class="day">Mon</div>
                 <div class="day">Tue</div>
                 <div class="day">Wed</div>
@@ -108,7 +108,6 @@
         </div>
     </span>
 </div>
-
 <script>
     var today = new Date();
     var year = today.getUTCFullYear();
@@ -146,10 +145,9 @@
     }
 
     function dayOfWeek(day, month, year) {
-        leap = isLeap(year);
-        jdtbl = leap ? jdtbll : jdtbln;
-        var dow = (year + julianDay(day, month) + Math.floor((year - 1) / 4) - Math.floor((year - 1) / 100) + Math.floor((year - 1) / 400)) % 7;
-        return dow === 0 ? 7 : dow;
+        var date = new Date(year, month - 1, day);
+        var dow = date.getDay();
+        return dow === 0 ? 7 : dow; 
     }
 
     function renderMonth(parent, month, year) {
@@ -166,18 +164,11 @@
     }
 
     function getMonthSequence(mainMonth) {
-        var tmp = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
-        if (mainMonth === 0) return tmp;
-
-        var monthseq = [mainMonth];
-        if (mainMonth === 11) {
-            monthseq.push(9, 10);
-            tmp.splice(9, 3);
-        } else {
-            monthseq.push(mainMonth - 1, mainMonth + 1);
-            tmp.splice(mainMonth - 1, 3);
+        var monthseq = [];
+        for (var i = 0; i < 12; i++) {
+            monthseq.push((mainMonth + i) % 12); 
         }
-        return monthseq.concat(tmp);
+        return monthseq;
     }
 
     function getIdPrefix(ix) {
@@ -190,25 +181,68 @@
         document.querySelector("#mtoprow").style.display = "block";
     }
 
-    function renderCalendar(startMonth, stopMonth, year) {
-        year = parseInt(year);
+    // Special Dates array (Day, Month, Year)
+    var specialDates = [
+        { day: 5, month: 7, year: 2024 },   // 5th July 2024
+        { day: 14, month: 8, year: 2024 },  // 14th August 2024
+        { day: 25, month: 12, year: 2024 }, // 25th December 2024
+        { day: 1, month: 1, year: 2025 }    // 1st January 2025
+    ];
 
+    // Function to add special date markers
+    function addSpecialDates(parent, month, year) {
+        var dateCells = document.querySelectorAll(parent + " div.dt");
+        
+        specialDates.forEach(function(date) {
+            // Check if the special date's month and year match the current month and year
+            if (date.month === month && date.year === year) {
+                // Loop through the date cells and find the matching day
+                for (var i = 0; i < dateCells.length; i++) {
+                    var cell = dateCells[i];
+                    if (parseInt(cell.innerHTML) === date.day) {
+                        // Create a new div for the special date
+                        var specialDiv = document.createElement('div');
+                        specialDiv.classList.add('srm');
+                        specialDiv.innerText = 'SRM';
+                        cell.appendChild(specialDiv); // Append it to the correct date cell
+                        break; // Exit once we find the matching date
+                    }
+                }
+            }
+        });
+    }
+
+    function renderCalendar() {
+        var year = 2024;
         timeDiff.setStartTime();
-        var seqargs = 0;
+        var seqargs = 6;  // Start from July (month index 6)
         var monthHtml = document.querySelector("span#m0").innerHTML;
-        var monthseq = getMonthSequence(seqargs);
+        var monthseq = getMonthSequence(seqargs);  // Get the correct month sequence
 
         document.title = year;
-        var prev = document.querySelector('#prev');
 
+        var prev = document.querySelector('#prev');
         var next = document.querySelector('#next');
 
-        for (var ix = startMonth - 1; ix < stopMonth; ix++) {
+        // Render months for 2024 (July to December)
+        for (var ix = 0; ix < 6; ix++) {
             var newId = getIdPrefix(ix) + ix;
             var element = document.querySelector(newId);
             if (element) {
                 element.innerHTML = monthHtml;
-                renderMonth(newId, monthseq[ix] + 1, year);
+                renderMonth(newId, monthseq[ix] + 1, 2024); // Rendering months starting from July
+                addSpecialDates(newId, monthseq[ix] + 1, 2024); // Check and add special dates for 2024
+            }
+        }
+
+        // Render months for 2025 (January to June)
+        for (var ix = 0; ix < 6; ix++) {
+            var newId = getIdPrefix(ix + 6) + (ix + 6);  // Adjusting the id for the second set of months
+            var element = document.querySelector(newId);
+            if (element) {
+                element.innerHTML = monthHtml;
+                renderMonth(newId, (ix) + 1, 2025); // Rendering months starting from January for 2025
+                addSpecialDates(newId, ix + 1, 2025); // Check and add special dates for 2025
             }
         }
 
@@ -243,24 +277,15 @@
     }
 
     window.addEventListener('hashchange', function () {
-        var hash = window.location.hash.replace('#', '');
-        if (/^\d{4}$/.test(hash)) {
-            renderCalendar(1, 12, hash);
-        } else {
-            renderCalendar(1, 12, year);
-        }
+        renderCalendar(); 
     });
 
     document.addEventListener('DOMContentLoaded', function () {
-        var hash = window.location.hash.replace('#', '');
-        if (/^\d{4}$/.test(hash)) {
-            renderCalendar(1, 12, hash);
-        } else {
-            renderCalendar(1, 12, new Date().getFullYear());
-        }
+        renderCalendar();
         startTime();
     });
 </script>
+
 
 <style>
     * {
@@ -299,13 +324,31 @@
         color: #555;
     }
 
+    .first_day{
+        border: 0 !important;
+    }
+
     .day,
     .dt {
-        margin-bottom: 5px;
+        border: 1px solid gray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 2rem;
+        width: 4.4rem;
     }
 
     .mo {
-        margin-bottom: 20px;
+        border: 1px solid gray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 2rem;
+        width: 4.4rem;
+    }
+
+    table{
+        border-collapse: collapse;
     }
 
     table,
@@ -345,5 +388,14 @@
     body.night .day,
     body.night .mo {
         color: #aaa;
+    }
+
+    .srm {
+        background: orange;
+        color: white;
+        font-weight: 500;
+        padding: 0.1rem;
+        border-radius: 0.2rem;
+        margin-left: 0.4rem;
     }
 </style>

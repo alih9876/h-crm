@@ -18,6 +18,7 @@ class SalePipelines extends AdminController
         $this->load->model('sale_pipelines_model');
         $this->load->model('departments_model');
         $this->load->model('products_model');
+        $this->load->model('quarters_model');
  
         $this->load->helper('date');
     }
@@ -62,6 +63,8 @@ class SalePipelines extends AdminController
             $data['departments'] = $departments;
             $products                = $this->products_model->get_products();
             $data['products'] = $products;
+            $quarters                = $this->quarters_model->get_quarters();
+            $data['quarters'] = $quarters;
 
         $this->load->view('admin/sale_pipelines/manage_pipelines', $data);
     }
@@ -108,7 +111,7 @@ class SalePipelines extends AdminController
                     access_denied('SalePipelines');
                 }
             
-             
+              
                 $success = $this->sale_pipelines_model->update_pipeline($data, $id);
              
                 if ($success) {
@@ -138,11 +141,49 @@ class SalePipelines extends AdminController
         $data['departments'] = $departments;
         $products                = $this->products_model->get_products();
         $data['products'] = $products;
+        $quarters                = $this->quarters_model->get_quarters();
+        $data['quarters'] = $quarters;
       
         $this->load->view('admin/sale_pipelines/sale_pipeline', $data);
     }
 
  
+
+
+    public function member($id = '')
+    {
+        if (staff_cant('view', 'staff')) {
+            access_denied('SalePipelines');
+        }
+        $this->load->model('departments_model');
+        $this->load->model('staff_model');
+        if ($this->input->post()) {
+            $post_data                = $this->input->post();
+            if (!$this->input->post('id')) {
+            $post_data['password'] = $this->input->post('password', false);
+                if (staff_cant('create', 'staff')) {
+                    access_denied('staff');
+                }
+                $id = $this->staff_model->add_with_visit($post_data);
+                if ($id) {
+                    if($id == 'non_unique_email'){
+                        set_alert('warning', _l('Given Email Already Exists'));
+                        echo json_encode(['success' => false, 'id' => 0, 'first_name' => $post_data['firstname'], 'last_name' => $post_data['lastname']]);
+                    }
+                    else{
+                        handle_staff_profile_image_upload($id);
+                        echo json_encode(['success' => $id ? true : false, 'id' => $id, 'first_name' => $post_data['firstname'], 'last_name' => $post_data['lastname']]);
+                    }
+                  
+                
+            } 
+          
+            die;
+        }
+    }
+}
+
+
 
     public function delete_sale_pipeline($pipeline_id)
     {

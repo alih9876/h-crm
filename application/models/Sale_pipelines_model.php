@@ -20,8 +20,13 @@ class Sale_pipelines_model extends App_Model
 
     public function get_pipelines($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'sale_pipelines.id,' .db_prefix() . 'sale_pipelines.quarter');
-        
+        $this->db->select('*,' . db_prefix() . 'sale_pipelines.id,' .db_prefix() . 'clients.company as customer_name,' .db_prefix() . 'departments.name as sector_name,' .db_prefix() . 'products.name as product_name,' .db_prefix() . 'quarters.quarter as expected_realization,' .db_prefix() . 'staff.firstname as member_first_name,' .db_prefix() . 'staff.lastname as member_last_name');
+        $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'sale_pipelines.customer_id', 'left');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'sale_pipelines.sector_id', 'left');
+        $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'sale_pipelines.product_id', 'left');
+        $this->db->join(db_prefix() . 'quarters', db_prefix() . 'quarters.id=' . db_prefix() . 'sale_pipelines.quarter_id', 'left');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_pipelines.staff_id', 'left');
+
         $this->db->where($where);
 
         if (is_numeric($id)) {
@@ -68,10 +73,29 @@ class Sale_pipelines_model extends App_Model
     public function add_pipeline($data)
     {
         $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
-        $data1['quarter'] = $data['quarter']; 
+        $data1['quarter_id'] = $data['quarter_id']; 
+        $data1['segment'] = $data['segment']; 
+        $data1['plan_start_date'] = $data['plan_start_date']; 
+        $data1['probability'] = $data['probability']; 
+        $data1['enquiry_status'] = $data['enquiry_status']; 
+        $data1['staff_id'] = $data['staff_id']; 
+        $data1['sector_id'] = $data['department_id']; 
+        $data1['customer_id'] = $data['clientid']; 
         $data1['budget_target'] = $data['budget_target']; 
         if($data['achieved']){
             $data1['achieved'] = $data['achieved']; 
+        }
+        if($data['product_id']){
+            $data1['product_id'] = $data['product_id']; 
+        }
+        if($data['remarks']){
+            $data1['remarks'] = $data['remarks']; 
+        }
+        if($data['quantity']){
+            $data1['quantity'] = $data['quantity']; 
+        }
+        if($data['amount']){
+            $data1['amount'] = $data['amount']; 
         }
     
       
@@ -89,9 +113,30 @@ class Sale_pipelines_model extends App_Model
 
     public function update_pipeline($data, $id)
     {
-        $data1['quarter'] = $data['quarter']; 
+        $data1['quarter_id'] = $data['quarter_id']; 
+        $data1['segment'] = $data['segment']; 
+        $data1['plan_start_date'] = $data['plan_start_date']; 
+        $data1['probability'] = $data['probability']; 
+        $data1['enquiry_status'] = $data['enquiry_status']; 
+        $data1['staff_id'] = $data['staff_id']; 
+        $data1['sector_id'] = $data['department_id']; 
+        $data1['customer_id'] = $data['clientid']; 
         $data1['budget_target'] = $data['budget_target']; 
-        $data1['achieved'] = $data['achieved']; 
+        if($data['achieved']){
+            $data1['achieved'] = $data['achieved']; 
+        }
+        if($data['product_id']){
+            $data1['product_id'] = $data['product_id']; 
+        }
+        if($data['remarks']){
+            $data1['remarks'] = $data['remarks']; 
+        }
+        if($data['quantity']){
+            $data1['quantity'] = $data['quantity']; 
+        }
+        if($data['amount']){
+            $data1['amount'] = $data['amount']; 
+        }
 
         $this->db->where('id', $id);
         $this->db->update(db_prefix() . 'sale_pipelines', $data1);
