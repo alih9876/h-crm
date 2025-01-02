@@ -94,8 +94,8 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
-            'href'     => admin_url('fa-solid fa-calendar-check'),
-            'icon'     => 'fa fa-tty',
+            'href'     => admin_url('VisitPlans'),
+            'icon'     => 'fa-solid fa-clock',
             'position' => 35,
             'badge'    => [],
         ]);
