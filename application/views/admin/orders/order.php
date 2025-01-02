@@ -23,50 +23,242 @@
                             <div class="col-md-6">
                                 <?php
                                  $selected = (isset($order) ? $order->product_id : '');
-                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
                                 ?>
                             </div>
 
                             <div class="col-md-6">
-                                <?php
-                                 $selected = (isset($order) ? $order->lead_id : '');
-                                echo render_select('lead_id', $leads, ['id', ['name']], 'Enquiry', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
+                                <label for="department_id"
+                                    ><?php echo _l('Sector'); ?></label>
+                                    <select id="department_id" name="department_id" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($order) ? $order->sector_id : '');
+                                         ?>
+                                         <option value=""><?php echo _l('----Select Sector----'); ?></option>
+                                         <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+                                </select>
                             </div>
-
+                        
                         </div>
                         <div class="row">
-                            <div class="col-md-6">
-                                <?php
-                                 $selected = (isset($order) ? $order->proposal_id : '');
-                                echo render_select('proposal_id', $proposals, ['id', ['subject']], 'Proposal', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
-                            </div>
-
-                            <div class="col-md-6">
-                                <?php
+                        <div class="col-md-12">
+                                <div class="f_client_id">
+                                    <div class="form-group select-placeholder">
+                                                <label for="clientid"
+                                                    class="control-label"><?php echo _l('estimate_select_customer'); ?></label>
+                                                <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search<?php if (isset($order) && empty($order->client_id)) {
+                                        echo ' customer-removed';
+                                    } ?>" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                                    <?php $selected = (isset($order) ? $order->client_id : '');
+                                         if ($selected == '') {
+                                             $selected = (isset($customer_id) ? $customer_id: '');
+                                         }
+                                         if ($selected != '') {
+                                             $rel_data = get_relation_data('customer', $selected);
+                                             $rel_val  = get_relation_values($rel_data, 'customer');
+                                             echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
+                                         } ?>
+                                                </select>
+                                    </div>
+                                </div>
+                                <!-- <?php
                                  $selected = (isset($order) ? $order->client_id : '');
                                 echo render_select('client_id', $clients, ['userid', ['firstname','lastname']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
+                                ?> -->
                             </div>
-
                         </div>
                        
                       
 
                         <div class="row">
                             <div class="col-md-12">
-                                <?php
+
+                                <div class="form-group select-placeholder projects-wrapper
+                                <?php if ((!isset($order)) || (isset($order) && !customer_has_projects($order->client_id))) 
+                                    {
+                                     echo (isset($customer_id) && (!isset($project_id) || !$project_id)) ? ' hide' : '';
+                                    } 
+                                ?>"
+                                    >
+                                    <label for="project_id"><?php echo _l('project'); ?></label>
+                                    <div id="project_ajax_search_wrapper">
+                                            <select name="project_id" id="project_id" class="projects ajax-search" data-live-search="true"
+                                                        data-width="100%" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                                        <?php
+                                             if (!isset($project_id)) {
+                                                 $project_id = '';
+                                             }
+                                              if (isset($order) && $order->project_id) {
+                                                  $project_id = $order->project_id;
+                                              }
+                                              if ($project_id) {
+                                                  echo '<option value="' . $project_id . '" selected>' . e(get_project_name_by_id($project_id)) . '</option>';
+                                              }
+                                            ?>
+                                            </select>
+                                    </div>
+                                </div>
+
+                                <!-- <?php
                                     $selected = (isset($order) ? $order->project_id : '');
                                     echo render_select('project_id', $projects, ['id', ['name']], 'Project', $selected, ['data-actions-box' => true], [], '', '', false);
-                                ?>
+                                ?> -->
                             </div>           
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group select-placeholder">
+                                    <label for="from_staff_id" class="control-label">
+                                        <?php echo _l('From'); ?>
+                                    </label>
+                                    <select name="from_staff_id" id="from_staff_id" class="form-control selectpicker"
+                                        data-live-search="true"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>"
+                                        data-width="100%">
+                                        <option value=""><?php echo _l('Nothing selected'); ?></option>
+                                        <?php foreach ($staff as $member) { ?>
+                                        <option value="<?php echo e($member['staffid']); ?>" 
+                                        <?php 
+                                            if ($member['staffid'] == get_staff_user_id()) {
+                                                echo 'selected';
+                                            }
+                                            else if($member['staffid'] == (isset($order) ? $order->from_staff_id : null)){
+                                                echo 'selected';
+                                            } 
+                                            ?>>
+                                            <?php echo e($member['firstname'] . ' ' . $member['lastname']); ?>
+                                        </option>
+                                        <?php } ?>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <div class="form-group select-placeholder">
+                                    <label for="to_staff_id" class="control-label">
+                                        <?php echo _l('To'); ?>
+                                    </label>
+                                    <select name="to_staff_id" id="to_staff_id" class="form-control selectpicker"
+                                        data-live-search="true"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>"
+                                        data-width="100%">
+                                        <option value=""><?php echo _l('Nothing selected'); ?></option>
+                                        <?php foreach ($staff as $member) { ?>
+                                        <option value="<?php echo e($member['staffid']); ?>" 
+                                        <?php if ($member['staffid'] == (isset($order) ? $order->to_staff_id : null)) {
+                                                echo 'selected';
+                                                } ?>>
+                                            <?php echo e($member['firstname'] . ' ' . $member['lastname']); ?>
+                                        </option>
+                                        <?php } ?>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <?php $value = (isset($order) ? _d($order->delivery_date) : ''); ?>
+                                <?php echo render_date_input('delivery_date', 'Delivery Date', $value); ?>
+                            </div>
+
+                            <div class="col-md-6">
+                        
+                                    <div class="form-group">
+                                                    <label for="status"><?php echo _l('Status'); ?></label>
+                                                 
+                                                    <select name="status" id="status" class="selectpicker" data-live-search="true" data-width="100%"
+                                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+
+                                        <option value="<?php echo e(0); ?>" <?php if ((isset($order) && $order->status == 0)) {
+                                            echo 'selected';
+                                        } ?>>
+                                        <?php echo e("Pending"); ?>
+                                        </option>
+                                        <option value="<?php echo e(1); ?>" <?php if ((isset($order) && $order->status == 1)) {
+                                            echo 'selected';
+                                        } ?>>
+                                        <?php echo e("Delivered"); ?>
+                                        </option>
+                                        <option value="<?php echo e(2); ?>" <?php if ((isset($order) && $order->status == 2)) {
+                                            echo 'selected';
+                                        } ?>>
+                                        <?php echo e("Expired"); ?>
+                                        </option>
+                                        <option value="<?php echo e(3); ?>" <?php if ((isset($order) && $order->status == 3)) {
+                                            echo 'selected';
+                                        } ?>>
+                                        <?php echo e("Declined"); ?>
+                                        </option>
+                                        <option value="<?php echo e(4); ?>" <?php if ((isset($order) && $order->status == 4)) {
+                                            echo 'selected';
+                                        } ?>>
+                                        <?php echo e("Accepted"); ?>
+                                        </option>
+
+                                                    </select>
+                                                </div>
+
+
+
+
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                <p class="bold"><?php echo _l('Terms of payment'); ?></p>
+                                <?php echo render_textarea('terms_of_payment', '', (isset($order) ? $order->terms_of_payment : ''), ['rows' => 6, 'placeholder' => _l('Terms of payment'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($order) || isset($order) && $order->terms_of_payment == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                              
+                                
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="row">
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                <p class="bold"><?php echo _l('Remarks'); ?></p>
+                                <?php echo render_textarea('remarks', '', (isset($order) ? $order->remarks : ''), ['rows' => 6, 'placeholder' => _l('Remarks'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($order) || isset($order) && $order->remarks == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                              
+                                
+                                </div>
+                            </div>
                         </div>
 
 
                         
+                        <div  class="row">
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($order) ? $order->lead_id : '');
+                                echo render_select('lead_id', $leads, ['id', ['name']], 'Enquiry', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($order) ? $order->proposal_id : '');
+                                echo render_select('proposal_id', $proposals, ['id', ['subject']], 'Proposal', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+                        </div>
                            
                               
+                    
                   
                                       
                                 <hr class="hr-panel-separator" />
@@ -158,6 +350,14 @@ $(function() {
 
     appValidateForm($('form'), {
         product_id: 'required',
+        department_id: 'required',
+        clientid: 'required',
+        project_id: 'required',
+        from_staff_id: 'required',
+        to_staff_id: 'required',
+        delivery_date: 'required',
+        status: 'required',
+        terms_of_payment: 'required',
     });
 
 

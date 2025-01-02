@@ -8,8 +8,8 @@
                 }
             ?>
             <div class="col-md-6">
-                <div class="f_client_id">
-                    <div class="form-group select-placeholder">
+        <div class="f_client_id">
+            <div class="form-group select-placeholder">
                         <label for="clientid"
                             class="control-label"><?php echo _l('estimate_select_customer'); ?></label>
                         <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search<?php if (isset($estimate) && empty($estimate->clientid)) {
@@ -25,29 +25,29 @@
                      echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
                  } ?>
                         </select>
-                    </div>
-                </div>
-                <div class="form-group select-placeholder projects-wrapper<?php if ((!isset($estimate)) || (isset($estimate) && !customer_has_projects($estimate->clientid))) {
+            </div>
+        </div>
+            <div class="form-group select-placeholder projects-wrapper<?php if ((!isset($estimate)) || (isset($estimate) && !customer_has_projects($estimate->clientid))) {
                      echo (isset($customer_id) && (!isset($project_id) || !$project_id)) ? ' hide' : '';
-                 } ?>">
+                    } ?>">
                     <label for="project_id"><?php echo _l('project'); ?></label>
-                    <div id="project_ajax_search_wrapper">
+                <div id="project_ajax_search_wrapper">
                         <select name="project_id" id="project_id" class="projects ajax-search" data-live-search="true"
-                            data-width="100%" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                            <?php
-                 if (!isset($project_id)) {
-                     $project_id = '';
-                 }
-                  if (isset($estimate) && $estimate->project_id) {
-                      $project_id = $estimate->project_id;
-                  }
-                  if ($project_id) {
-                      echo '<option value="' . $project_id . '" selected>' . e(get_project_name_by_id($project_id)) . '</option>';
-                  }
-                ?>
+                                    data-width="100%" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                    <?php
+                         if (!isset($project_id)) {
+                             $project_id = '';
+                         }
+                          if (isset($estimate) && $estimate->project_id) {
+                              $project_id = $estimate->project_id;
+                          }
+                          if ($project_id) {
+                              echo '<option value="' . $project_id . '" selected>' . e(get_project_name_by_id($project_id)) . '</option>';
+                          }
+                        ?>
                         </select>
-                    </div>
                 </div>
+            </div>
                 <div class="row">
                     <div class="col-md-12">
                         <a href="#" class="edit_shipping_billing_info" data-toggle="modal"

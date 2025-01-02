@@ -195,4 +195,44 @@ class Departments_model extends App_Model
 
         return $departments;
     }
+
+
+
+
+
+    public function get_staff_departments_string($userid = false, $onlyids = false)
+    {
+        $result = array();
+        $result_string = null;
+        if ($userid == false) {
+            $userid = get_staff_user_id();
+        }
+        if ($onlyids == false) {
+            $this->db->select(db_prefix() . 'departments.name');
+        } 
+        $this->db->from(db_prefix() . 'staff_departments');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'staff_departments.departmentid = ' . db_prefix() . 'departments.departmentid', 'left');
+        $this->db->where('staffid', $userid);
+        $departments = $this->db->get()->result_array();
+        if ($onlyids == true) {
+            $departmentsid = [];
+            foreach ($departments as $department) {
+                array_push($departmentsid, $department['departmentid']);
+            }
+
+            return $departmentsid;
+        }
+        if(!empty($departments)){
+            foreach ($departments as $key => $dept) {
+                $result[] = $dept['name'];
+            }
+            $result_string = implode(',',$result);
+        }
+        else{
+            $result_string = '-';
+        }
+       
+      
+        return $result_string;
+    }
 }

@@ -148,6 +148,7 @@ class Reports extends AdminController
         $this->load->model('estimates_model');
         $this->load->model('proposals_model');
         $this->load->model('credit_notes_model');
+        $this->load->model('tams_model');
 
         $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
         $data['invoice_statuses']      = $this->invoices_model->get_statuses();
@@ -165,6 +166,12 @@ class Reports extends AdminController
         $data['proposal_taxes']    = $this->distinct_taxes('proposal');
         $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
 
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+        $data['tams']  = $this->tams_model->get_tams('',[],$current_year_id);
         $data['title'] = _l('TAM Report');
         $this->load->view('admin/reports/tam', $data);
     }
@@ -327,6 +334,7 @@ class Reports extends AdminController
         $this->load->model('estimates_model');
         $this->load->model('proposals_model');
         $this->load->model('credit_notes_model');
+        $this->load->model('challenges_model');
 
         $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
         $data['invoice_statuses']      = $this->invoices_model->get_statuses();
@@ -343,6 +351,17 @@ class Reports extends AdminController
         $data['estimate_taxes']    = $this->distinct_taxes('estimate');
         $data['proposal_taxes']    = $this->distinct_taxes('proposal');
         $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
+
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
+        $data['challenges_1']  = $this->challenges_model->get_challenges_with_type('',[],$current_year_id,1);
+        $data['challenges_2']  = $this->challenges_model->get_challenges_with_type('',[],$current_year_id,2);
+        $data['challenges_3']  = $this->challenges_model->get_challenges_with_type('',[],$current_year_id,3);
+
 
         $data['title'] = _l('Exorbitant Costing vs Market');
         $this->load->view('admin/reports/challenges', $data);

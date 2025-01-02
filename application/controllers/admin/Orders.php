@@ -21,6 +21,7 @@ class Orders extends AdminController
         $this->load->model('products_model');
         $this->load->model('leads_model');
         $this->load->model('proposals_model');
+        $this->load->model('departments_model');
         $this->load->model('clients_model');
         $this->load->model('projects_model');
         $this->load->helper('date');
@@ -158,6 +159,16 @@ class Orders extends AdminController
         if ($this->input->get('customer_id')) {
             $data['customer_id'] = $this->input->get('customer_id');
         }
+        $departments                = $this->departments_model->get();
+        $data['departments'] = $departments;
+
+        $whereStaff                 = [];
+        if (get_option('access_tickets_to_none_staff_members') == 0) {
+            $whereStaff['is_not_staff'] = 0;
+        }
+        $data['staff']     = $this->staff_model->get('', $whereStaff);
+        
+
 
         $data['title'] = $title;
         $this->load->view('admin/orders/order', $data);

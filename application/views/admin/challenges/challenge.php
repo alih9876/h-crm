@@ -75,6 +75,50 @@
                         </div>
                     </div>
 
+
+                    <div>
+                        <div class="col-md-12">
+                                    <br>
+                                    <label for="ch_type"
+                                        ><?php echo _l('Challenge Type'); ?></label>
+                                        <select id="ch_type" name="ch_type" data-live-search="true" data-width="100%"
+                                            class="selectpicker"
+                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            <?php $selected = (isset($challenge) ? $challenge->type : '');
+                                             ?>
+
+                                                <option value=""><?php echo _l('Select Type'); ?></option>
+                                        
+                                    <option value="<?php echo e(1) ?>"
+                                    <?php if ($selected == 1) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo _l('Exorbitant Costing vs Market') ?>
+                                    </option>
+
+                                     <option value="<?php echo e(2) ?>"
+                                    <?php if ($selected == 2) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo _l('Delayed Response') ?>
+                                    </option>
+
+
+                                    <option value="<?php echo e(3) ?>"
+                                    <?php if ($selected == 3) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo _l('Design Incapability/ Lack of Support') ?>
+                                    </option>
+
+
+                                     
+                                        </select>
+                        </div>
+                    </div>
+
+
+                <div id="type_1_div" class="hide">
                     <div>
                         <div class="col-md-12">
                             <br>
@@ -88,8 +132,10 @@
                         <?php echo render_input('market_price', 'Market Price', isset($challenge) ? $challenge->market_price : '', 'number'); ?>
                         </div>
                     </div>
+                </div>
 
 
+                <div id="type_3_div" class="hide">
                     <div>
                     <p class="bold"><?php echo _l('Reason'); ?></p>
                         <div class="col-md-12">
@@ -104,6 +150,7 @@
                         <?php echo render_textarea('outcome', '', (isset($challenge) ? $challenge->outcome : ''), ['rows' => 6, 'placeholder' => _l('Outcome'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($challenge) || isset($challenge) && $challenge->outcome == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
                         </div>
                     </div>
+                </div>
 
 
 
@@ -135,7 +182,7 @@ var original_project_status = '<?php echo e($project->status); ?>';
 $(function() {
 
     $(document).ready(function () {
-        $('select[name="visit_type"]').trigger('change');
+        $('select[name="ch_type"]').trigger('change');
     });
     $contacts_select = $('#notify_contacts'),
         $contacts_wrapper = $('#notify_contacts_wrapper'),
@@ -183,11 +230,55 @@ $(function() {
 
   
 
+    $('select[name="ch_type"]').on('change', function () {
+        var type = $(this).val();
+       
+        if(type == 1){    
+            $('#type_1_div').removeClass('hide');
+            appValidateForm($('form'), {
+                clientid: 'required',
+                product_id: 'required',
+                department_id: 'required',
+                ch_type: 'required',
+                hmc_cost: 'required',
+                market_price: 'required',
+        
+            });
+        }
+        else if(type == 2){
+            $('#type_1_div').addClass('hide');
+            $('#type_3_div').addClass('hide');
+            appValidateForm($('form'), {
+                clientid: 'required',
+                product_id: 'required',
+                department_id: 'required',
+                ch_type: 'required',
+            });
+        }
+        else if(type == 3){
+            $('#type_3_div').removeClass('hide');
+            $('#type_1_div').addClass('hide');
+            appValidateForm($('form'), {
+                clientid: 'required',
+                product_id: 'required',
+                department_id: 'required',
+                ch_type: 'required',
+                reason: 'required',
+                outcome: 'required',
+        
+            });
+        }
+    
+    });
+
+
+
 
     appValidateForm($('form'), {
         clientid: 'required',
         product_id: 'required',
         department_id: 'required',
+        ch_type: 'required',
     });
 
 

@@ -39,6 +39,9 @@
                                                         <?php echo _l('Sector'); ?>
                                                     </th>
                                                     <th>
+                                                        <?php echo _l('Challenge Type'); ?>
+                                                    </th>
+                                                    <th>
                                                         <?php echo _l('HMC Cost'); ?>
                                                     </th>
                                                     <th>
@@ -97,7 +100,18 @@
 
                                                     <td>
                                                     <span>
-                                                    <?php echo e($ch['hmc_cost']); ?>
+                                                    <?php
+                                                        if($ch['type'] == 1){
+                                                            $ch_type = _l('Exorbitant Costing vs Market');
+                                                        }
+                                                        else if($ch['type'] == 2){
+                                                            $ch_type = _l('Delayed Response');
+                                                        }
+                                                        else if($ch['type'] == 3){
+                                                            $ch_type = _l('Design Incapability/ Lack of Support');
+                                                        }
+                                                     echo e($ch_type); 
+                                                     ?>
                                                     </span>
                                                     </td>
 
@@ -105,7 +119,15 @@
 
                                                     <td>
                                                     <span>
-                                                    <?php echo e($ch['market_price']); ?>
+                                                    <?php echo e($ch['hmc_cost'] ? $ch['hmc_cost'] : '-'); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($ch['market_price'] ? $ch['market_price'] : '-'); ?>
                                                     </span>
                                                     </td>
 
@@ -120,7 +142,7 @@
                                                             echo e($formattedText );
                                                         }
                                                         else{
-                                                            echo e('');
+                                                            echo e('-');
                                                         }
                                                     ?>
 
@@ -139,7 +161,7 @@
                                                             echo e($formattedText );
                                                         }
                                                         else{
-                                                            echo e('');
+                                                            echo e('-');
                                                         }
                                                     ?>
 
@@ -226,28 +248,69 @@
                                 </div>
 
                      
-
                                 <div class="form-group">
-                                    <?php echo render_input('hmc_cost', 'HMC Cost', isset($challenge) ? $challenge->hmc_cost : '', 'number'); ?>
+                                    <label for="ch_type"
+                                        ><?php echo _l('Challenge Type'); ?></label>
+                                        <select id="ch_type" name="ch_type" data-live-search="true" data-width="100%"
+                                            class="selectpicker"
+                                            data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            <?php $selected = (isset($challenge) ? $challenge->type : '');
+                                             ?>
+
+                                                <option value=""><?php echo _l('Select Type'); ?></option>
+                                        
+                                    <option value="<?php echo e(1) ?>"
+                                    <?php if ($selected == 1) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo _l('Exorbitant Costing vs Market') ?>
+                                    </option>
+
+                                     <option value="<?php echo e(2) ?>"
+                                    <?php if ($selected == 2) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo _l('Delayed Response') ?>
+                                    </option>
+
+
+                                    <option value="<?php echo e(3) ?>"
+                                    <?php if ($selected == 3) {
+                                        echo 'selected';
+                                    } ?>
+                                    ><?php echo _l('Design Incapability/ Lack of Support') ?>
+                                    </option>
+
+
+                                     
+                                        </select>
                                 </div>
 
-                            
 
 
-                                <div class="form-group">
-                                    <?php echo render_input('market_price', 'Market Price', isset($challenge) ? $challenge->market_price : '', 'number'); ?>
+                                <div id="type_1_div" class="hide">
+                                    <div class="form-group">
+                                        <?php echo render_input('hmc_cost', 'HMC Cost', isset($challenge) ? $challenge->hmc_cost : '', 'number'); ?>
+                                    </div>
+
+                                    
+                                    <div class="form-group">
+                                        <?php echo render_input('market_price', 'Market Price', isset($challenge) ? $challenge->market_price : '', 'number'); ?>
+                                    </div>
                                 </div>
 
 
-                                <div class="form-group">
-                                    <p class="bold"><?php echo _l('Reason'); ?></p>
-                                    <?php echo render_textarea('reason', '', (isset($challenge) ? $challenge->reason : ''), ['rows' => 6, 'placeholder' => _l('Reason'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($challenge) || isset($challenge) && $challenge->reason == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
-                                </div>
+                                <div id="type_3_div" class="hide">
+                                    <div class="form-group">
+                                        <p class="bold"><?php echo _l('Reason'); ?></p>
+                                        <?php echo render_textarea('reason', '', (isset($challenge) ? $challenge->reason : ''), ['rows' => 6, 'placeholder' => _l('Reason'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($challenge) || isset($challenge) && $challenge->reason == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                                    </div>
 
 
-                                <div class="form-group">
-                                    <p class="bold"><?php echo _l('Outcome'); ?></p>
-                                    <?php echo render_textarea('outcome', '', (isset($challenge) ? $challenge->outcome : ''), ['rows' => 6, 'placeholder' => _l('Outcome'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($challenge) || isset($challenge) && $challenge->outcome == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                                    <div class="form-group">
+                                        <p class="bold"><?php echo _l('Outcome'); ?></p>
+                                        <?php echo render_textarea('outcome', '', (isset($challenge) ? $challenge->outcome : ''), ['rows' => 6, 'placeholder' => _l('Outcome'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($challenge) || isset($challenge) && $challenge->outcome == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                                    </div>
                                 </div>
 
 
@@ -292,10 +355,53 @@ $(function() {
         }
     });
 
+    $('select[name="ch_type"]').on('change', function () {
+        var type = $(this).val();
+       
+        if(type == 1){    
+            $('#type_1_div').removeClass('hide');
+            appValidateForm($('form'), {
+                clientid: 'required',
+                product_id: 'required',
+                department_id: 'required',
+                ch_type: 'required',
+                hmc_cost: 'required',
+                market_price: 'required',
+        
+            });
+        }
+        else if(type == 2){
+            $('#type_1_div').addClass('hide');
+            $('#type_3_div').addClass('hide');
+            appValidateForm($('form'), {
+                clientid: 'required',
+                product_id: 'required',
+                department_id: 'required',
+                ch_type: 'required',
+            });
+        }
+        else if(type == 3){
+            $('#type_3_div').removeClass('hide');
+            $('#type_1_div').addClass('hide');
+            appValidateForm($('form'), {
+                clientid: 'required',
+                product_id: 'required',
+                department_id: 'required',
+                ch_type: 'required',
+                reason: 'required',
+                outcome: 'required',
+        
+            });
+        }
+    
+    });
+
+
     appValidateForm($('form'), {
         clientid: 'required',
         product_id: 'required',
         department_id: 'required',
+        ch_type: 'required',
     });
 
     
@@ -304,6 +410,8 @@ $(function() {
 
 
 $(document).ready(function() {
+    $('select[name="ch_type"]').trigger('change');
+
     $("#challenge_modal").find('input[type=text],input[type=number], textarea,select').val('');
     // Clear input fields when modal is closed
     $('#challenge_modal').on('hidden.bs.modal', function () {
