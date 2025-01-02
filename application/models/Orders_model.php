@@ -74,14 +74,22 @@ class Orders_model extends App_Model
     public function add_order($data)
     {
       
+        $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
         $data1['order_no'] = $data['order_no']; 
         $data1['sequence_no'] = $data['sequence_no']; 
         $data1['product_id'] = $data['product_id']; 
-        $data1['lead_id'] = $data['lead_id']; 
-        $data1['proposal_id'] = $data['proposal_id']; 
+        $data1['sector_id'] = $data['department_id']; 
         $data1['client_id'] = $data['client_id']; 
         $data1['project_id'] = $data['project_id']; 
-        $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
+        $data1['from_staff_id'] = $data['from_staff_id']; 
+        $data1['to_staff_id'] = $data['to_staff_id']; 
+        $data1['delivery_date'] = $data['delivery_date']; 
+        $data1['terms_of_payment'] = $data['terms_of_payment']; 
+        $data1['status'] = $data['status']; 
+        $data1['remarks'] = $data['remarks'] ? $data['remarks'] : null; 
+        $data1['lead_id'] = $data['lead_id'] ? $data['lead_id'] : null; 
+        $data1['proposal_id'] = $data['proposal_id'] ? $data['proposal_id'] : null ; 
+    
   
         $this->db->insert(db_prefix() . 'orders', $data1);
         $insert_id = $this->db->insert_id();
@@ -101,12 +109,20 @@ class Orders_model extends App_Model
     {
         // $data1['order_no'] = $data['order_no']; 
         // $data1['sequence_no'] = $data['sequence_no']; 
+        // $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
         $data1['product_id'] = $data['product_id']; 
-        $data1['lead_id'] = $data['lead_id']; 
-        $data1['proposal_id'] = $data['proposal_id']; 
+        $data1['sector_id'] = $data['department_id']; 
         $data1['client_id'] = $data['client_id']; 
         $data1['project_id'] = $data['project_id']; 
-        // $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
+        $data1['from_staff_id'] = $data['from_staff_id']; 
+        $data1['to_staff_id'] = $data['to_staff_id']; 
+        $data1['delivery_date'] = $data['delivery_date']; 
+        $data1['terms_of_payment'] = $data['terms_of_payment']; 
+        $data1['status'] = $data['status']; 
+        $data1['remarks'] = $data['remarks'] ? $data['remarks'] : null; 
+        $data1['lead_id'] = $data['lead_id'] ? $data['lead_id'] : null; 
+        $data1['proposal_id'] = $data['proposal_id'] ? $data['proposal_id'] : null ; 
+   
       
     
         $this->db->where('id', $id);
