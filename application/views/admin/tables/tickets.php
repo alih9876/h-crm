@@ -5,6 +5,8 @@ defined('BASEPATH') or exit('No direct script access allowed');
 $this->ci->load->model('tickets_model');
 $statuses = $this->ci->tickets_model->get_ticket_status();
 $this->ci->load->model('departments_model');
+$this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 
 $rules = [
     App_table_filter::new('subject', 'TextRule')->label(_l('ticket_dt_subject')),
@@ -56,7 +58,7 @@ $rules[] = App_table_filter::new('assigned', 'SelectRule')->label(_l('ticket_ass
     });
 
 return App_table::find('tickets')
-    ->outputUsing(function ($params) use ($statuses) {
+    ->outputUsing(function ($params) use ($statuses,$fiscal_year_id) {
         extract($params);
 
         $aColumns = [
@@ -68,6 +70,7 @@ return App_table::find('tickets')
             db_prefix() . 'services.name as service_name',
             'CONCAT(' . db_prefix() . 'contacts.firstname, \' \', ' . db_prefix() . 'contacts.lastname) as contact_full_name',
             'status',
+            'equipment',
             'priority',
             'lastreply',
             db_prefix() . 'tickets.date',
@@ -124,7 +127,7 @@ return App_table::find('tickets')
         if ($project_id = $this->ci->input->post('project_id')) {
             array_push($where, 'AND project_id = ' . $this->ci->db->escape_str($project_id));
         }
-
+        array_push($where, 'AND (fiscal_year_id =' . $fiscal_year_id . ')');
         // If userid is set, the the view is in client profile, should be shown all tickets
         if (!is_admin()) {
             if (get_option('staff_access_only_assigned_departments') == 1) {
@@ -174,7 +177,8 @@ return App_table::find('tickets')
                     } else {
                         $_data = e(_dt($aRow[$aColumns[$i]]));
                     }
-                } elseif ($aColumns[$i] == 'subject' || $aColumns[$i] == 'ticketid') {
+                } 
+                elseif ($aColumns[$i] == 'subject' || $aColumns[$i] == 'ticketid') {
                     // Ticket is assigned
                     if ($aRow['assigned'] != 0) {
                         if ($aColumns[$i] != 'ticketid') {
@@ -200,9 +204,11 @@ return App_table::find('tickets')
                         }
                         $_data .= '</div>';
                     }
-                } elseif ($i == $tagsColumns) {
+                } 
+                elseif ($i == $tagsColumns) {
                     $_data = render_tags($_data);
-                } elseif ($i == $contactColumn) {
+                } 
+                elseif ($i == $contactColumn) {
                     if ($aRow['userid'] != 0) {
                         $_data = '<a href="' . admin_url('clients/client/' . $aRow['userid'] . '?group=contacts') . '">' . e($aRow['contact_full_name']);
                         if (!empty($aRow['company'])) {
@@ -212,13 +218,20 @@ return App_table::find('tickets')
                     } else {
                         $_data = e($aRow['ticket_opened_by_name']);
                     }
-                } elseif ($aColumns[$i] == 'status') {
+                } 
+                elseif ($aColumns[$i] == 'status') {
                     $_data = '<span class="label ticket-status-' . $aRow['status'] . '" style="border:1px solid ' . adjust_hex_brightness($aRow['statuscolor'], 0.4) . '; color:' . $aRow['statuscolor'] . ';background: ' . adjust_hex_brightness($aRow['statuscolor'], 0.04) . ';">' . e(ticket_status_translate($aRow['status'])) . '</span>';
-                } elseif ($aColumns[$i] == db_prefix() . 'tickets.date') {
+                } 
+                elseif ($aColumns[$i] == db_prefix() . 'tickets.date') {
                     $_data = e(_dt($_data));
-                } elseif (strpos($aColumns[$i],'service_name') !== false) {
+                } 
+                elseif (strpos($aColumns[$i],'service_name') !== false) {
                     $_data = e($_data);
-                } elseif ($aColumns[$i] == 'priority') {
+                } 
+                elseif ($aColumns[$i] == 'equipment') {
+                    $_data = e($aRow['equipment']);
+                }
+                elseif ($aColumns[$i] == 'priority') {
                     $_data = e(ticket_priority_translate($aRow['priority']));
                 } else {
                     if (strpos($aColumns[$i], 'date_picker_') !== false) {

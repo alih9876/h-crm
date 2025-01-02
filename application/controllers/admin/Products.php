@@ -105,7 +105,8 @@ class Products extends AdminController
                     redirect(admin_url('products'));
                 }
 
-                $success = $this->products_model->update_product($data, $id);
+                $productAttachments = $this->products_model->get_attachments($id);
+                $success = $this->products_model->update_product($data, $id,$productAttachments);
              
                 if ($success) {
                     set_alert('success', _l('updated_successfully', _l('Product')));
@@ -123,6 +124,8 @@ class Products extends AdminController
         {
             $data['product']  = $this->products_model->get_products($id);
             $title                   = _l('edit', _l('Product'));
+            $productAttachments = $this->products_model->get_attachments($data['product']->id);
+            $data['product_attachments'] = $productAttachments;
            
         }
 
@@ -141,20 +144,79 @@ class Products extends AdminController
 
  
 
+
+    public function delete_attachment($id)
+    {
+     
+        if (is_admin() || (!is_admin() && get_option('allow_non_admin_staff_to_delete_product_attachments') == '1')) {
+            if (get_option('staff_access_only_assigned_departments') == 1 && !is_admin()) {
+                $attachment = $this->products_model->get_attachments($id);
+                $product     = $this->products_model->get_products($attachment->product_id);
+
+                $this->load->model('departments_model');
+                $staff_departments = $this->departments_model->get_staff_departments(get_staff_user_id(), true);
+                if (!in_array($product->department, $staff_departments)) {
+                    set_alert('danger', _l('Product access by department denied'));
+                    redirect(admin_url('access_denied'));
+                }
+            }
+          
+            $this->products_model->delete_product_attachment($id);
+        }
+
+        redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+    }
+
+
+
+    public function view($id)
+    {
+      
+        if (staff_can('view', 'products') || $this->products_model->is_exists_with_id($id)) {
+          
+
+            close_setup_menu();
+            $product = $this->products_model->get_products($id);
+         
+
+            if (!$product) {
+                blank_page(_l('Product Not Found'));
+            }
+
+            $productAttachments = $this->products_model->get_attachments($product->id);
+      
+            $data['product_attachments'] = $productAttachments;
+            $data['product']  = $product;
+            $data['currency'] = $this->projects_model->get_currency($id);
+            $data['staff']   = $this->staff_model->get('', ['active' => 1]);
+        
+
+            $data['title']          = _l('Product Code.').$data['product']->code;
+        
+            $this->load->view('admin/products/view', $data);
+        } else {
+            access_denied('SaleReviewMeetings');
+        }
+    }
+
+
+
+
     public function delete_product($product_id)
     {
         if (staff_can('delete', 'products')) {
-            $success = $this->products_model->delete_product($product_id);
+            $productAttachments = $this->products_model->get_attachments($product_id);
+            $success = $this->products_model->delete_product($product_id,$productAttachments);
           
             if ($success) {
                 set_alert('success', _l('deleted', _l('Product')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('product'));
+                redirect(admin_url('products'));
             } 
             else {
                 set_alert('warning', _l('problem_deleting', _l('Product')));
                 // redirect(admin_url('projects/view/' . $project_id));
-                redirect(admin_url('product'));
+                redirect(admin_url('products'));
             }
         }
     }

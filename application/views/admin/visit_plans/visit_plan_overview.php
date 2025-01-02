@@ -170,21 +170,12 @@
                             </div>
                             <?php } ?>
 
-                            <?php if ($visit_plan->meeting_minutes) { ?>
-                            <div class="sm:tw-col-span-1 project-overview-deadline">
-                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Meeting Minutes'); ?>
-                                </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
-                                    <?php echo e($visit_plan->meeting_minutes); ?>
-                                </dd>
-                            </div>
-                            <?php } ?>
+                        
 
                             <?php if ($visit_plan->lead_id) { ?>
                                 <div class="sm:tw-col-span-1 project-overview-customer">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
-                                    <?php echo _l('Lead Generation'); ?>
+                                    <?php echo _l('Enquiry'); ?>
                                 </dt>
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
                                     <?php echo e($visit_plan->lead_name); ?>
@@ -199,6 +190,26 @@
                             <div class="clearfix"></div>
                         
                         </dl>
+                        
+                        <dl class="tw-grid tw-grid-cols-1 tw-gap-x-4 tw-gap-y-5 sm:tw-grid-cols-2">
+                        <?php if ($visit_plan->meeting_minutes) { ?>
+                            <div class="sm:tw-col-span-1 project-overview-deadline">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Meeting Minutes'); ?>
+                                </dt>
+
+                                <?php
+                                        $decodedString = html_entity_decode($visit_plan->meeting_minutes);
+                                        $plainText = strip_tags($decodedString);
+                                        $formattedText = wordwrap($plainText, 120, "\n", true);
+                                    ?>
+
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
+                                    <?php echo e($formattedText); ?>
+                                </dd>
+                            </div>
+                            <?php } ?>
+                            </dl>
                     </div>
                 </div>
             </div>

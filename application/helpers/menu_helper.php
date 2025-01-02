@@ -53,7 +53,8 @@ function app_init_admin_sidebar_menu_items()
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('leads', [
-            'name'     => _l('als_leads'),
+            // 'name'     => _l('als_leads'),
+            'name'     => _l('Enquiries'),
             'href'     => admin_url('leads'),
             'icon'     => 'fa fa-tty',
             'position' => 20,
@@ -65,7 +66,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('sale_review_meetings', [
             'name'     => _l('Sale Review Meetings'),
-            'href'     => admin_url('salereviewmeetings'),
+            'href'     => admin_url('SaleReviewMeetings'),
             'icon'     => 'fa fa-tty',
             'position' => 25,
             'badge'    => [],
@@ -78,7 +79,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
             'name'     => _l('Sale Pipelines'),
-            'href'     => admin_url('salepipelines'),
+            'href'     => admin_url('SalePipelines'),
             'icon'     => 'fa fa-tty',
             'position' => 30,
             'badge'    => [],
@@ -87,10 +88,13 @@ function app_init_admin_sidebar_menu_items()
 
 
 
+ 
+
+
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
-            'href'     => admin_url('visitplans'),
+            'href'     => admin_url('VisitPlans'),
             'icon'     => 'fa fa-tty',
             'position' => 35,
             'badge'    => [],
@@ -101,8 +105,8 @@ function app_init_admin_sidebar_menu_items()
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('fiscal_year', [
-            'name'     => _l('Fiscal Year'),
-            'href'     => admin_url('fiscalyear'),
+            'name'     => _l('Financial Year'),
+            'href'     => admin_url('FiscalYear'),
             'icon'     => 'fa fa-tty',
             'position' => 40,
             'badge'    => [],
@@ -110,12 +114,46 @@ function app_init_admin_sidebar_menu_items()
     }
 
 
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('total_available_market', [
+            'name'     => _l('Total Available Market'),
+            'href'     => admin_url('tams'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('challenges', [
+            'name'     => _l('Challenges faced by S&M'),
+            'href'     => admin_url('challenges'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
+
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('quarters', [
+            'name'     => _l('Quarters'),
+            'href'     => admin_url('quarters'),
+            'icon'     => 'fa fa-tty',
+            'position' => 45,
+            'badge'    => [],
+        ]);
+    }
+
     
 
     if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('product_categories', [
-            'name'     => _l('Product Categories'),
-            'href'     => admin_url('productcategories'),
+        $CI->app_menu->add_sidebar_menu_item('product_types', [
+            'name'     => _l('Product Types'),
+            'href'     => admin_url('ProductCategories'),
             'icon'     => 'fa fa-tty',
             'position' => 45,
             'badge'    => [],
@@ -159,7 +197,8 @@ function app_init_admin_sidebar_menu_items()
         ]);
         $CI->app_menu->add_sidebar_children_item('reports', [
             'slug'     => 'leads-reports',
-            'name'     => _l('als_reports_leads_submenu'),
+            // 'name'     => _l('als_reports_leads_submenu'),
+            'name'     => _l('Enquiries'),
             'href'     => admin_url('reports/leads'),
             'position' => 10,
             'badge'    => [],
@@ -375,7 +414,7 @@ function app_init_admin_sidebar_menu_items()
         $enable_badge = get_option('enable_support_menu_badges');
         $CI->app_menu->add_sidebar_menu_item('support', [
             'collapse' => $enable_badge ? true : null,
-            'name'     => _l('support'),
+            'name'     => _l('Customer Complaints'),
             'href'     => admin_url('tickets'),
             'icon'     => 'fa-regular fa-life-ring',
             'position' => 45,

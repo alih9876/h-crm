@@ -7,10 +7,17 @@
                 <div class="_buttons tw-mb-2 sm:tw-mb-4">
                 
                     <?php if (staff_can('create',  'sale_pipelines')) { ?>
-                        <a href="#sale_pipeline_modal" data-toggle="modal" class="btn btn-primary pull-left display-block mright5">
+                        <!-- <a href="#sale_pipeline_modal" data-toggle="modal" class="btn btn-primary pull-left display-block mright5">
                         <i class="fa-regular fa-plus tw-mr-1"></i>
                         <?php echo _l('New Sale Pipeline'); ?>
+                        </a> -->
+
+                        <a href="<?php echo admin_url('SalePipelines/sale_pipeline'); ?>"
+                            class="btn btn-primary pull-left display-block mright5">
+                            <i class="fa-regular fa-plus tw-mr-1"></i>
+                            <?php echo _l('New Sale Pipeline'); ?>
                         </a>
+
                     <?php } ?>
     
                     <div class="clearfix"></div>
@@ -30,7 +37,40 @@
                                                         <?php echo _l('#'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Quarter'); ?>
+                                                        <?php echo _l('Segment'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Sector'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Customer'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Remarks'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Enquiry Status'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Product'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Quantity'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Amount'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Plan Start Date'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Expected Realization'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Probability'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Sales Personnel'); ?>
                                                     </th>
                                                     <th>
                                                         <?php echo _l('Budget Target'); ?>
@@ -48,19 +88,19 @@
                                                         </td>
                                                     <td>      
                                                             <span>
-                                                            <?php echo e($pipeline['quarter']); ?>
+                                                            <?php echo e($pipeline['segment']); ?>
                                                             </span>
                                                      
                                                             <div class="row-options">
                                                              
                                                                 <?php if (staff_can('edit',  'sale_pipelines')) { ?>
                                                                 | 
-                                                                <a href="<?php echo admin_url(); ?>salepipelines/sale_pipeline/<?php echo e($pipeline['id']); ?>" class="edit-item-group">
+                                                                <a href="<?php echo admin_url(); ?>SalePipelines/sale_pipeline/<?php echo e($pipeline['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('delete',  'sale_pipelines')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>salepipelines/delete_sale_pipeline/<?php echo e($pipeline['id']); ?>"
+                                                                | <a href="<?php echo admin_url(); ?>SalePipelines/delete_sale_pipeline/<?php echo e($pipeline['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>
@@ -68,6 +108,114 @@
                                                             </div>
                                                     </td>
                                                      
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['sector_name']); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['customer_name']); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                        <?php
+                                                            $decodedString = html_entity_decode($pipeline['remarks']);
+                                                            $plainText = strip_tags($decodedString);
+                                                            $formattedText = wordwrap($plainText, 120, "\n", true);
+                                                        ?>
+                                                    <?php echo e($pipeline['remarks'] ? $formattedText : ''); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+                                                    <td>
+                                                 
+                                                    <div class="progress progress-bar-mini" style="position: relative; height: 20px;">
+                                                        <div class="progress-bar progress-bar-success no-percent-text not-dynamic"
+                                                            role="progressbar" aria-valuenow="<?php echo e($pipeline['enquiry_status']); ?>" aria-valuemin="0"
+                                                            aria-valuemax="100" style="width: <?php echo e($pipeline['enquiry_status']); ?>;" data-percent="<?php echo e($pipeline['enquiry_status']); ?>">
+                                                            <span class="progress-text">
+                                                                <?php echo e($pipeline['enquiry_status']); ?>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                               
+                                                    </td>
+
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['product_name'] ? $pipeline['product_name'] : ''); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['quantity'] ? $pipeline['quantity'] : ''); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['amount'] ?$pipeline['amount'] : '' ); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['plan_start_date']); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['expected_realization']); ?>
+                                                    </span>
+                                                    </td>
+
+
+
+                                                    <td>
+
+                                                    <div class="progress progress-bar-mini" style="position: relative; height: 20px;">
+                                                        <div class="progress-bar progress-bar-success no-percent-text not-dynamic"
+                                                            role="progressbar" aria-valuenow="<?php echo e($pipeline['probability']); ?>" aria-valuemin="0"
+                                                            aria-valuemax="100" style="width: <?php echo e($pipeline['probability']); ?>%;" data-percent="<?php echo e($pipeline['probability']); ?>">
+                                                            <span class="progress-text">
+                                                                <?php echo e($pipeline['probability']); ?>%
+                                                            </span>
+                                                        </div>
+                                                    </div>
+
+                                                    <!-- <span>
+                                                    <?php echo e($pipeline['probability']); ?>
+                                                    </span> -->
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($pipeline['member_first_name'].' '.$pipeline['member_last_name']); ?>
+                                                    </span>
+                                                    </td>
+
+
+
                                                     <td>
                                                     <span>
                                                     <?php echo e($pipeline['budget_target'].' Mn'); ?>
@@ -101,49 +249,7 @@
 
 
 
-                <!-- Product Category Modal -->
-                    <div class="modal fade" id="sale_pipeline_modal" tabindex="-1" role="dialog" aria-labelledby="product_modal_label">
-                        <div class="modal-dialog" role="document">
-                            <div class="modal-content">
-                                <div class="modal-header">
-                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                        <span aria-hidden="true">&times;</span>
-                                    </button>
-                                    <h4 class="modal-title" id="sale_pipeline_modal_label"><?php echo _l('New SalePipeline'); ?></h4>
-                                </div>
-                                <?php echo form_open($this->uri->uri_string().'/sale_pipeline', ['id' => 'sale_pipeline_form']); ?>
-                                <div class="modal-body">
-                                <div class="form-group">
-                                        <?php echo render_input('quarter', 'Quarter', isset($sale_pipeline) ? $sale_pipeline->quarter : '', 'text'); ?>
-                                </div>
-
-
-                                <div class="form-group">
-                                    <?php echo render_input('budget_target', 'Budget Target', isset($sale_pipeline) ? $sale_pipeline->budget_target : '', 'number'); ?>
-                                          
-
-                                </div>
-
-
-                                <div class="form-group">
-                                    <?php echo render_input('achieved', 'Achieved', isset($sale_pipeline) ? $sale_pipeline->achieved : '', 'number'); ?>
-                                          
-
-                                </div>
-
-                     
-                            
-                                </div>
-                                <div class="modal-footer">
-                                    <button type="button" class="btn btn-default" data-dismiss="modal"><?php echo _l('close'); ?></button>
-                                    <button type="submit" class="btn btn-primary">
-                                        <?php echo _l('submit'); ?>
-                                    </button>
-                                </div>
-                                <?php echo form_close(); ?>
-                            </div>
-                        </div>
-                    </div>
+              
             </div>
         </div>
     </div>
@@ -155,6 +261,24 @@
 <?php init_tail(); ?>
 <script>
 var openProductID = '<?php echo e($product_id); ?>';
+
+$(document).ready(function () {
+        // Get progress bar and text elements
+        var $progressBar = $('.progress-bar');
+        var $progressText = $('.progress-text');
+        console.log($progressBar)
+        console.log($progressText)
+        var progressPercent = parseInt($progressBar.attr('aria-valuenow'), 10);
+          
+        // Update text color based on progress percentage
+        if (progressPercent > 50) {
+            $progressText.css('color', '#fff'); // White text for higher percentages
+        } else {
+            $progressText.css('color', '#000'); // Black text for lower percentages
+        }
+    });
+
+
 $(function() {
     leads_kanban();
     $('#leads_bulk_mark_lost').on('change', function() {
@@ -170,11 +294,7 @@ $(function() {
         }
     });
 
-    appValidateForm($('form'), {
-        quarter: 'required',
-        budget_target: 'required',
-    });
-
+   
     
 
 });

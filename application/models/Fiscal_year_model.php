@@ -143,7 +143,8 @@ class Fiscal_year_model extends App_Model
     public function add_fiscal_year($data)
     {
       
-        $data1['year'] = (int)$data['year']; 
+        // $data1['year'] = (int)$data['year']; 
+        $data1['year'] = $data['year']; 
         $data1['status'] = (int)$data['status']; 
         $data1['start_from'] = $data['start_from']; 
         $data1['end_at'] = $data['end_at']; 
@@ -154,7 +155,7 @@ class Fiscal_year_model extends App_Model
             if($data1['status'] == 1){
                 $this->update_other_statuses($insert_id);
             }
-            log_activity('New Fiscal Year Added [ID: ' . $insert_id . ']');
+            log_activity('New Financial Year Added [ID: ' . $insert_id . ']');
             hooks()->do_action('fiscal_year_created', $insert_id);
             return $insert_id;
         }
@@ -165,7 +166,8 @@ class Fiscal_year_model extends App_Model
 
     public function update_fiscal_year($data, $id)
     {
-        $data1['year'] = (int)$data['year']; 
+        // $data1['year'] = (int)$data['year']; 
+        $data1['year'] = $data['year']; 
         $data1['status'] = (int)$data['status']; 
         $data1['start_from'] = $data['start_from']; 
         $data1['end_at'] = $data['end_at']; 
@@ -178,7 +180,7 @@ class Fiscal_year_model extends App_Model
                 if($data1['status'] == 1){
                     $this->update_other_statuses($update_id);
                 }
-                log_activity('Fiscal Year Updated [ID: ' . $update_id . ']');
+                log_activity('Financial Year Updated [ID: ' . $update_id . ']');
                 hooks()->do_action('fiscal_year_updated', $update_id);
                 return $update_id;
             }
@@ -197,7 +199,7 @@ class Fiscal_year_model extends App_Model
         $this->db->delete(db_prefix() . 'fiscal_year');
         if ($this->db->affected_rows() > 0) {
           
-            log_activity('Fiscal Year Deleted [ID: ' . $fiscal_year_id . ', Year: ' . $fiscal_year->year . ']');
+            log_activity('Financial Year Deleted [ID: ' . $fiscal_year_id . ', Year: ' . $fiscal_year->year . ']');
 
             hooks()->do_action('after_fiscal_year_deleted', $fiscal_year_id);
 

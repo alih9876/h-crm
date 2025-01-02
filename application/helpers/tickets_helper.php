@@ -20,14 +20,16 @@ function AdminTicketsTableStructure($name = '', $bulk_action = false)
     $table .= '<th class="toggleable" id="th-number">' . _l('the_number_sign') . '</th>';
     $table .= '<th class="toggleable" id="th-subject">' . _l('ticket_dt_subject') . '</th>';
     $table .= '<th class="toggleable" id="th-tags">' . _l('tags') . '</th>';
-    $table .= '<th class="toggleable" id="th-department">' . _l('ticket_dt_department') . '</th>';
+    // $table .= '<th class="toggleable" id="th-department">' . _l('ticket_dt_department') . '</th>';
+    $table .= '<th class="toggleable" id="th-department">' . _l('Sector') . '</th>';
     $services_th_attrs = '';
     if (get_option('services') == 0) {
         $services_th_attrs = ' class="not_visible"';
     }
     $table .= '<th' . $services_th_attrs . '>' . _l('ticket_dt_service') . '</th>';
-    $table .= '<th class="toggleable" id="th-submitter">' . _l('ticket_dt_submitter') . '</th>';
+    $table .= '<th class="toggleable" id="th-submitter">' . _l('Customer') . '</th>';
     $table .= '<th class="toggleable" id="th-status">' . _l('ticket_dt_status') . '</th>';
+    $table .= '<th class="toggleable" id="th-equipment">' . _l('Equipment') . '</th>';
     $table .= '<th class="toggleable" id="th-priority">' . _l('ticket_dt_priority') . '</th>';
     $table .= '<th class="toggleable" id="th-last-reply">' . _l('ticket_dt_last_reply') . '</th>';
     $table .= '<th class="toggleable ticket_created_column" id="th-created">' . _l('ticket_date_created') . '</th>';
@@ -221,6 +223,27 @@ function get_ticket_form_accepted_mimes()
 
     return $all_form_ext;
 }
+
+
+function get_product_form_accepted_mimes()
+{
+    $product_allowed_extensions = get_option('product_attachments_file_extensions');
+
+    $_product_allowed_extensions = array_map(function ($ext) {
+        return trim($ext);
+    }, explode(',', $product_allowed_extensions));
+
+    $all_form_ext = str_replace([' '], '', $product_allowed_extensions);
+
+    if (is_array($_product_allowed_extensions)) {
+        foreach ($_product_allowed_extensions as $ext) {
+            $all_form_ext .= ',' . get_mime_by_extension($ext);
+        }
+    }
+
+    return $all_form_ext;
+}
+
 
 function ticket_message_save_as_predefined_reply_javascript()
 {

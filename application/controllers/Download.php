@@ -93,6 +93,7 @@ class Download extends App_Controller
     public function file($folder_indicator, $attachmentid = '')
     {
         $this->load->model('tickets_model');
+        $this->load->model('products_model');
         if ($folder_indicator == 'ticket') {
             if (is_logged_in()) {
                 $this->db->where('id', $attachmentid);
@@ -109,7 +110,24 @@ class Download extends App_Controller
                     $path = get_upload_path_by_type('ticket') . $ticketid . '/' . $attachment->file_name;
                 }
             }
-        } elseif ($folder_indicator == 'newsfeed') {
+        } 
+        elseif ($folder_indicator == 'product') {
+            if (is_logged_in()) {
+                $this->db->where('id', $attachmentid);
+                $attachment = $this->db->get(db_prefix() . 'product_attachments')->row();
+                if (!$attachment) {
+                    show_404();
+                }
+                $product   = $this->products_model->get_products($attachment->product_id);
+                $product_id = $attachment->product_id;
+                    if ($attachment->id != $attachmentid) {
+                        show_404();
+                    }
+                $path = get_upload_path_by_type('product') . $product_id . '/' . $attachment->file_name;
+            
+            }
+        }
+        elseif ($folder_indicator == 'newsfeed') {
             if (is_staff_logged_in()) {
                 if (!$attachmentid) {
                     show_404();

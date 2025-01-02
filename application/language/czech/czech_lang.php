@@ -2685,6 +2685,7 @@ $lang['settings_paymentmethod_mollie_api_key']                = 'API Klíč';
 $lang['settings_paymentmethod_authorize_api_transaction_key'] = 'API ID transakce';
 $lang['settings_paymentmethod_authorize_secret_key']          = 'Tajný klíč';
 $lang['leads_report_converted_notice']                        = 'Only leads that belongs in the default Customer status will be taken as converted leads, if the leads belongs to the default status client and its not converted to customer will be still counted as converted lead';
+$lang['enquiries_report_converted_notice']                    = 'Only enquiries thats belongs in the default status Client will be taken as converted enquiries, if the enquiries belongs to the default status client and its not converted to customer will be still counted as converted enquiry';
 $lang['payment_method']                                       = 'Platební metoda';
 $lang['payment_method_info']                                  = 'Některé platební brány podporují více/různé platební metody jako Kreditní kartu, PayPal, Bakovní převod.';
 

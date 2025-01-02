@@ -7,10 +7,10 @@
                 <div class="_buttons tw-mb-2 sm:tw-mb-4">
                 
                     <?php if (staff_can('create',  'fiscal_year')) { ?>
-                        <a href="<?php echo admin_url('fiscalyear/fiscalyear'); ?>"
+                        <a href="<?php echo admin_url('FiscalYear/fiscalyear'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
                             <i class="fa-regular fa-plus tw-mr-1"></i>
-                            <?php echo _l('New Fiscal Year'); ?>
+                            <?php echo _l('New Financial Year'); ?>
                         </a>
                     <?php } ?>
     
@@ -60,12 +60,12 @@
                                                             <div class="row-options">
                                                              
                                                                 <?php if (staff_can('edit',  'fiscal_year')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>fiscalyear/fiscalyear/<?php echo e($fiscal_year['id']); ?>" class="edit-item-group">
+                                                                | <a href="<?php echo admin_url(); ?>FiscalYear/fiscalyear/<?php echo e($fiscal_year['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('delete',  'fiscal_year')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>fiscalyear/delete_fiscal_year/<?php echo e($fiscal_year['id']); ?>"
+                                                                | <a href="<?php echo admin_url(); ?>FiscalYear/delete_fiscal_year/<?php echo e($fiscal_year['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>

@@ -17,7 +17,7 @@ defined('BASEPATH') or exit('No direct script access allowed');
 * environments.
 *
 */
-define('APP_BASE_URL', 'http://localhost/h-crm/');
+define('APP_BASE_URL', 'https://crm.codiro.co/');
 
 /*
 * --------------------------------------------------------------------------
@@ -43,17 +43,17 @@ define('APP_DB_HOSTNAME', 'localhost');
 /**
  * The username used to connect to the database
  */
-define('APP_DB_USERNAME', 'root');
+define('APP_DB_USERNAME', 'u739164482_crm');
 
 /**
  * The password used to connect to the database
  */
-define('APP_DB_PASSWORD', '');
+define('APP_DB_PASSWORD', '#M;yoX/>V6m');
 
 /**
  * The name of the database you want to connect to
  */
-define('APP_DB_NAME', 'h-crm');
+define('APP_DB_NAME', 'u739164482_crm');
 
 /**
  * @since  2.3.0

@@ -212,7 +212,8 @@
                                     <?php } ?>
                                     <?php echo form_hidden('ticketid', $ticket->ticketid); ?>
                                     <span class="ticket-label label label-default inline-block">
-                                        <?php echo _l('department') . ': ' . $ticket->department_name; ?>
+                                        <!-- <?php echo _l('department') . ': ' . $ticket->department_name; ?> -->
+                                        <?php echo _l('Sector') . ': ' . $ticket->department_name; ?>
                                     </span>
                                     <?php if ($ticket->assigned != 0) { ?>
                                     <span class="ticket-label label label-info inline-block">
@@ -409,7 +410,7 @@
                                         <?php echo render_input('subject', 'ticket_settings_subject', $ticket->subject); ?>
                                         <div class="form-group select-placeholder">
                                             <label for="contactid"
-                                                class="control-label"><?php echo _l('contact'); ?></label>
+                                                class="control-label"><?php echo _l('Customer'); ?></label>
                                             <select name="contactid" id="contactid" class="ajax-search"
                                                 data-width="100%" data-live-search="true"
                                                 data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>" <?php if (!$ticket->userid) {
@@ -469,6 +470,11 @@
                              } ?>
                                             </select>
                                         </div>
+
+                                <div class="form-group">
+                                    <?php echo render_input('equipment', 'Equipment', $ticket->equipment, 'text'); ?>
+                                </div>
+
                                         <div class="row">
                                             <div class="col-md-<?php if (get_option('services') == 1) {
                                  echo 6;
@@ -615,12 +621,14 @@
                                     }
                                 ?>
                                 </div>
-                                <?php if (count($ticket->attachments) > 0) {
+
+
+        <?php if (count($ticket->attachments) > 0) {
                echo '<hr />';
                foreach ($ticket->attachments as $attachment) {
                    $path     = get_upload_path_by_type('ticket') . $ticket->ticketid . '/' . $attachment['file_name'];
                    $is_image = is_image($path);
-
+                    
                    if ($is_image) {
                        echo '<div class="preview_image">';
                    } ?>
@@ -643,7 +651,9 @@
                    echo '<hr />'; ?>
                                 <?php
                }
-           } ?>
+    } ?>
+
+
                             </div>
                         </div>
                     </div>

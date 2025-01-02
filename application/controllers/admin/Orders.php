@@ -36,7 +36,7 @@ class Orders extends AdminController
 
         $current_year_id = get_current_fiscal_year_id();
         if($current_year_id == null){
-            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
       
@@ -68,7 +68,7 @@ class Orders extends AdminController
         }
         $current_year_id = get_current_fiscal_year_id();
         if($current_year_id == null){
-            set_alert('warning', _l('Current Fiscal Year Not Set'));
+            set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
 
@@ -90,7 +90,8 @@ class Orders extends AdminController
                     $productCode = $getProduct->code;
                     // Get the next sequence number
                     $next_sequence_no = $this->orders_model->get_next_sequence_no();
-                    $order_no = $productCode.$current_year.$next_sequence_no;
+                    $lastTwoDigits = substr($current_year, -2); // Extract the last two digits
+                    $order_no = $productCode.$lastTwoDigits.$next_sequence_no;
                     $data['order_no'] = $order_no;
                     $data['sequence_no'] = $next_sequence_no;
                 }

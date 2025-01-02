@@ -18,7 +18,14 @@
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('Action'); ?> 
                                 </dt>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->action); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
+                                <?php
+                                    $decodedString = html_entity_decode($sale_meeting->action);
+                                    $plainText = strip_tags($decodedString);
+                                    $formattedText = wordwrap($plainText, 120, "\n", true);
+                                ?>
+                                    <?php echo e($formattedText); ?>
+                                </dd>
                             </div>
 
                             <div class="sm:tw-col-span-1 project-overview-id">

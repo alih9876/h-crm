@@ -116,7 +116,6 @@
                               
 
                                 <?php $value = (isset($member) ? $member->email : ''); ?>
-                                
                                 <?php echo render_input('email', 'staff_add_edit_email', $value, 'email', ['autocomplete' => 'off']); ?>
                                 <?php $value = (isset($member) ? $member->designation : ''); ?>
                                 <?php echo render_input('designation', 'Designation', $value); ?>
@@ -253,6 +252,7 @@
                                         <?php } ?>
                                     </div>
                                 </div>
+
                                 <?php if (!isset($member) || is_admin() || !is_admin() && $member->admin == 0) { ?>
                                 <!-- fake fields are a workaround for chrome autofill getting the wrong fields -->
                                 <input type="text" class="fake-autofill-field" name="fakeusernameremembered" value=''
@@ -286,6 +286,8 @@
                                 </span>
                                 <?php } } ?>
                                 <?php } ?>
+
+                                
                             </div>
                             <div role="tabpanel" class="tab-pane" id="staff_permissions">
                                 <?php

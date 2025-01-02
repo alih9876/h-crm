@@ -42,8 +42,14 @@
                                                         <?php echo _l('Code'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Category'); ?>
+                                                        <?php echo _l('Type'); ?>
                                                     </th>
+                                                    <!-- <th>
+                                                        <?php echo _l('Quantity'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Amount'); ?>
+                                                    </th> -->
                                                 </tr>
                                             </thead>
                                             <tbody>
@@ -54,12 +60,17 @@
                                                         </td>
                                                     <td>
                                                     
-                                                            <span>
+                                                        <a
+                                                        href="<?php echo admin_url(); ?>products/view/<?php echo e($product['id']); ?>">
                                                             <?php echo e($product['name']); ?>
-                                                            </span>
+                                                        </a>
                                                      
                                                             <div class="row-options">
-                                                             
+                                                                <?php if (staff_can('view',  'products')) { ?>
+                                                                <a href="<?php echo admin_url(); ?>products/view/<?php echo e($product['id']); ?>" class="view-item-group">
+                                                                    <?php echo _l('view'); ?>
+                                                                </a>
+                                                                <?php } ?>
                                                                 <?php if (staff_can('edit',  'products')) { ?>
                                                                 | 
                                                                 <a href="<?php echo admin_url(); ?>products/product/<?php echo e($product['id']); ?>" class="edit-item-group">
@@ -88,6 +99,21 @@
                                                     <?php echo e($product['category_name']); ?>
                                                     </span>
                                                     </td>
+
+
+                                                    <!-- <td>
+                                                    <span>
+                                                    <?php echo e($product['quantity']?$product['quantity'].' Nos':''); ?>
+                                                    </span>
+                                                    </td>
+
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($product['amount']?$product['amount'].' Mil' : ''); ?>
+                                                    </span>
+                                                    </td> -->
+
 
                                                         
                                                    </tr>
@@ -118,7 +144,7 @@
                                     </button>
                                     <h4 class="modal-title" id="product_category_modal_label"><?php echo _l('New Product'); ?></h4>
                                 </div>
-                                <?php echo form_open($this->uri->uri_string().'/product', ['id' => 'product_form']); ?>
+                                <?php echo form_open_multipart($this->uri->uri_string().'/product', ['id' => 'product_form']); ?>
                                 <div class="modal-body">
                                 <div class="form-group">
                                                     <?php echo render_input('name', 'Name', isset($product) ? $product->name : '', 'text'); ?>
@@ -135,9 +161,9 @@
 
 
                                 <div class="form-group">
-                                        <label for="product_category_id" class="control-label"><?php echo _l('Category'); ?></label>
+                                        <label for="product_category_id" class="control-label"><?php echo _l('Type'); ?></label>
                                         <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
-                                        <option value=""><?php echo "Select Category"; ?></option>
+                                        <option value=""><?php echo "Select Type"; ?></option>
                                         <?php foreach($product_categories as $category){
 
                                             ?>
@@ -149,6 +175,50 @@
 
                      
                             
+
+                                <!-- <div class="form-group">
+                                                <?php echo render_input('quantity', 'Quantity', isset($product) ? $product->quantity : '', 'number'); ?>
+                                          
+                                </div>
+
+
+
+                                <div class="form-group">
+                                                <?php echo render_input('amount', 'Amount', isset($product) ? $product->amount : '', 'number'); ?>
+                                          
+                                </div> -->
+
+
+                                <div class="form-group">
+                                    <p class="bold"><?php echo _l('Description'); ?></p>
+                                <?php
+                                        // onclick and onfocus used for convert ticket to task too
+                                    echo render_textarea('description', '', (isset($product) ? $product->description : ''), ['rows' => 6, 'placeholder' => _l('Add Description'), 'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($product) || isset($product) && $product->description == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')], [], 'no-mbot', 'tinymce-task'); ?>
+                                              
+                                </div>
+
+                            <div class="row attachments">
+                                <div class="attachment">
+                                    <div class="form-group">
+                                                    <label for="attachment"
+                                                        class="control-label"><?php echo _l('Attachments'); ?></label>
+                                                    <div class="input-group">
+                                                        <input type="file"
+                                                            extension="<?php echo str_replace(['.', ' '], '', get_option('product_attachments_file_extensions')); ?>"
+                                                            filesize="<?php echo file_upload_max_size(); ?>"
+                                                            class="form-control" name="attachments[0]"
+                                                            accept="<?php echo get_product_form_accepted_mimes(); ?>">
+                                                        <span class="input-group-btn">
+                                                            <button class="btn btn-default add_more_attachments"
+                                                                data-max="<?php echo get_option('maximum_allowed_product_attachments'); ?>"
+                                                                type="button"><i class="fa fa-plus"></i></button>
+                                                        </span>
+                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                                     
+
                                 </div>
                                 <div class="modal-footer">
                                     <button type="button" class="btn btn-default" data-dismiss="modal"><?php echo _l('close'); ?></button>

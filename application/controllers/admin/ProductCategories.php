@@ -43,7 +43,7 @@ class ProductCategories extends AdminController
         }
         $data['summary']  = get_leads_summary();
         $data['product_categories']  = $this->product_categories_model->get_categories();
-        $data['title']    = _l('Product Categories');
+        $data['title']    = _l('Product Types');
         $data['table'] = App_table::find('product_categories');
         // in case accesed the url leads/index/ directly with id - used in search
         $data['product_category_id']   = $id;
@@ -81,13 +81,13 @@ class ProductCategories extends AdminController
                 // $isExists = $this->product_categories_model->is_exists($category_name);
                 // if($isExists){
                 //     set_alert('warning', _l('Category With Given Name Already Exists'));
-                //     redirect(admin_url('productcategories'));
+                //     redirect(admin_url('ProductCategories'));
                 // }
             
                 $id = $this->product_categories_model->add_category($data);
                 if ($id) {
-                    set_alert('success', _l('added_successfully', _l('Product Category')));
-                    redirect(admin_url('productcategories'));
+                    set_alert('success', _l('added_successfully', _l('Product Type')));
+                    redirect(admin_url('ProductCategories'));
                 }
             } 
             else {      // EDIT CASE
@@ -99,13 +99,13 @@ class ProductCategories extends AdminController
                 $success = $this->product_categories_model->update_category($data, $id);
              
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('Product Category')));
+                    set_alert('success', _l('updated_successfully', _l('Product Type')));
                 }
-                redirect(admin_url('productcategories'));
+                redirect(admin_url('ProductCategories'));
             }
         }
         if ($id == '') {
-            $title                            = _l('add_new', _l('Product Category'));
+            $title                            = _l('add_new', _l('Product Type'));
             if ($this->input->get('via_estimate_id')) {
                 $this->load->model('estimates_model');
             }
@@ -113,7 +113,7 @@ class ProductCategories extends AdminController
         else 
         {
             $data['product_category']  = $this->product_categories_model->get_categories($id);
-            $title                   = _l('edit', _l('Product Category'));
+            $title                   = _l('edit', _l('Product Type'));
         }
 
         if ($this->input->get('customer_id')) {
@@ -135,19 +135,19 @@ class ProductCategories extends AdminController
             $success1 = $this->product_categories_model->has_products($product_category_id);
           
             if($success1){
-                set_alert('warning', _l('Given Category Has Its Related Products Present. Delete Them First'));
-                redirect(admin_url('productcategories'));
+                set_alert('warning', _l('Given Product Type Has Its Related Products Present. Delete Them First'));
+                redirect(admin_url('ProductCategories'));
             }
             $success2 = $this->product_categories_model->delete_category($product_category_id);
   
             if ($success2) {
-                set_alert('success', _l('deleted', _l('Product Category')));
+                set_alert('success', _l('deleted', _l('Product Type')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
-                redirect(admin_url('productcategories'));
+                redirect(admin_url('ProductCategories'));
             } 
             else {
-                set_alert('warning', _l('problem_deleting', _l('Product Category')));
-                redirect(admin_url('productcategories'));
+                set_alert('warning', _l('problem_deleting', _l('Product Type')));
+                redirect(admin_url('ProductCategories'));
             }
         }
     }

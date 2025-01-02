@@ -9,11 +9,13 @@ class Tickets extends AdminController
 {
     public function __construct()
     {
+       
         parent::__construct();
         if (get_option('access_tickets_to_none_staff_members') == 0 && !is_staff_member()) {
             redirect(admin_url());
         }
         $this->load->model('tickets_model');
+        check_current_fiscal_year_id();
     }
 
     public function index($status = '', $userid = '')
@@ -65,9 +67,16 @@ class Tickets extends AdminController
 
     public function add($userid = false)
     {
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+
         if ($this->input->post()) {
             $data            = $this->input->post();
             $data['message'] = html_purify($this->input->post('message', false));
+            $data['fiscal_year_id'] = $current_year_id;
             $id              = $this->tickets_model->add($data, get_staff_user_id());
             if ($id) {
                 set_alert('success', _l('new_ticket_added_successfully', $id));

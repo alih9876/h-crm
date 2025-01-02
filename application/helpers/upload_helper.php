@@ -725,6 +725,8 @@ function handle_ticket_attachments($ticketid, $index_name = 'attachments')
     $path           = get_upload_path_by_type('ticket') . $ticketid . '/';
     $uploaded_files = [];
 
+  
+
     if (isset($_FILES[$index_name])) {
         _file_attachments_index_fix($index_name);
 
@@ -771,6 +773,77 @@ function handle_ticket_attachments($ticketid, $index_name = 'attachments')
  * Check for company logo upload
  * @return boolean
  */
+
+
+
+
+ function handle_product_attachments($product_id, $index_name = 'attachments')
+{
+
+    // $hookData = hooks()->apply_filters('before_handle_product_attachment', [
+    //     'product_id' => $product_id,
+    //     'index_name' => $index_name,
+    //     'uploaded_files' => [],
+    //     'handled_externally' => false, // e.g. module upload to s3
+    //     'files' => $_FILES
+    // ]);
+
+    // if ($hookData['handled_externally']) {
+    //     return count($hookData['uploaded_files']) > 0 ? $hookData['uploaded_files'] : false;
+    // }
+
+    $path           = get_upload_path_by_type('product') . $product_id . '/';
+    $uploaded_files = [];
+
+ 
+    if (isset($_FILES[$index_name])) {
+        _file_attachments_index_fix($index_name);
+     
+        for ($i = 0; $i < count($_FILES[$index_name]['name']); $i++) {
+            hooks()->do_action('before_upload_product_attachment', $product_id);
+
+          
+            if ($i <= get_option('maximum_allowed_product_attachments')) {
+                // Get the temp file path
+                $tmpFilePath = $_FILES[$index_name]['tmp_name'][$i];
+                // Make sure we have a filepath
+                if (!empty($tmpFilePath) && $tmpFilePath != '') {
+                    // Getting file extension
+                    $extension = strtolower(pathinfo($_FILES[$index_name]['name'][$i], PATHINFO_EXTENSION));
+
+                    $allowed_extensions = explode(',', get_option('product_attachments_file_extensions'));
+                    $allowed_extensions = array_map('trim', $allowed_extensions);
+                    // Check for all cases if this extension is allowed
+                    if (!in_array('.' . $extension, $allowed_extensions)) {
+                        continue;
+                    }
+                    _maybe_create_upload_path($path);
+                    $filename    = unique_filename($path, $_FILES[$index_name]['name'][$i]);
+                    $newFilePath = $path . $filename;
+                    // Upload the file into the temp dir
+                 
+                    if (move_uploaded_file($tmpFilePath, $newFilePath)) {
+                        array_push($uploaded_files, [
+                                'file_name' => $filename,
+                                'filetype'  => $_FILES[$index_name]['type'][$i],
+                                ]);
+                    }
+                }
+            }
+        }
+    }
+
+   
+    if (count($uploaded_files) > 0) {
+        return $uploaded_files;
+    }
+
+    return false;
+}
+
+
+
+
 function handle_company_logo_upload()
 {
     $logoIndex = ['logo', 'logo_dark'];
@@ -1338,6 +1411,11 @@ function get_upload_path_by_type($type)
         break;
         case 'ticket':
         $path = TICKET_ATTACHMENTS_FOLDER;
+
+        break;
+        case 'product':
+        $path = PRODUCT_ATTACHMENTS_FOLDER;
+
 
         break;
         case 'contact_profile_images':

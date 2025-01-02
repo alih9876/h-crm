@@ -7,15 +7,15 @@
                 <div class="_buttons tw-mb-2 sm:tw-mb-4">
                 
                     <?php if (staff_can('create',  'product_categories')) { ?>
-                        <!-- <a href="<?php echo admin_url('productcategories/productcategory'); ?>"
+                        <!-- <a href="<?php echo admin_url('ProductCategories/productcategory'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
                             <i class="fa-regular fa-plus tw-mr-1"></i>
-                            <?php echo _l('New Product Category'); ?>
+                            <?php echo _l('New Product Type'); ?>
                         </a> -->
 
                         <a href="#product_category_modal" data-toggle="modal" class="btn btn-primary pull-left display-block mright5">
                         <i class="fa-regular fa-plus tw-mr-1"></i>
-                        <?php echo _l('New Product Category'); ?>
+                        <?php echo _l('New Product Type'); ?>
                         </a>
                     <?php } ?>
     
@@ -57,12 +57,12 @@
                                                              
                                                                 <?php if (staff_can('edit',  'product_categories')) { ?>
                                                                 | 
-                                                                <a href="<?php echo admin_url(); ?>productcategories/productcategory/<?php echo e($category['id']); ?>" class="edit-item-group">
+                                                                <a href="<?php echo admin_url(); ?>ProductCategories/productcategory/<?php echo e($category['id']); ?>" class="edit-item-group">
                                                                     <?php echo _l('edit'); ?>
                                                                 </a>
                                                                 <?php } ?>
                                                                 <?php if (staff_can('delete',  'product_categories')) { ?>
-                                                                | <a href="<?php echo admin_url(); ?>productcategories/delete_category/<?php echo e($category['id']); ?>"
+                                                                | <a href="<?php echo admin_url(); ?>ProductCategories/delete_category/<?php echo e($category['id']); ?>"
                                                                     class="delete-item-group _delete text-danger">
                                                                     <?php echo _l('delete'); ?>
                                                                 </a>
@@ -97,7 +97,7 @@
                                     <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                                         <span aria-hidden="true">&times;</span>
                                     </button>
-                                    <h4 class="modal-title" id="product_category_modal_label"><?php echo _l('New Product Category'); ?></h4>
+                                    <h4 class="modal-title" id="product_category_modal_label"><?php echo _l('New Product Type'); ?></h4>
                                 </div>
                                 <?php echo form_open($this->uri->uri_string().'/productcategory', ['id' => 'product_category_form']); ?>
                                 <div class="modal-body">

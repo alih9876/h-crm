@@ -5,9 +5,10 @@ defined('BASEPATH') or exit('No direct script access allowed');
 $this->ci->load->model('gdpr_model');
 $this->ci->load->model('leads_model');
 $this->ci->load->model('fiscal_year_model');
+$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 $this->ci->load->model('staff_model');
 $statuses = $this->ci->leads_model->get_status();
-$fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
+
 
 if (is_gdpr() && get_option('gdpr_enable_consent_for_leads') == '1') {
     $consent_purposes = $this->ci->gdpr_model->get_consent_purposes();

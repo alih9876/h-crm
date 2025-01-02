@@ -56,9 +56,11 @@ class Dashboard extends AdminController
         add_calendar_assets();
         $this->load->model('utilities_model');
         $this->load->model('estimates_model');
+        $this->load->model('sale_pipelines_model');
         $data['estimate_statuses'] = $this->estimates_model->get_statuses();
 
         $this->load->model('proposals_model');
+        $this->load->model('staff_model');
         $data['proposal_statuses'] = $this->proposals_model->get_statuses();
 
         $wps_currency = 'undefined';
@@ -82,7 +84,16 @@ class Dashboard extends AdminController
         if (is_admin()) {
             $data['tickets_report'] = (new app\services\TicketsReportByStaff())->filterBy('this_month');
         }
-
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+        $sale_members = $this->staff_model->get();
+        $data['sales_members'] = $sale_members;
+        $data['sales_pipelines']  = $this->sale_pipelines_model->get_pipelines('',[],$current_year_id);
+        // print_r($data['sales_members']);
+        // exit;
         $data = hooks()->apply_filters('before_dashboard_render', $data);
         $this->load->view('admin/dashboard/dashboard', $data);
     }

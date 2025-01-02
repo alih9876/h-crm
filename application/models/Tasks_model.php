@@ -414,6 +414,34 @@ class Tasks_model extends App_Model
         return $this->db->get(db_prefix() . 'tasks')->result_array();
     }
 
+    public function add_sale_review_task($data, $assignees = array())
+    {
+       
+        $data = hooks()->apply_filters('before_add_task', $data);
+
+        $this->db->insert(db_prefix() . 'tasks', $data);
+        $insert_id = $this->db->insert_id();
+        if ($insert_id) {
+                if (isset($assignees)) {
+                    foreach ($assignees as $staff_id) {
+                        $this->add_task_assignees([
+                            'taskid'   => $insert_id,
+                            'assignee' => $staff_id,
+                        ]);
+                    }
+                }
+         
+             
+            log_activity('New Task Added [ID:' . $insert_id . ', Name: ' . $data['name'] . ']');
+            hooks()->do_action('after_add_task', $insert_id);
+            return $insert_id;
+        }
+
+        return false;
+    }
+
+
+
     /**
      * Add new staff task
      * @param array $data task $_POST data
@@ -492,7 +520,8 @@ class Tasks_model extends App_Model
 
         if (is_client_logged_in() || $clientRequest) {
             $data['visible_to_client'] = 1;
-        } else {
+        } 
+        else {
             if (isset($data['visible_to_client'])) {
                 $data['visible_to_client'] = 1;
             } else {
@@ -659,6 +688,59 @@ class Tasks_model extends App_Model
             hooks()->do_action('after_add_task', $insert_id);
 
             return $insert_id;
+        }
+
+        return false;
+    }
+
+
+
+
+
+    public function delete_task_assignees($data){
+        $assignData = [
+            'taskid'  => $data['taskid'],
+        ];
+        $this->db->where('taskid', $assignData['taskid']);
+        $this->db->delete(db_prefix() . 'task_assigned');
+        if ($this->db->affected_rows() > 0) {
+            return true;
+        }
+        else{
+            return false;
+        }
+    }
+
+    public function update_sale_review_task($data, $id, $assignees = array())
+    {
+        $affectedRows      = 0;
+
+        $data = hooks()->apply_filters('before_update_task', $data, $id);
+
+        $this->db->where('id', $id);
+        $this->db->update(db_prefix() . 'tasks', $data);
+        if ($this->db->affected_rows() > 0) {
+            $affectedRows++;
+        }
+
+        if ($affectedRows > 0) {
+            if (isset($assignees)) {
+                $this->delete_task_assignees([
+                    'taskid'   => $id,
+                ]);
+
+              
+                foreach ($assignees as $staff_id) {
+                    $this->add_task_assignees([
+                        'taskid'   => $id,
+                        'assignee' => $staff_id,
+                    ]);
+                }
+            }
+            hooks()->do_action('after_update_task', $id);
+            log_activity('Task Updated [ID:' . $id . ', Name: ' . $data['name'] . ']');
+
+            return true;
         }
 
         return false;
