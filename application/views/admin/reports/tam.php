@@ -34,13 +34,21 @@
                         <thead>
                             <tr>
                                 <th><?php echo _l('A'); ?></th>
-                                <th colspan="9"><?php echo _l('Sugar'); ?></th>
+                                <th><?php echo _l('Sugar'); ?></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td rowspan="2">1</td>
-                                <td rowspan="2">Indus Sugar Mills</td>
+                                <td>1</td>
+                                <td>Indus Sugar Mills</td>
                                 <td>Crane 50 Ton</td>
                                 <td>180</td>
                                 <td>100.00%</td>
@@ -51,6 +59,8 @@
                                 <td></td>
                             </tr>
                             <tr>
+                                <td></td>
+                                <td></td>
                                 <td>Four Roller Mills 52"x104" (Qty: 02 Nos.)</td>
                                 <td>180</td>
                                 <td>100.00%</td>
@@ -61,14 +71,16 @@
                                 <td></td>
                             </tr>
                             <tr>
-                                <th colspan="3"><?php echo _l('Sub Total Value of A (PKR)		'); ?></th>
-                                <th> 23,842 </th>
-                                <th></th>
-                                <th></th>
-                                <th>659</th>
-                                <th>1360</th>
-                                <th>887</th>
-                                <th></th>
+                                <td></td>
+                                <td><?php echo _l('Sub Total Value of A (PKR)'); ?></td>
+                                <td></td>
+                                <td> 23,842 </td>
+                                <td></td>
+                                <td></td>
+                                <td>659</td>
+                                <td>1360</td>
+                                <td>887</td>
+                                <td></td>
                             </tr>
                         </tbody>
 
@@ -76,13 +88,21 @@
                         <thead>
                             <tr>
                                 <th><?php echo _l('B'); ?></th>
-                                <th colspan="9"><?php echo _l('Sugar'); ?></th>
+                                <th><?php echo _l('Sugar'); ?></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td rowspan="2">1</td>
-                                <td rowspan="2">Indus Sugar Mills</td>
+                                <td>1</td>
+                                <td>Indus Sugar Mills</td>
                                 <td>Crane 50 Ton</td>
                                 <td>180</td>
                                 <td>100.00%</td>
@@ -93,6 +113,8 @@
                                 <td></td>
                             </tr>
                             <tr>
+                                <td></td>
+                                <td></td>
                                 <td>Four Roller Mills 52"x104" (Qty: 02 Nos.)</td>
                                 <td>180</td>
                                 <td>100.00%</td>
@@ -103,18 +125,20 @@
                                 <td></td>
                             </tr>
                             <tr>
-                                <th colspan="3"><?php echo _l('Sub Total Value of A (PKR)		'); ?></th>
-                                <th> 23,842 </th>
-                                <th></th>
-                                <th></th>
-                                <th>659</th>
-                                <th>1360</th>
-                                <th>887</th>
-                                <th></th>
+                                <td></td>
+                                <td><?php echo _l('Sub Total Value of A (PKR)		'); ?></td>
+                                <td></td>
+                                <td> 23,842 </td>
+                                <td></td>
+                                <td></td>
+                                <td>659</td>
+                                <td>1360</td>
+                                <td>887</td>
+                                <td></td>
                             </tr>
                         </tbody>
                         
-                        <tfoot>
+                        <!-- <tfoot>
                             <tr>
                                 <th colspan="3"><?php echo _l('Total Value of A to H (PKR)'); ?>
                                 </th>
@@ -126,7 +150,7 @@
                                 <th>887</th>
                                 <th></th>
                             </tr>
-                        </tfoot>
+                        </tfoot> -->
                     </table>
                 </div>
             </div>

@@ -39,10 +39,9 @@
 
                         <tbody>
                             <tr>
-                                <td rowspan="3">1</td>
-                                <td rowspan="3">Sher Muhammad</td>
+                                <td>1</td>
+                                <td>Sher Muhammad</td>
                                 <td>Powerplant</td>
-                                <td></td>
                                 <td></td>
                                 <td></td>
                                 <td></td>
@@ -51,6 +50,8 @@
                                 <td></td>
                             </tr>
                             <tr>
+                                <td></td>
+                                <td></td>
                                 <td>General Commercial</td>
                                 <td></td>
                                 <td></td>
@@ -60,6 +61,8 @@
                                 <td></td>
                             </tr>
                             <tr>
+                                <td></td>
+                                <td></td>
                                 <td>Exports</td>
                                 <td>1</td>
                                 <td>0</td>
