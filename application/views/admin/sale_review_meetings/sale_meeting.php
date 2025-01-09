@@ -53,13 +53,8 @@
                                                         <div class="clearfix"></div>
                                     <select name="completion_status" id="completion_status" class="selectpicker" data-live-search="true" data-width="100%"
                                                 data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                                            
-                                <option value="<?php echo e('Overdue'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Overdue')) {
-                                    echo 'selected';
-                                } ?>>
-                                <?php echo e("Overdue"); ?>
-                                </option>
-
+                                  
+                                                
                                 <option value="<?php echo e('Open'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Open')) {
                                     echo 'selected';
                                 } ?>>
@@ -71,6 +66,15 @@
                                 } ?>>
                                 <?php echo e("Closed"); ?>
                                 </option>
+                                
+
+                                <option value="<?php echo e('Overdue'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Overdue')) {
+                                    echo 'selected';
+                                } ?>>
+                                <?php echo e("Overdue"); ?>
+                                </option>
+
+                             
 
                                           
                                     </select>

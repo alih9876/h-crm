@@ -14,15 +14,83 @@ class SaleReviewMeetings extends AdminController
     public function __construct()
     {
         parent::__construct();
-     
+        $this->load->model('sale_review_meetings_model');
+        $this->check_sale_meetings_status();
         check_current_fiscal_year_id();
         $this->load->library('session'); // Ensure the session library is loaded
-        $this->load->model('sale_review_meetings_model');
+     
         $this->load->model('projects_model');
         $this->load->model('currencies_model');
         $this->load->model('departments_model');
         $this->load->helper('date');
     }
+
+
+    public function check_sale_meetings_status(){
+        $today_date = date('Y-m-d');
+        $current_year_id = get_current_fiscal_year_id();
+        if($current_year_id == null){
+            set_alert('warning', _l('Current Financial Year Not Set'));
+            redirect(admin_url('settings'));
+        }
+        $sale_meetings  = $this->sale_review_meetings_model->get_due_sale_meetings($today_date,$current_year_id);
+        if(!empty($sale_meetings)){
+            foreach ($sale_meetings as $key => $meeting) {
+                if($meeting['rev_deadline']){ // Means deadline date comes but meeting still has revision deadline ahead so change its status to overdue
+                    $completion_status = _l('Overdue');
+                }
+                else{
+                    $completion_status = _l('Closed');
+                }
+                $data['completion_status'] = $completion_status;
+                $update_sale_meeting_status  = $this->sale_review_meetings_model->update_due_sale_meeting_status($data,$meeting['id']);
+             
+            }
+            return true;
+        }
+        else{
+            return false;
+        }
+     
+    }
+
+    public function filter_index($id = '')
+{
+    close_setup_menu();
+
+    if (!is_staff_member()) {
+        access_denied('SaleReviewMeetings');
+    }
+
+    // Load your model
+    $this->load->model('sale_review_meetings_model');
+
+    $current_year_id = get_current_fiscal_year_id();
+    if($current_year_id == null){
+        set_alert('warning', _l('Current Financial Year Not Set'));
+        redirect(admin_url('settings'));
+    }
+    
+    // Get filter value from GET request
+    $completion_status = $this->input->get('completion_status', true);
+
+ 
+
+    // Pass filter value to the view to maintain selection
+    $data['completion_status'] = $completion_status;
+
+    $data['sale_meetings']  = $this->sale_review_meetings_model->get_sale_meetings('',[],$current_year_id,$completion_status);
+    
+    $data['title']    = _l('Sale Review Meetings');
+    $data['table'] = App_table::find('sale_review_meetings');
+
+    $data['sale_review_meeting_id']   = $id;
+    $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
+     $this->session->userdata('leads_kanban_view') == 'true';
+     
+    $this->load->view('admin/sale_review_meetings/manage_sale_meetings', $data);
+}
+
 
     /* List all leads */
     public function index($id = '')
@@ -131,7 +199,33 @@ class SaleReviewMeetings extends AdminController
                     redirect(admin_url('settings'));
                 }
                 $data['fiscal_year_id'] = $current_year_id;
-             
+                $date = $data['date'];
+                $deadline = $data['deadline'];
+                $rev_deadline = $data['rev_deadline'];
+
+                if($deadline){     
+                    $datetimeDeadLine = new DateTime($deadline);
+                    $datetimeDate = new DateTime($date);
+                    if ($datetimeDeadLine <= $datetimeDate) {
+                        set_alert('warning', _l('Deadline Date must be greater than due date'));
+                        redirect(admin_url('SaleReviewMeetings/salereviewmeeting'));
+                    } 
+                    if($rev_deadline){
+                        $datetimeRevDeadLine = new DateTime($rev_deadline);
+                        if ($datetimeRevDeadLine <= $datetimeDeadLine) {
+                            set_alert('warning', _l('Revision Deadline Date must be greater than deadline date'));
+                            redirect(admin_url('SaleReviewMeetings/salereviewmeeting'));
+                        } 
+                    }
+                }
+                else{
+                    if($rev_deadline){
+                        set_alert('warning', _l('Revision Deadline Date can not be entered as deadline date is not mentioned'));
+                        redirect(admin_url('SaleReviewMeetings/salereviewmeeting'));
+                    }
+                }
+              
+              
                 $id = $this->sale_review_meetings_model->add_sale_review_meeting($data);
                 // $id = 7;
                 if ($id) {
@@ -212,6 +306,31 @@ class SaleReviewMeetings extends AdminController
                 //     set_alert('warning', _l('Please Select At Least One Visit Member'));
                 //     redirect(admin_url('visitplans/visitplan/'.$id));
                 // }
+                $date = $data['date'];
+                $deadline = $data['deadline'];
+                $rev_deadline = $data['rev_deadline'];
+                if($deadline){     
+                    $datetimeDeadLine = new DateTime($deadline);
+                    $datetimeDate = new DateTime($date);
+                    if ($datetimeDeadLine <= $datetimeDate) {
+                        set_alert('warning', _l('Deadline Date must be greater than due date'));
+                        redirect(admin_url('SaleReviewMeetings/salereviewmeeting/'.$id));
+                    } 
+                    if($rev_deadline){
+                        $datetimeRevDeadLine = new DateTime($rev_deadline);
+                        if ($datetimeRevDeadLine <= $datetimeDeadLine) {
+                            set_alert('warning', _l('Revision Deadline Date must be greater than deadline date'));
+                            redirect(admin_url('SaleReviewMeetings/salereviewmeeting/'.$id));
+                        } 
+                    }
+                }
+                else{
+                    if($rev_deadline){
+                        set_alert('warning', _l('Revision Deadline Date can not be entered as deadline date is not mentioned'));
+                        redirect(admin_url('SaleReviewMeetings/salereviewmeeting/'.$id));
+                    }
+                }
+
                 $success = $this->sale_review_meetings_model->update_sale_review_meeting($data, $id);
                 if ($success) {
                     ///////////////////////////////////////////////////////////

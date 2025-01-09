@@ -16,7 +16,7 @@ class Sale_review_meetings_model extends App_Model
      * @param  string $id Optional - leadid
      * @return mixed
      */
-    public function get_sale_meetings($id = '', $where = [],$current_year_id = null)
+    public function get_sale_meetings($id = '', $where = [],$current_year_id = null,$completion_status = '')
     {
         $this->db->select('*,' . db_prefix() . 'sale_review_meetings.action, ' . db_prefix() . 'sale_review_meetings.id,'.db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
         $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meetings.staff_id', 'left');
@@ -28,9 +28,42 @@ class Sale_review_meetings_model extends App_Model
             $sale_review_meeting = $this->db->get(db_prefix() . 'sale_review_meetings')->row();
             return $sale_review_meeting;
         }
+        if($completion_status != ''){
+            $this->db->where(db_prefix() . 'sale_review_meetings.completion_status', $completion_status);
+        }
         $this->db->where(db_prefix() . 'sale_review_meetings.fiscal_year_id', $current_year_id);
         return $this->db->get(db_prefix() . 'sale_review_meetings')->result_array();
     }
+
+
+
+    public function get_due_sale_meetings($today_date, $current_year_id = null)
+    {
+        $this->db->select('*,' . db_prefix() . 'sale_review_meetings.action, ' . db_prefix() . 'sale_review_meetings.id,'.db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meetings.staff_id', 'left');
+      
+      
+        $this->db->where(db_prefix() . 'sale_review_meetings.deadline', $today_date);
+        $this->db->where(db_prefix() . 'sale_review_meetings.fiscal_year_id', $current_year_id);
+        return $this->db->get(db_prefix() . 'sale_review_meetings')->result_array();
+    }
+
+    public function update_due_sale_meeting_status($data,$id)
+    {
+      
+
+        $this->db->where('id', $id);
+        $this->db->update(db_prefix() . 'sale_review_meetings', $data);
+        $update_id = $id;
+      
+        if ($update_id) {
+         
+            return $update_id;
+        }
+       
+        return false;
+    }
+
 
 
     public function get_meeting_updates($id = '', $where = [])

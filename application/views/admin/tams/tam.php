@@ -22,31 +22,63 @@
                    
                         <div>
                                 <div class="col-md-12">
+                                    <div class="f_client_id">
                                     <div class="form-group select-placeholder">
-                                            <label for="clientid"
-                                                class="control-label"><?php echo _l('Customer'); ?></label>
-                                            <select id="clientid" name="clientid" data-live-search="true" data-width="100%"
-                                                class="ajax-search"
-                                                data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                                                <?php $selected = (isset($tam) ? $tam->customer_id : '');
-                                     if ($selected == '') {
-                                         $selected = (isset($customer_id) ? $customer_id: '');
-                                     }
-                                     if ($selected != '') {
-                                         $rel_data = get_relation_data('customer', $selected);
-                                         $rel_val  = get_relation_values($rel_data, 'customer');
-                                         echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
-                                     } ?>
-                                            </select>
+                                                <label for="clientid"
+                                                    class="control-label"><?php echo _l('estimate_select_customer'); ?></label>
+                                                <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search
+                                                <?php if (isset($tam) && empty($tam->customer_id)) {
+                                        echo ' customer-removed';
+                                    } ?>" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                                    <?php $selected = (isset($tam) ? $tam->customer_id : '');
+                                         if ($selected == '') {
+                                             $selected = (isset($customer_id) ? $customer_id: '');
+                                         }
+                                         if ($selected != '') {
+                                             $rel_data = get_relation_data('customer', $selected);
+                                             $rel_val  = get_relation_values($rel_data, 'customer');
+                                             echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
+                                         } ?>
+                                                </select>
                                     </div>
+                                </div>
                                 </div>
 
                         </div>
 
 
+
+
                         <div>
                                 <div class="col-md-12">
-                                    <?php echo render_select_with_input_group('item_id', $items, ['id', 'description'], 'Item', $tam->item_id, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_item();return false;"><i class="fa fa-plus"></i></a></div>'); ?>
+                                      <div class="form-group select-placeholder projects-wrapper
+                                <?php if ((!isset($tam)) || (isset($tam) && !customer_has_projects($tam->customer_id))) 
+                                    {
+                                      
+                                     echo (isset($customer_id) && (!isset($project_id) || !$project_id)) ? ' hide' : '';
+                                    } 
+                                ?>"
+                                    >
+                                    <label for="project_id"><?php echo _l('project'); ?></label>
+                                    <div id="project_ajax_search_wrapper">
+                                            <select name="project_id" id="project_id" class="projects ajax-search" data-live-search="true"
+                                                        data-width="100%" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                                        <?php
+                                             if (!isset($project_id)) {
+                                             
+                                                 $project_id = '';
+                                             }
+                                              if (isset($tam) && $tam->item_id) {
+                                           
+                                                  $project_id = $tam->item_id;
+                                              }
+                                              if ($project_id) {
+                                                  echo '<option value="' . $project_id . '" selected>' . e(get_project_name_by_id($project_id)) . '</option>';
+                                              }
+                                            ?>
+                                            </select>
+                                    </div>
+                                </div>
                                 </div>
 
                         </div>
@@ -180,7 +212,7 @@ $(function() {
 
     appValidateForm($('form'), {
         clientid: 'required',
-        item_id: 'required',
+        project_id: 'required',
         tam :'required',
         chances_of_orders :'required',
         success_chances_hmc :'required',

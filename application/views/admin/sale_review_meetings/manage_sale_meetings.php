@@ -5,7 +5,7 @@
     <div class="content">
         <div class="row">
             <div class="col-md-12">
-                <div class="_buttons tw-mb-2 sm:tw-mb-4">
+                <div class="_buttons tw-mb-2 sm:tw-mb-4 ">
                     <?php if (staff_can('create', 'sale_review_meetings')) { ?>
                         <a href="<?php echo admin_url('SaleReviewMeetings/salereviewmeeting'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
@@ -13,10 +13,22 @@
                             <?php echo _l('New Sale Review Meeting'); ?>
                         </a>
                     <?php } ?>
-                    <div class="row">
-                    </div>
+
+
+                    <form align="right" method="get" action="<?= admin_url('SaleReviewMeetings/filter_index') ?>">
+                        <label for="completion_status">Completion Status:</label>
+                        <select name="completion_status" id="completion_status" onchange="this.form.submit()">
+                            <option value="">All</option>
+                            <option value="Open" <?= (isset($_GET['completion_status']) && $_GET['completion_status'] == 'Open') ? 'selected' : '' ?>>Open</option>
+                            <option value="Closed" <?= (isset($_GET['completion_status']) && $_GET['completion_status'] == 'Closed') ? 'selected' : '' ?>>Closed</option>
+                            <option value="Overdue" <?= (isset($_GET['completion_status']) && $_GET['completion_status'] == 'Overdue') ? 'selected' : '' ?>>Overdue</option>
+                        </select>
+                    </form>
                     <div class="clearfix"></div>
                 </div>
+
+                   
+
                 <div class="<?php echo $isKanBan ? '' : 'panel_s'; ?>">
                     <div class="<?php echo $isKanBan ? '' : 'panel-body'; ?>">
                         <div class="tab-content">

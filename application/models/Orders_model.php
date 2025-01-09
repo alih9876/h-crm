@@ -18,7 +18,7 @@ class Orders_model extends App_Model
      */
     public function get_orders($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'orders.id, ' . db_prefix() . 'orders.order_no, ' . db_prefix() . 'orders.sequence_no,'.db_prefix() . 'products.name as product_name,' . db_prefix() . 'leads.name as lead_name,' . db_prefix() . 'proposals.subject as proposal_subject,' . db_prefix() . 'contacts.firstname as client_first_name,' . db_prefix() . 'contacts.lastname as client_last_name,' . db_prefix() . 'projects.name as project_name');
+        $this->db->select('*,' . db_prefix() . 'orders.id,' . db_prefix() . 'orders.client_id,' . db_prefix() . 'orders.project_id, ' . db_prefix() . 'orders.order_no, ' . db_prefix() . 'orders.sequence_no,'.db_prefix() . 'products.name as product_name,' . db_prefix() . 'leads.name as lead_name,' . db_prefix() . 'proposals.subject as proposal_subject,' . db_prefix() . 'contacts.firstname as client_first_name,' . db_prefix() . 'contacts.lastname as client_last_name,' . db_prefix() . 'projects.name as project_name');
         $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'orders.product_id', 'left');
         $this->db->join(db_prefix() . 'leads', db_prefix() . 'leads.id=' . db_prefix() . 'orders.lead_id', 'left');
         $this->db->join(db_prefix() . 'proposals', db_prefix() . 'proposals.id=' . db_prefix() . 'orders.proposal_id', 'left');
@@ -79,7 +79,7 @@ class Orders_model extends App_Model
         $data1['sequence_no'] = $data['sequence_no']; 
         $data1['product_id'] = $data['product_id']; 
         $data1['sector_id'] = $data['department_id']; 
-        $data1['client_id'] = $data['client_id']; 
+        $data1['client_id'] = $data['clientid']; 
         $data1['project_id'] = $data['project_id']; 
         $data1['from_staff_id'] = $data['from_staff_id']; 
         $data1['to_staff_id'] = $data['to_staff_id']; 
@@ -112,7 +112,7 @@ class Orders_model extends App_Model
         // $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
         $data1['product_id'] = $data['product_id']; 
         $data1['sector_id'] = $data['department_id']; 
-        $data1['client_id'] = $data['client_id']; 
+        $data1['client_id'] = $data['clientid']; 
         $data1['project_id'] = $data['project_id']; 
         $data1['from_staff_id'] = $data['from_staff_id']; 
         $data1['to_staff_id'] = $data['to_staff_id']; 

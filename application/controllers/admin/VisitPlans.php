@@ -156,6 +156,14 @@ class VisitPlans extends AdminController
                 }
              
               
+                $visitNo = $data['visit_no'];
+                $isExists = $this->visit_plans_model->is_exists_visit_no($visitNo);
+                if($isExists){
+                    set_alert('warning', _l('Visit No Already Exists'));
+                    redirect(admin_url('VisitPlans/visitplan'));
+                }
+
+
                 $data['fiscal_year_id'] = $current_year_id;
                 $id = $this->visit_plans_model->add_visit($data);
                 if ($id) {
@@ -174,6 +182,15 @@ class VisitPlans extends AdminController
                     set_alert('warning', _l('Please Select At Least One Visit Member'));
                     redirect(admin_url('VisitPlans/visitplan/'.$id));
                 }
+
+                $visitNo = $data['visit_no'];
+                $isExists = $this->visit_plans_model->is_exists_visit_no_with_edit($visitNo,$id);
+                if($isExists){
+                    set_alert('warning', _l('Visit No Already Exists'));
+                    redirect(admin_url('VisitPlans/visitplan/'.$id));
+                }
+
+
                 $success = $this->visit_plans_model->update_visit($data, $id);
              
                 if ($success) {
@@ -191,16 +208,16 @@ class VisitPlans extends AdminController
                 $this->load->model('estimates_model');
                 $data['estimate'] = $this->estimates_model->get($this->input->get('via_estimate_id'));
             }
+            $data['previous_visit_plans']  = $this->visit_plans_model->get_previous_visit_plans(null,$current_year_id);
         } 
         else 
         {
-          
-
+            $data['previous_visit_plans']  = $this->visit_plans_model->get_previous_visit_plans($id,$current_year_id);
             $data['visit_plan']  = $this->visit_plans_model->get_plans($id);
-            $data['visit_plan_members'] = $this->visit_plans_model->get_visit_plan_members($id);
+            $data['visit_plan_members'] = $this->visit_plans_model->get_visit_plan_members($id,$current_year_id);
             $title                   = _l('edit', _l('plan'));
-        }
-
+        }   
+      
         if ($this->input->get('customer_id')) {
             $data['customer_id'] = $this->input->get('customer_id');
         }
@@ -218,6 +235,8 @@ class VisitPlans extends AdminController
             $key                                          = array_search('available_features', array_column($data['last_project_settings'], 'name'));
             $data['last_project_settings'][$key]['value'] = unserialize($data['last_project_settings'][$key]['value']);
         }
+
+     
 
         $data['settings'] = $this->projects_model->get_settings();
         $data['statuses'] = $this->projects_model->get_project_statuses();

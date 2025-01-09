@@ -11,6 +11,42 @@ class Visit_plans_model extends App_Model
         parent::__construct();
     }
 
+
+    public function get_previous_visit_plans($id = null, $current_year_id = null)
+    {
+        $this->db->select('*,
+        ' . db_prefix() . 'visit_plans.month,
+        ' . db_prefix() . 'visit_plans.id,
+        ' . db_prefix() . 'visit_plans.date,
+        ' . db_prefix() . 'visit_plans.visit_no,
+        ' . db_prefix() . 'visit_plans.week_no,
+        ' . db_prefix() . 'visit_plans.visit_type,
+        ' . db_prefix() . 'clients.company as customer_name,
+        ' . db_prefix() . 'departments.name as sector_name,
+        ' . db_prefix() . 'leads.name as lead_name');
+
+        $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'visit_plans.customer_id', 'left');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'visit_plans.department_id', 'left');
+        $this->db->join(db_prefix() . 'leads', db_prefix() . 'leads.id=' . db_prefix() . 'visit_plans.lead_id', 'left');
+
+
+        if ($id != null) {
+            $this->db->where(db_prefix() . 'visit_plans.fiscal_year_id', $current_year_id);
+            // $this->db->where(db_prefix() . 'visit_plans.id !=', $id);
+            $this->db->where(db_prefix() . 'visit_plans.id !=', $id);
+            $this->db->where(db_prefix() . 'visit_plans.id <', $id);
+            $previous_visit_plans = $this->db->get(db_prefix() . 'visit_plans')->result_array();
+            return $previous_visit_plans;
+        }
+        else{
+            $this->db->where(db_prefix() . 'visit_plans.fiscal_year_id', $current_year_id);
+            return $this->db->get(db_prefix() . 'visit_plans')->result_array();
+        }
+
+      
+    }
+
+
     /**
      * Get lead
      * @param  string $id Optional - leadid
@@ -18,7 +54,33 @@ class Visit_plans_model extends App_Model
      */
     public function get_plans($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'visit_plans.month, ' . db_prefix() . 'visit_plans.id,' . db_prefix() . 'clients.company as customer_name,' . db_prefix() . 'departments.name as sector_name,' . db_prefix() . 'leads.name as lead_name');
+        $this->db->select('*,
+        ' . db_prefix() . 'visit_plans.month,
+        ' . db_prefix() . 'visit_plans.id,
+        ' . db_prefix() . 'visit_plans.date,
+        ' . db_prefix() . 'visit_plans.customer_id,
+        ' . db_prefix() . 'visit_plans.department_id,
+        ' . db_prefix() . 'visit_plans.visit_no,
+        ' . db_prefix() . 'visit_plans.week_no,
+        ' . db_prefix() . 'visit_plans.visit_type,
+        ' . db_prefix() . 'visit_plans.previous_visit_plan_id,
+        ' . db_prefix() . 'visit_plans.time_from,
+        ' . db_prefix() . 'visit_plans.time_to,
+        ' . db_prefix() . 'visit_plans.meeting_minutes,
+        ' . db_prefix() . 'visit_plans.lead_id,
+        ' . db_prefix() . 'visit_plans.enquiry_id,
+        ' . db_prefix() . 'visit_plans.fiscal_year_id,
+        vp2.id as previous_visit_id,
+        vp2.month as previous_visit_month,
+        vp2.date as previous_visit_date,
+        vp2.visit_no as previous_visit_no,
+        vp2.week_no as previous_visit_week_no,
+        vp2.visit_type as previous_visit_type,
+        ' . db_prefix() . 'clients.company as customer_name,
+        ' . db_prefix() . 'departments.name as sector_name,
+        ' . db_prefix() . 'leads.name as lead_name');
+
+        $this->db->join(db_prefix() . 'visit_plans as vp2', db_prefix() . 'visit_plans.previous_visit_plan_id = vp2.id', 'left'); // Self join
         $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'visit_plans.customer_id', 'left');
         $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'visit_plans.department_id', 'left');
         $this->db->join(db_prefix() . 'leads', db_prefix() . 'leads.id=' . db_prefix() . 'visit_plans.lead_id', 'left');
@@ -90,6 +152,36 @@ class Visit_plans_model extends App_Model
 
 
 
+
+    public function is_exists_visit_no($visit_no)
+    {
+       
+        $member = total_rows(db_prefix() . 'visit_plans', [
+            'visit_no' => $visit_no,
+        ]);
+        if ($member > 0) {
+            return true;
+        }
+
+        return false;
+    }
+
+
+
+    public function is_exists_visit_no_with_edit($visit_no,$id)
+    {
+       
+        $this->db->where('visit_no', $visit_no);
+        $this->db->where('id !=', $id); // Ensures the ID is not equal to the specified value
+        $query = $this->db->get(db_prefix() . 'visit_plans');
+        
+        return $query->num_rows() > 0;
+    }
+
+
+
+
+
     public function add_visit($data)
     {
       
@@ -106,6 +198,13 @@ class Visit_plans_model extends App_Model
             $dateTime = new DateTime($data['prev_visit_date']);
             $data1['previous_visit_week_no'] = $dateTime->format('W'); 
             $data1['previous_visit_date'] = $data['prev_visit_date']; 
+        }
+        
+        if($data['visit_type'] == '1'){  // Follow Up
+            $data1['previous_visit_plan_id'] = $data['previous_visit_plan_id']; 
+        }
+        else{
+            $data1['previous_visit_plan_id'] = null;   
         }
         $data1['time_from'] = $data['time_from']; 
         $data1['time_to'] = $data['time_to']; 
@@ -151,6 +250,12 @@ class Visit_plans_model extends App_Model
             $dateTime = new DateTime($data['prev_visit_date']);
             $data1['previous_visit_week_no'] = $dateTime->format('W'); 
             $data1['previous_visit_date'] = $data['prev_visit_date']; 
+        }
+        if($data['visit_type'] == '1'){  // Follow Up
+            $data1['previous_visit_plan_id'] = $data['previous_visit_plan_id']; 
+        }
+        else{
+            $data1['previous_visit_plan_id'] = null;   
         }
         $data1['time_from'] = $data['time_from']; 
         $data1['time_to'] = $data['time_to']; 

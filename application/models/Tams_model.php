@@ -20,8 +20,9 @@ class Tams_model extends App_Model
 
     public function get_tams($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'tams.id,' .db_prefix() . 'tams.tam,' .db_prefix() . 'items.description as item_description,' . db_prefix() . 'clients.company as customer_name');
-        $this->db->join(db_prefix() . 'items', db_prefix() . 'items.id=' . db_prefix() . 'tams.item_id', 'left');
+        $this->db->select('*,' . db_prefix() . 'tams.id,' . db_prefix() . 'tams.item_id,' . db_prefix() . 'tams.customer_id,' .db_prefix() . 'tams.tam,' .db_prefix() . 'projects.name as project_name,' . db_prefix() . 'clients.company as customer_name');
+        // $this->db->join(db_prefix() . 'items', db_prefix() . 'items.id=' . db_prefix() . 'tams.item_id', 'left');
+        $this->db->join(db_prefix() . 'projects', db_prefix() . 'projects.id=' . db_prefix() . 'tams.item_id', 'left');
         $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'tams.customer_id', 'left');
         
         $this->db->where($where);
@@ -123,7 +124,8 @@ class Tams_model extends App_Model
     {
         $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
         $data1['customer_id'] = $data['clientid']; 
-        $data1['item_id'] = $data['item_id']; 
+        // $data1['item_id'] = $data['item_id']; 
+        $data1['item_id'] = $data['project_id']; 
         $data1['tam'] = $data['tam']; 
         $data1['chances_of_orders'] = $data['chances_of_orders']; 
         $data1['success_chances_hmc'] = $data['success_chances_hmc']; 
@@ -148,7 +150,8 @@ class Tams_model extends App_Model
     public function update_tam($data, $id)
     {
         $data1['customer_id'] = $data['clientid']; 
-        $data1['item_id'] = $data['item_id']; 
+        // $data1['item_id'] = $data['item_id']; 
+        $data1['item_id'] = $data['project_id']; 
         $data1['tam'] = $data['tam']; 
         $data1['chances_of_orders'] = $data['chances_of_orders']; 
         $data1['success_chances_hmc'] = $data['success_chances_hmc']; 
