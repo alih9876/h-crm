@@ -633,6 +633,80 @@
                 <!-- </div> -->
             </div>
         </div>
+
+
+        <div class = "row">
+            <div class="col-md-4">
+                <?php $value = (isset($lead) ? $lead->quantity : ''); ?>
+                <?php echo render_input('quantity', 'Quantity (Nos.)', $value); ?>
+            </div>
+            
+            <div class="col-md-4">
+                <?php $value = (isset($lead) ? $lead->amount : ''); ?>
+                <?php echo render_input('amount', 'Amount Opp_Size (Mil)', $value,'number'); ?>
+            </div>
+
+
+
+            <div class="col-md-4">
+                <?php $value = (isset($lead) ? _d($lead->plan_start_date) : _d(date('Y-m-d'))); ?>
+                <?php echo render_date_input('plan_start_date', 'Plan Start Date', $value); ?>
+            </div>
+        </div>
+
+        <div class = "row">
+            <div class="col-md-12">
+                 <label for="quarter_id"
+                                    ><?php echo _l('Expected Realization'); ?></label>
+                    <select required id="quarter_id" name="quarter_id" data-live-search="true" data-width="100%"
+                                    class="selectpicker"
+                                    data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                    <?php $selected = (isset($lead) ? $lead->quarter_id : '');
+                                    ?>
+
+                                <option value=""><?php echo _l('Select Quarter'); ?></option>
+                                 <?php
+                                 foreach ($quarters as $key => $quat) { ?>
+                                        <option value="<?php echo $quat['id'] ?>"
+                            <?php if ($selected == $quat['id']) {
+                                echo 'selected';
+                                } ?>
+                            ><?php echo $quat['quarter'] ?></option>
+                            <?php } ?>
+                    </select>
+            </div>
+        </div>
+
+        <div class = "row">
+            <div class="col-md-12">
+                        <br>
+                        <?php
+                                    if (isset($lead) && isset($lead->probability)) {
+                                        $value = $lead->probability;
+                                    } else {
+                                        $value = 0;
+                                    }
+                                ?>
+                               
+                                <label for=""><?php echo _l('Probability (Chance of Success)'); ?> <span
+                                id="label_probability"  class="label_probability"><?php echo e($value); ?>%</span></label>
+                                <?php echo form_hidden('probability', $value); ?>
+                                <div id="probability_slider"  class="probability_slider project_progress_slider_horizontal mbot15"></div>
+            </div>
+        </div>
+
+
+        <div class = "row">
+            <div class="col-md-6">         
+                    <?php $value = (isset($lead) ? $lead->budget_target : ''); ?>
+                    <?php echo render_input('budget_target', 'Budget Target', $value,'number'); ?>
+            </div>
+            <div class="col-md-6">
+                    <?php $value = (isset($lead) ? $lead->achieved : ''); ?>
+                    <?php echo render_input('achieved', 'Achieved', $value,'number'); ?>
+            </div>
+        </div>
+
             <div class="clearfix"></div>
             <hr class="mtop5 mbot10" />
             <div class="col-md-12">
@@ -815,6 +889,11 @@
 <?php if (isset($lead) && $lead_locked == true) { ?>
     <script>
     $(function() {
+      
+    
+
+
+    
         // Set all fields to disabled if lead is locked
         $.each($('.lead-wrapper').find('input, select, textarea'), function() {
             $(this).attr('disabled', true);

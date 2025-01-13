@@ -302,11 +302,10 @@
 var openLeadID = '<?php echo e($leadid); ?>';
 $(function() {
 
-    appValidateForm($('#lead_form'), {
-        product_id: 'required',
-     
-    });
-    
+    initProbabilitySlider('.probability_slider');
+
+
+   
     leads_kanban();
     $('#leads_bulk_mark_lost').on('change', function() {
         $('#move_to_status_leads_bulk').prop('disabled', $(this).prop('checked') == true);
@@ -321,6 +320,23 @@ $(function() {
         }
     });
 });
+
+
+function initProbabilitySlider(selector) {
+    var progress_input = $('input[name="probability"]');
+    var progress = progress_input.val();
+    
+    $(selector).slider({
+        min: 0,
+        max: 100,
+        value: progress,
+        slide: function(event, ui) {
+            progress_input.val(ui.value);
+            $('.label_probability').html(ui.value + '%');
+        }
+    });
+}
+
 </script>
 </body>
 

@@ -34,7 +34,6 @@
 <script>
   window.addEventListener('load', function () {
     appValidateForm($("body").find('#leads-status-form'), {
-        name: 'required'
     }, manage_leads_statuses);
     $('#status').on("hidden.bs.modal", function (event) {
         $('#additional').html('');

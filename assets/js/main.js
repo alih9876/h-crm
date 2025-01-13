@@ -4815,6 +4815,21 @@ function lead_add_inline_select_submit(type) {
   $(".inline-field-new").removeClass("disabled").removeAttr("style");
 }
 
+function initProbabilitySlider(selector) {
+    var progress_input = $('input[name="probability"]');
+    var progress = progress_input.val();
+    
+    $(selector).slider({
+        min: 0,
+        max: 100,
+        value: progress,
+        slide: function(event, ui) {
+            progress_input.val(ui.value);
+            $('.label_probability').html(ui.value + '%');
+        }
+    });
+}
+
 // Init lead for add/edit/view or refresh data
 function init_lead(id, isEdit) {
   if ($("#task-modal").is(":visible")) {
@@ -4822,6 +4837,7 @@ function init_lead(id, isEdit) {
   }
   // In case header error
   if (init_lead_modal_data(id, undefined, isEdit)) {
+      initProbabilitySlider('.probability_slider');
     $("#lead-modal").modal("show");
   }
 }
@@ -4832,7 +4848,8 @@ function validate_lead_form() {
   var validationObject = {
     name: "required",
     source: "required",
-
+    quantity: "required",
+    plan_start_date: "required",
     product_id: "required",
 
     status: {
@@ -4969,6 +4986,7 @@ function update_all_proposal_emails_linked_to_lead(id) {
 
 // Add lead data returned from server to the lead modal
 function _lead_init_data(data, id) {
+
   var hash = window.location.hash;
 
   var $leadModal = $("#lead-modal");

@@ -103,7 +103,41 @@ class Leads_model extends App_Model
         if($sequence_no != null){
             $data['sequence_no'] = $sequence_no;
         }
-     
+        
+        if($data['status'] == 2){  // Enquiry
+            $data['enquiry_status'] = 10;
+        }
+        else if($data['status'] == 4){  // UnderDiscussion
+            $data['enquiry_status'] = 20;
+        }
+        else if($data['status'] == 5){  // Technical evaluation
+            $data['enquiry_status'] = 30;
+        }
+        else if($data['status'] == 6){  // Proposal Submitted
+            $data['enquiry_status'] = 40;
+        }
+        else if($data['status'] == 7){  // Negotiation
+            $data['enquiry_status'] = 50;
+        }
+        else if($data['status'] == 1){  // Contract awarded
+            $data['enquiry_status'] = 60;
+        }
+        else if($data['status'] == 8){  // Production in progress
+            $data['enquiry_status'] = 70;
+        }
+        else if($data['status'] == 9){  // Product Delivered
+            $data['enquiry_status'] = 90;
+        }
+        else if($data['status'] == 10){  // Payment received
+            $data['enquiry_status'] = 100;
+        }
+        else if($data['status'] == 11){  // Feasible
+            $data['enquiry_status'] = 5;
+        }
+        else if($data['status'] == 12){  // Not Feasible
+            $data['enquiry_status'] = 0;
+        }
+   
       
         if (isset($data['custom_contact_date']) || isset($data['custom_contact_date'])) {
             if (isset($data['contacted_today'])) {

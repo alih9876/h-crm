@@ -17,6 +17,7 @@ class Leads extends AdminController
         check_current_fiscal_year_id();
         $this->load->model('leads_model');
         $this->load->model('products_model');
+        $this->load->model('quarters_model');
         $this->load->model('departments_model');
     }
 
@@ -243,6 +244,9 @@ class Leads extends AdminController
 
         $products                = $this->products_model->get_products();
         $data['products'] = $products;
+
+        $quarters                = $this->quarters_model->get_quarters();
+        $data['quarters'] = $quarters;
 
         return [
             'data'          => $this->load->view('admin/leads/lead', $data, true),
