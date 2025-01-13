@@ -121,6 +121,19 @@ class SaleReviewMeetings extends AdminController
       
         $data['sale_meetings']  = $this->sale_review_meetings_model->get_sale_meetings('',[],$current_year_id);
     
+        if(!empty($data['sale_meetings'])){
+            foreach ($data['sale_meetings'] as $key => $value) {
+                $current_meeting_ids[] = $value['id'];
+            }
+        }
+        else{
+            $current_meeting_ids = [];
+        }
+    
+        $data['sale_meeting_updates_data']  = $this->sale_review_meetings_model->get_sale_meeting_updates_data($current_meeting_ids);
+        // print_r($data['sale_meeting_updates_data']);
+        // exit;
+
         $data['title']    = _l('Sale Review Meetings');
         $data['table'] = App_table::find('sale_review_meetings');
  
@@ -455,7 +468,7 @@ class SaleReviewMeetings extends AdminController
             access_denied('SaleReviewMeetings');
         }
 
-     
+   
         if ($this->input->post()) {
             $data                = $this->input->post();
             if ($this->session->userdata('staff_logged_in')) {
@@ -481,7 +494,8 @@ class SaleReviewMeetings extends AdminController
                 $id = $this->sale_review_meetings_model->add_sale_review_meeting_update($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Sale Review Meeting Update')));
-                    redirect(admin_url('SaleReviewMeetings'));
+                    redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
+                    // redirect(admin_url('SaleReviewMeetings'));
                 }
           
         }
@@ -496,10 +510,33 @@ class SaleReviewMeetings extends AdminController
         if (staff_can('view', 'sale_review_meeting_updates') || $this->sale_review_meetings_model->is_exists($id)) {
           
 
+            $current_year_id = get_current_fiscal_year_id();
+            if($current_year_id == null){
+                set_alert('warning', _l('Current Financial Year Not Set'));
+                redirect(admin_url('settings'));
+            }
+
             close_setup_menu();
             $sale_meeting = $this->sale_review_meetings_model->get_sale_meetings($id);
          
+            $get_prev_sale_meeting = $this->sale_review_meetings_model->get_prev_sale_meeting($id,$current_year_id);
+            $get_next_sale_meeting = $this->sale_review_meetings_model->get_next_sale_meeting($id,$current_year_id);
 
+            if($get_prev_sale_meeting){
+                $prev_sale_meeting_id = $get_prev_sale_meeting->id;
+            }
+            else{
+                $prev_sale_meeting_id = null;
+            }
+
+            if($get_next_sale_meeting){
+                $next_sale_meeting_id = $get_next_sale_meeting->id;
+            }
+            else{
+                $next_sale_meeting_id = null;
+            }
+
+        
             if (!$sale_meeting) {
                 blank_page(_l('Sale Review Meeting Not Found'));
             }
@@ -508,6 +545,8 @@ class SaleReviewMeetings extends AdminController
       
             $data['sale_meeting_updates'] = $saleMeetingUpdates;
             $data['sale_meeting']  = $sale_meeting;
+            $data['prev_sale_meeting_id']  = $prev_sale_meeting_id;
+            $data['next_sale_meeting_id']  = $next_sale_meeting_id;
             $data['currency'] = $this->projects_model->get_currency($id);
             $data['staff']   = $this->staff_model->get('', ['active' => 1]);
         

@@ -66,6 +66,144 @@ class Sale_review_meetings_model extends App_Model
 
 
 
+
+    public function get_prev_sale_meeting($current_id, $current_year_id = null)
+    {
+        $this->db->select('*,' . db_prefix() . 'sale_review_meetings.action, ' . db_prefix() . 'sale_review_meetings.id,'.db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meetings.staff_id', 'left');
+      
+      
+        if (is_numeric($current_id)) {
+            $this->db->where(db_prefix() . 'sale_review_meetings.fiscal_year_id', $current_year_id);
+            $this->db->where(db_prefix() . 'sale_review_meetings.id <', $current_id);
+            $this->db->order_by(db_prefix() . 'sale_review_meetings.id', 'desc');
+            $sale_review_meeting = $this->db->get(db_prefix() . 'sale_review_meetings')->row();
+            return $sale_review_meeting;
+        }
+
+     
+        // return $this->db->get(db_prefix() . 'sale_review_meetings')->result_array();
+    }
+
+
+
+
+    public function get_next_sale_meeting($current_id, $current_year_id = null)
+    {
+        $this->db->select('*,' . db_prefix() . 'sale_review_meetings.action, ' . db_prefix() . 'sale_review_meetings.id,'.db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meetings.staff_id', 'left');
+      
+      
+        if (is_numeric($current_id)) {
+            $this->db->where(db_prefix() . 'sale_review_meetings.fiscal_year_id', $current_year_id);
+            $this->db->where(db_prefix() . 'sale_review_meetings.id >', $current_id);
+            $this->db->order_by(db_prefix() . 'sale_review_meetings.id', 'asc');
+            $sale_review_meeting = $this->db->get(db_prefix() . 'sale_review_meetings')->row();
+            return $sale_review_meeting;
+        }
+
+     
+        // return $this->db->get(db_prefix() . 'sale_review_meetings')->result_array();
+    }
+
+
+
+
+
+    public function get_sale_meeting_updates_data($current_meeting_ids = [])
+    {
+        try {
+             // First get all updates for current meetings
+       $this->db->select('*')
+       ->from('tblsale_review_meeting_updates')
+       ->where_in('sale_review_meeting_id', $current_meeting_ids)
+       ->order_by('date', 'ASC');
+   
+       $updates_query = $this->db->get();
+       if ($updates_query === FALSE) {
+            log_message('error', 'Failed to get updates: ' . $this->db->error()['message']);
+            return [
+                'dates' => [],
+                'updates' => []
+            ];
+        }
+        $updates = $updates_query->result_array();
+        
+        // Get only dates that have updates for current meetings
+        $dates = array_unique(array_column($updates, 'date'));
+        $dates = array_map(function($date) {
+            return date('Y-m-d', strtotime($date));
+        }, $dates);
+        // rsort($dates); // Sort dates in descending order
+        // Organize updates by meeting ID and date
+        $organized_updates = [];
+        foreach ($updates as $update) {
+            $meeting_id = $update['sale_review_meeting_id'];
+            $date = date('Y-m-d', strtotime($update['date']));
+            
+            if (!isset($organized_updates[$meeting_id])) {
+                $organized_updates[$meeting_id] = array_fill_keys($dates, []);
+            }
+            
+            $organized_updates[$meeting_id][$date][] = $update['update_detail'];
+        }
+        
+        return [
+            'dates' => $dates,
+            'updates' => $organized_updates
+        ];
+
+        } catch (Exception $e) {
+            log_message('error', 'Exception in get_meeting_updates_data: ' . $e->getMessage());
+            return [
+                'dates' => [],
+                'updates' => []
+            ];
+        }
+     
+
+
+
+
+
+        // First get all unique dates in descending order
+    // $this->db->distinct();
+    // $this->db->select('DISTINCT(date) as update_date');
+    // $this->db->from('tblsale_review_meeting_updates');
+    // $this->db->order_by('date', 'ASC');
+    // $dates_result = $this->db->get()->result_array();
+    
+    // $dates = array_column($dates_result, 'update_date');
+    
+    // // Get all updates
+    // $this->db->select('*');
+    // $this->db->from('tblsale_review_meeting_updates');
+    // $this->db->order_by('date', 'ASC');
+    // $updates = $this->db->get()->result_array();
+    
+    // // Create a structured array where updates are indexed by [meeting_id][exact_date]
+    // $organized_updates = [];
+    // foreach ($updates as $update) {
+    //     $meeting_id = $update['sale_review_meeting_id'];
+    //     $date = date('Y-m-d', strtotime($update['date']));
+        
+    //     if (!isset($organized_updates[$meeting_id])) {
+    //         $organized_updates[$meeting_id] = array_fill_keys($dates, []);
+    //     }
+        
+    //     $organized_updates[$meeting_id][$date][] = $update['update_detail'];
+    // }
+    
+    // return [
+    //     'dates' => $dates,
+    //     'updates' => $organized_updates
+    // ];
+
+
+    }
+
+
+
     public function get_meeting_updates($id = '', $where = [])
     {
         $this->db->select(db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name,' . db_prefix() . 'sale_review_meeting_updates.date as meeting_update_date,' . db_prefix() . 'sale_review_meeting_updates.update_detail as meeting_update_detail');

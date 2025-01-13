@@ -30,7 +30,7 @@
                                 :saved-filters="<?php echo $table->filtersJs(); ?>"
                                 :available-rules="<?php echo $table->rulesJs(); ?>">
                         </app-filters>
-                </div>
+                    </div>
                 </div>
                 <div class="clearfix"></div>
                 <div class="panel_s tw-mt-2 sm:tw-mt-4">

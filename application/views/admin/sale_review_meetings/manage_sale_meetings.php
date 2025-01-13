@@ -61,7 +61,19 @@
                                                             <th>
                                                                 <?php echo _l('Completion Status'); ?>
                                                             </th>
-                                                            <th><?php echo _l('Update on 27/11/2024'); ?></th>
+                                                         
+                                                                <?php
+                                                                    if (!empty($sale_meeting_updates_data['dates'])) {
+                                                                        foreach ($sale_meeting_updates_data['dates'] as $date) {
+                                                                            $formatted_date = (new DateTime($date))->format('d/m/Y');
+                                                                            ?>
+                                                                            <th><?php echo _l('Update on ' . $formatted_date); ?></th>
+                                                                            <?php
+                                                                        }
+                                                                    }
+                                                                ?>      
+                                                         
+                                                            <!-- <th><?php echo _l('Update on 27/11/2024'); ?></th>
                                                             <th><?php echo _l('Update on 19/11/2024'); ?></th>
                                                             <th><?php echo _l('Update on 11/11/2024'); ?></th>
                                                             <th><?php echo _l('Update on 04/11/2024'); ?></th>
@@ -76,7 +88,7 @@
                                                             <th><?php echo _l('Update on 09/09/2024'); ?></th>
                                                             <th><?php echo _l('Update on 03/09/2024'); ?></th>
                                                             <th><?php echo _l('Update on 05/08/2024'); ?></th>
-                                                            <th><?php echo _l('Update on 05/08/2025'); ?></th>
+                                                            <th><?php echo _l('Update on 05/08/2025'); ?></th> -->
                                                         </tr>
                                                     </thead>
                                                     <tbody>
@@ -172,6 +184,59 @@
                                                                     class="<?php echo $bgClass; ?>">
                                                                     <?php echo e($sale_meeting['completion_status']); ?>
                                                                 </td>
+
+                                                                <?php
+                                                                    // Display updates for each date column
+                                                                    if (!empty($sale_meeting_updates_data['dates'])) {
+                                                                        foreach ($sale_meeting_updates_data['dates'] as $date) {
+                                                                            ?>
+                                                                          
+                                                                            <td style="padding:8px; vertical-align:top">
+                                                                            <?php
+                                                                                if (isset($sale_meeting_updates_data['updates'][$sale_meeting['id']][$date])) {
+                                                                                    $updates = $sale_meeting_updates_data['updates'][$sale_meeting['id']][$date];
+                                                                                    foreach ($updates as $index => $update) {
+                                                                                        $update_number = $index + 1;
+                                                                                        ?>
+                                                                                        <div style="border: 1px solid #ddd;margin-bottom: 4px;padding: 6px; border-radius: 4px;background-color: #f9f9f9;" >
+                                                                                            <strong>Update <?php echo $update_number; ?>:</strong> 
+                                                                                            <?php echo e($update); ?>
+                                                                                        </div>
+                                                                                        <?php
+                                                                                    }
+                                                                                }
+                                                                            ?>
+                                                                            </td>
+                                                                            <?php
+                                                                        }
+                                                                    }
+                                                                ?>
+
+
+                                                                <!-- <?php
+                                                                    // Display updates for each date column
+                                                                    if (!empty($sale_meeting_updates_data['dates'])) {
+                                                                        foreach ($sale_meeting_updates_data['dates'] as $date) {
+                                                                            ?>
+                                                                          
+                                                                            <td >
+                                                                                <?php
+                                                                                if (isset($sale_meeting_updates_data['updates'][$sale_meeting['id']][$date])) {
+                                                                                    foreach ($sale_meeting_updates_data['updates'][$sale_meeting['id']][$date] as $index => $update) {
+                                                                                        echo e($update);
+                                                                                        if ($index < count($sale_meeting_updates_data['updates'][$sale_meeting['id']][$date]) - 1) {
+                                                                                            echo '<br>';
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                                ?>
+                                                                            </td>
+                                                                            <?php
+                                                                        }
+                                                                    }
+                                                                ?> -->
+
+                                                                <!-- <td></td>
                                                                 <td></td>
                                                                 <td></td>
                                                                 <td></td>
@@ -186,9 +251,7 @@
                                                                 <td></td>
                                                                 <td></td>
                                                                 <td></td>
-                                                                <td></td>
-                                                                <td></td>
-                                                                <td></td>                                  
+                                                                <td></td>                                   -->
                                                             </tr>
                                                             <!-- Sale Meeting Update Modal -->
                                                                             <div class="modal fade"

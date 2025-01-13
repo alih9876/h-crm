@@ -1,6 +1,8 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <div class="row">
     <div class="col-md-12 project-overview-left">
+   
+
         <div class="panel_s">
             <div class="panel-body">
                 <div class="row">
