@@ -15,6 +15,19 @@ function app_init_admin_sidebar_menu_items()
     ]);
 
     if (
+        staff_can('view',  'targets') || (staff_can('create',  'targets'))
+    ) {
+        $CI->app_menu->add_sidebar_menu_item('targets', [
+            'name'     => _l('Targets'),
+            'href'     => admin_url('targets'),
+            'position' => 5,
+            'icon'     => 'fa-regular fa-user',
+            'badge'    => [],
+        ]);
+    }
+
+
+    if (
         staff_can('view',  'customers')
         || (have_assigned_customers()
             || (!have_assigned_customers() && staff_can('create',  'customers')))
