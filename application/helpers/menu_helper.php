@@ -52,15 +52,15 @@ function app_init_admin_sidebar_menu_items()
 
 
 
-    if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('orders', [
-            'name'     => _l('Orders'),
-            'href'     => admin_url('orders'),
-            'icon'     => 'fa-solid fa-list-check',
-            'position' => 15,
-            'badge'    => [],
-        ]);
-    }
+    // if (is_staff_member()) {
+    //     $CI->app_menu->add_sidebar_menu_item('orders', [
+    //         'name'     => _l('Orders'),
+    //         'href'     => admin_url('orders'),
+    //         'icon'     => 'fa-solid fa-list-check',
+    //         'position' => 15,
+    //         'badge'    => [],
+    //     ]);
+    // }
 
     
 
