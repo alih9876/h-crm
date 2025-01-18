@@ -1,5 +1,4 @@
 <?php
-
 defined('BASEPATH') or exit('No direct script access allowed');
 
 $this->ci->load->model('gdpr_model');
@@ -8,6 +7,7 @@ $this->ci->load->model('fiscal_year_model');
 $fiscal_year_id = $this->ci->fiscal_year_model->get_fiscal_year_id();
 $this->ci->load->model('staff_model');
 $statuses = $this->ci->leads_model->get_status();
+
 
 
 if (is_gdpr() && get_option('gdpr_enable_consent_for_leads') == '1') {
@@ -90,12 +90,18 @@ return App_table::find('leads')
             '1',
             db_prefix() . 'leads.id as id',
             db_prefix() . 'leads.name as name',
+            db_prefix() . 'leads.segment as segment',
+            db_prefix() . 'leads.quantity as quantity',
+            db_prefix() . 'leads.amount as amount',
+            db_prefix() . 'leads.plan_start_date as plan_start_date',
+            db_prefix() . 'leads.probability as probability',
+            db_prefix() . 'leads.budget_target as budget_target',
+            db_prefix() . 'leads.achieved as achieved',
         ];
         if (is_gdpr() && $consentLeads == '1') {
             $aColumns[] = '1';
         }
         $aColumns = array_merge($aColumns, [
-            'company',
             db_prefix() . 'leads.email as email',
             db_prefix() . 'leads.phonenumber as phonenumber',
             'lead_value',
@@ -103,6 +109,9 @@ return App_table::find('leads')
             'firstname as assigned_firstname',
             db_prefix() . 'leads_status.name as status_name',
             db_prefix() . 'leads_sources.name as source_name',
+            db_prefix() . 'departments.name as sector_name',
+            db_prefix() . 'products.name as product_name',
+            db_prefix() . 'quarters.quarter as expected_realization',
             'lastcontact',
             'dateadded',
         ]);
@@ -110,9 +119,13 @@ return App_table::find('leads')
         $sIndexColumn = 'id';
         $sTable       = db_prefix() . 'leads';
 
+    
         $join = [
             'LEFT JOIN ' . db_prefix() . 'staff ON ' . db_prefix() . 'staff.staffid = ' . db_prefix() . 'leads.assigned',
             'LEFT JOIN ' . db_prefix() . 'leads_status ON ' . db_prefix() . 'leads_status.id = ' . db_prefix() . 'leads.status',
+            'LEFT JOIN ' . db_prefix() . 'departments ON ' . db_prefix() . 'departments.departmentid = ' . db_prefix() . 'leads.department_id',
+            'LEFT JOIN ' . db_prefix() . 'products ON ' . db_prefix() . 'products.id = ' . db_prefix() . 'leads.product_id',
+            'LEFT JOIN ' . db_prefix() . 'quarters ON ' . db_prefix() . 'quarters.id = ' . db_prefix() . 'leads.quarter_id',
             'JOIN ' . db_prefix() . 'leads_sources ON ' . db_prefix() . 'leads_sources.id = ' . db_prefix() . 'leads.source',
         ];
 
@@ -162,6 +175,7 @@ return App_table::find('leads')
         $output  = $result['output'];
         $rResult = $result['rResult'];
 
+    
         foreach ($rResult as $aRow) {
             $row = [];
 
@@ -202,17 +216,22 @@ return App_table::find('leads')
                 }
                 $row[] = $consentHTML;
             }
-            $row[] = e($aRow['company']);
+            $row[] = e($aRow['segment']);
 
-            $row[] = ($aRow['email'] != '' ? '<a href="mailto:' . e($aRow['email']) . '">' . e($aRow['email']) . '</a>' : '');
+            // $row[] = ($aRow['email'] != '' ? '<a href="mailto:' . e($aRow['email']) . '">' . e($aRow['email']) . '</a>' : '');
+            $row[] = e($aRow['sector_name']);
 
-            $row[] = ($aRow['phonenumber'] != '' ? '<a href="tel:' . e($aRow['phonenumber']) . '">' . e($aRow['phonenumber']) . '</a>' : '');
+            // $row[] = ($aRow['phonenumber'] != '' ? '<a href="tel:' . e($aRow['phonenumber']) . '">' . e($aRow['phonenumber']) . '</a>' : '');
+            $row[] = e($aRow['product_name']);
 
-            $base_currency = get_base_currency();
-            $row[]         = e(($aRow['lead_value'] != 0 ? app_format_money($aRow['lead_value'], $base_currency->id) : ''));
+            // $base_currency = get_base_currency();
+            // $row[]         = e(($aRow['lead_value'] != 0 ? app_format_money($aRow['lead_value'], $base_currency->id) : ''));
+            $row[] = e($aRow['quantity']);
 
-            $row[] .= render_tags($aRow['tags']);
+            // $row[] .= render_tags($aRow['tags']);
+            $row[] = e($aRow['amount']);
 
+        
             $assignedOutput = '';
             if ($aRow['assigned'] != 0) {
                 $full_name = e($aRow['assigned_firstname'] . ' ' . $aRow['assigned_lastname']);
@@ -260,7 +279,34 @@ return App_table::find('leads')
 
             $row[] = $outputStatus;
 
-            $row[] = e($aRow['source_name']);
+            // $row[] = e($aRow['source_name']);
+            if($aRow['plan_start_date']){
+                $planStartDate = new DateTime($aRow['plan_start_date']);
+                $row[] = e($planStartDate->format('d.m.Y'));
+            }
+            else{
+                $row[] = e('');
+            }
+
+            $row[] = e($aRow['expected_realization']);
+
+            $row[] = 
+            '<div class="progress progress-bar-mini" style="position: relative; height: 20px;">
+            <div class="progress-bar progress-bar-success no-percent-text not-dynamic"
+                role="progressbar" aria-valuenow="'.e($aRow['probability']).'" aria-valuemin="0"
+                aria-valuemax="100" style="width: '.e($aRow['probability']).'%;"
+                data-percent="'.e($aRow['probability']).'">
+                <span class="progress-text">
+                    '.e($aRow['probability']).'%
+                </span>
+            </div>
+            </div>
+            
+            ';
+
+            $row[] = e($aRow['budget_target']);
+
+            $row[] = e($aRow['achieved']);
 
             $row[] = ($aRow['lastcontact'] == '0000-00-00 00:00:00' || !is_date($aRow['lastcontact']) ? '' : '<span data-toggle="tooltip" data-title="' . e(_dt($aRow['lastcontact'])) . '" class="text-has-action is-date">' . e(time_ago($aRow['lastcontact'])) . '</span>');
 
@@ -287,5 +333,8 @@ return App_table::find('leads')
 
             $output['aaData'][] = $row;
         }
+        
         return $output;
     })->setRules($rules);
+
+    

@@ -91,6 +91,28 @@
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($project->id); ?></dd>
                             </div>
 
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Product'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($product_name); ?></dd>
+                            </div>
+
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Order No. '); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($project->order_no); ?></dd>
+                            </div>
+
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Sector'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sector_name); ?></dd>
+                            </div>
+
+
                             <div class="sm:tw-col-span-1 project-overview-customer">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('project_customer'); ?>
@@ -254,6 +276,39 @@
                                     <?php echo check_for_links($project->description); ?>
                                 </dd>
                             </div>
+
+
+                            <div class="sm:tw-col-span-2 project-overview-description tc-content">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Terms Of Payment'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-space-y-5 tw-text-sm tw-text-neutral-900">
+                                    <?php if (empty($project->terms_of_payment)) { ?>
+                                    <p class="text-muted tw-mb-0">
+                                        <?php echo _l('-'); ?>
+                                    </p>
+                                    <?php } ?>
+                                    <?php echo check_for_links($project->terms_of_payment); ?>
+                                </dd>
+                            </div>
+
+
+
+                            <div class="sm:tw-col-span-2 project-overview-description tc-content">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Remarks'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-space-y-5 tw-text-sm tw-text-neutral-900">
+                                    <?php if (empty($project->remarks)) { ?>
+                                    <p class="text-muted tw-mb-0">
+                                        <?php echo _l('-'); ?>
+                                    </p>
+                                    <?php } ?>
+                                    <?php echo check_for_links($project->remarks); ?>
+                                </dd>
+                            </div>
+
+
                         </dl>
                     </div>
                 </div>

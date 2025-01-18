@@ -46,14 +46,18 @@
                                 ><?php echo $dept['name'] ?></option>
                                     <?php  }  ?>
                                 </select>
+                              
                             </div>
                         
                         </div>
                         <div class="row">
+                     
                             <div class="col-md-12">
                                 <div class="f_client_id">
                                     <div class="form-group select-placeholder">
+                                  
                                                 <label for="clientid"
+                                                
                                                     class="control-label"><?php echo _l('estimate_select_customer'); ?>
                                                 </label>
                                         <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">

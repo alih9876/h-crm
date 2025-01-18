@@ -218,24 +218,24 @@
                                  ];
                               }
                               $_table_data[] = [
-                               'name'     => _l('lead_company'),
-                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-company'],
+                               'name'     => _l('Segment'),
+                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-segment'],
                               ];
                               $_table_data[] = [
-                               'name'     => _l('leads_dt_email'),
-                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-email'],
+                               'name'     => _l('Sector'),
+                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-sector-name'],
                               ];
                               $_table_data[] = [
-                               'name'     => _l('leads_dt_phonenumber'),
-                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-phone'],
+                               'name'     => _l('Product'),
+                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-product'],
                               ];
                               $_table_data[] = [
-                                 'name'     => _l('leads_dt_lead_value'),
-                                 'th_attrs' => ['class' => 'toggleable', 'id' => 'th-lead-value'],
+                                 'name'     => _l('Quantity'),
+                                 'th_attrs' => ['class' => 'toggleable', 'id' => 'th-quantity'],
                                 ];
                               $_table_data[] = [
-                               'name'     => _l('tags'),
-                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-tags'],
+                               'name'     => _l('Amount'),
+                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-amount'],
                               ];
                               $_table_data[] = [
                                'name'     => _l('leads_dt_assigned'),
@@ -246,9 +246,25 @@
                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-status'],
                               ];
                               $_table_data[] = [
-                               'name'     => _l('leads_source'),
-                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-source'],
+                               'name'     => _l('Plan Start Date'),
+                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-plan-start-date'],
                               ];
+                              $_table_data[] = [
+                                'name'     => _l('Expected Realization'),
+                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-expected-realization'],
+                               ];
+                               $_table_data[] = [
+                                'name'     => _l('Probability'),
+                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-probability'],
+                               ];
+                               $_table_data[] = [
+                                'name'     => _l('Budget Target'),
+                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-budget-target'],
+                               ];
+                               $_table_data[] = [
+                                'name'     => _l('Achieved'),
+                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-achieved'],
+                               ];
                               $_table_data[] = [
                                'name'     => _l('leads_dt_last_contact'),
                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-last-contact'],
@@ -305,7 +321,24 @@ $(function() {
     initProbabilitySlider('.probability_slider');
 
 
-   
+    $(document).ready(function () {
+     
+        // Get progress bar and text elements
+        var $progressBar = $('.progress-bar');
+        var $progressText = $('.progress-text');
+        console.log($progressBar)
+        console.log($progressText)
+        var progressPercent = parseInt($progressBar.attr('aria-valuenow'), 10);
+          
+        // Update text color based on progress percentage
+        if (progressPercent > 50) {
+            $progressText.css('color', '#fff'); // White text for higher percentages
+        } else {
+            $progressText.css('color', '#000'); // Black text for lower percentages
+        }
+    });
+
+
     leads_kanban();
     $('#leads_bulk_mark_lost').on('change', function() {
         $('#move_to_status_leads_bulk').prop('disabled', $(this).prop('checked') == true);

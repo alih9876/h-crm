@@ -13,6 +13,8 @@ class Projects extends AdminController
         parent::__construct();
         $this->load->model('projects_model');
         $this->load->model('currencies_model');
+        $this->load->model('products_model');
+        $this->load->model('departments_model');
         $this->load->helper('date');
         check_current_fiscal_year_id();
     }
@@ -95,9 +97,31 @@ class Projects extends AdminController
                 if (staff_cant('create', 'projects')) {
                     access_denied('Projects');
                 }
-
+             
                 $data['fiscal_year_id'] = $current_year_id;
+             
+                $product_id = $this->input->post()['product_id'];
+           
+                if($product_id){
+                    $current_year = get_current_fiscal_year();
+                    $getProduct =$this->products_model->get_products($product_id);
+                    $productCode = $getProduct->code;
+                    // Get the next sequence number
+                    $next_sequence_no = $this->projects_model->get_next_sequence_no();
+                    $lastTwoDigits = substr($current_year, -2); // Extract the last two digits
+                    $order_no = $productCode.$lastTwoDigits.$next_sequence_no;
+                    $data['order_no'] = $order_no;
+                    $data['sequence_no'] = $next_sequence_no;
+                
+                  
+                }
+                else{
+                    set_alert('warning', _l('Product Is Required'));
+                    redirect(admin_url('projects/project'));
+                }
+
                 $id = $this->projects_model->add($data);
+             
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('project')));
                     redirect(admin_url('projects/view/' . $id));
@@ -145,6 +169,13 @@ class Projects extends AdminController
         $data['settings'] = $this->projects_model->get_settings();
         $data['statuses'] = $this->projects_model->get_project_statuses();
         $data['staff']    = $this->staff_model->get('', ['active' => 1]);
+
+        $products                = $this->products_model->get_products();
+        $data['products'] = $products;
+
+        $departments                = $this->departments_model->get();
+        $data['departments'] = $departments;
+
 
         $data['title'] = $title;
         $this->load->view('admin/projects/project', $data);
@@ -209,7 +240,11 @@ class Projects extends AdminController
             if (!$project) {
                 blank_page(_l('project_not_found'));
             }
-
+            $getProjectSector = $this->projects_model->getSector($project->sector_id);
+            $getProjectProduct = $this->projects_model->getProduct($project->product_id);
+            $data['sector_name'] = $getProjectSector->sector_name;
+            $data['product_name'] = $getProjectProduct->product_name;
+            
             $project->settings->available_features = unserialize($project->settings->available_features);
             $data['statuses']                      = $this->projects_model->get_project_statuses();
 

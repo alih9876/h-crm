@@ -285,6 +285,29 @@ class Projects_model extends App_Model
         return $this->db->get(db_prefix() . 'projects')->result_array();
     }
 
+
+    public function getSector($sector_id)
+    {
+        $this->db->select(db_prefix() . 'departments.name as sector_name');
+        $this->db->where(db_prefix() . 'departments.departmentid', $sector_id);
+            $sector = $this->db->get(db_prefix() . 'departments')->row();
+            return $sector;
+        return $this->db->get(db_prefix() . 'departments')->result_array();
+    }
+
+
+    public function getProduct($product_id)
+    {
+        $this->db->select(db_prefix() . 'products.name as product_name');
+        $this->db->where(db_prefix() . 'products.id', $product_id);
+            $sector = $this->db->get(db_prefix() . 'products')->row();
+            return $sector;
+        return $this->db->get(db_prefix() . 'products')->result_array();
+    }
+
+
+
+
     public function calculate_total_by_project_hourly_rate($seconds, $hourly_rate)
     {
         $hours = seconds_to_time_format($seconds);
@@ -683,6 +706,7 @@ class Projects_model extends App_Model
 
     public function add($data)
     {
+      
         if (isset($data['notify_project_members_status_change'])) {
             unset($data['notify_project_members_status_change']);
         }
@@ -764,7 +788,9 @@ class Projects_model extends App_Model
             unset($data['tags']);
         }
 
+      
         $this->db->insert(db_prefix() . 'projects', $data);
+    
         $insert_id = $this->db->insert_id();
         if ($insert_id) {
             handle_tags_save($tags, $insert_id, 'project');
@@ -858,6 +884,30 @@ class Projects_model extends App_Model
 
         return false;
     }
+
+
+
+    public function get_next_sequence_no()
+    {
+        // Retrieve the maximum sequence_no from the leads table
+        $this->db->select_max('sequence_no');
+        $query = $this->db->get('projects');
+        $row = $query->row();
+        if (isset($row->sequence_no)) {
+            $max_sequence = (int) $row->sequence_no;
+            $next_sequence = $max_sequence + 1;
+        } else {
+            // If table is empty, start with 1
+            $next_sequence = 1;
+        }
+
+        // Format the sequence number as a two-digit string with leading zeros
+        $formatted_sequence = str_pad($next_sequence, 2, '0', STR_PAD_LEFT);
+
+        return $formatted_sequence;
+    }
+
+
 
     public function update($data, $id)
     {

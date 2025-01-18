@@ -15,13 +15,15 @@ return App_table::find('projects')
         $aColumns = [
             db_prefix() . 'projects.id as id',
             db_prefix() . 'projects.fiscal_year_id as fiscal_year_id',
-            'name',
+            db_prefix() . 'projects.name as name',
             get_sql_select_client_company(),
             '(SELECT GROUP_CONCAT(name SEPARATOR ",") FROM ' . db_prefix() . 'taggables JOIN ' . db_prefix() . 'tags ON ' . db_prefix() . 'taggables.tag_id = ' . db_prefix() . 'tags.id WHERE rel_id = ' . db_prefix() . 'projects.id and rel_type="project" ORDER by tag_order ASC) as tags',
             'start_date',
             'deadline',
             '(SELECT GROUP_CONCAT(CONCAT(firstname, \' \', lastname) SEPARATOR ",") FROM ' . db_prefix() . 'project_members JOIN ' . db_prefix() . 'staff on ' . db_prefix() . 'staff.staffid = ' . db_prefix() . 'project_members.staff_id WHERE project_id=' . db_prefix() . 'projects.id ORDER BY staff_id) as members',
             'status',
+            db_prefix() . 'departments.name as sector_name',
+            db_prefix() . 'products.name as product_name',
         ];
 
 
@@ -29,7 +31,9 @@ return App_table::find('projects')
         $sTable       = db_prefix() . 'projects';
 
         $join = [
-            'JOIN ' . db_prefix() . 'clients ON ' . db_prefix() . 'clients.userid = ' . db_prefix() . 'projects.clientid',
+            'LEFT JOIN ' . db_prefix() . 'products ON ' . db_prefix() . 'products.id = ' . db_prefix() . 'projects.product_id',
+            'LEFT JOIN ' . db_prefix() . 'departments ON ' . db_prefix() . 'departments.departmentid = ' . db_prefix() . 'projects.sector_id',
+            'LEFT JOIN ' . db_prefix() . 'clients ON ' . db_prefix() . 'clients.userid = ' . db_prefix() . 'projects.clientid',
         ];
 
         $where  = [];
@@ -70,6 +74,15 @@ return App_table::find('projects')
             @$this->ci->db->query('SET SQL_BIG_SELECTS=1');
         }
 
+        // 3. Add this before the data_tables_init call to debug the query
+    $this->ci->db->db_debug = TRUE;
+
+    // 4. Optional: Add query logging
+    if (!$result) {
+    log_message('error', 'Query failed: ' . $this->ci->db->last_query());
+    log_message('error', 'Database error: ' . $this->ci->db->error()['message']);
+    }
+
         $result = data_tables_init($aColumns, $sIndexColumn, $sTable, $join, $where, [
             'clientid',
             '(SELECT GROUP_CONCAT(staff_id SEPARATOR ",") FROM ' . db_prefix() . 'project_members WHERE project_id=' . db_prefix() . 'projects.id ORDER BY staff_id) as members_ids',
@@ -109,7 +122,10 @@ return App_table::find('projects')
 
             $row[] = '<a href="' . admin_url('clients/client/' . $aRow['clientid']) . '">' . e($aRow['company']) . '</a>';
 
-            $row[] = render_tags($aRow['tags']);
+            // $row[] = render_tags($aRow['tags']);
+            $row[] = e($aRow['sector_name']);
+
+            $row[] = e($aRow['product_name']);
 
             $row[] = e(_d($aRow['start_date']));
 

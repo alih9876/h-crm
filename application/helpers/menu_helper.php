@@ -89,15 +89,15 @@ function app_init_admin_sidebar_menu_items()
 
 
     
-    if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
-            'name'     => _l('Sale Pipelines'),
-            'href'     => admin_url('SalePipelines'),
-            'icon'     => 'fa-solid fa-dollar-sign',
-            'position' => 30,
-            'badge'    => [],
-        ]);
-    }
+    // if (is_staff_member()) {
+    //     $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
+    //         'name'     => _l('Sale Pipelines'),
+    //         'href'     => admin_url('SalePipelines'),
+    //         'icon'     => 'fa-solid fa-dollar-sign',
+    //         'position' => 30,
+    //         'badge'    => [],
+    //     ]);
+    // }
 
 
 
