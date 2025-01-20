@@ -252,7 +252,7 @@ class Sale_review_meetings_model extends App_Model
         $date = $data['date'];
         $dateTime = new DateTime($date);
         $data1['date'] = $dateTime->format('Y-m-d');
-        $data1['staff_id'] = (int)$data['staff_id']; 
+        // $data1['staff_id'] = (int)$data['staff_id']; 
 
         if($data['deadline']){
             $deadline = $data['deadline'];
@@ -260,7 +260,8 @@ class Sale_review_meetings_model extends App_Model
             $data1['deadline'] = $dateTimeDeadLine->format('Y-m-d');
         }
      
-        $data1['completion_status'] = $data['completion_status']; 
+        // $data1['completion_status'] = $data['completion_status']; 
+        $data1['completion_status'] = 'Open'; 
 
         if($data['rev_deadline']){
             $rev_deadline = $data['rev_deadline'];
@@ -291,6 +292,57 @@ class Sale_review_meetings_model extends App_Model
     }
 
 
+
+
+    public function add_sale_review_meeting_attendees($data)
+    {
+      
+  
+        $this->db->insert(db_prefix() . 'sale_review_meeting_attendees', $data);
+        $insert_id = $this->db->insert_id();
+      
+        if ($insert_id) {
+            log_activity('New Sale Review Meeting Attendee Added [ID: ' . $insert_id . ']');
+            hooks()->do_action('sale_review_meeting_attendee_created', $insert_id);
+        
+            return $insert_id;
+        }
+       
+        return false;
+    }
+
+
+    public function get_sale_meeting_attendees($sale_meeting_id)
+    {
+     
+        $this->db->select('staff_id,sale_review_meeting_id,status');
+        $this->db->where('sale_review_meeting_attendees.sale_review_meeting_id', $sale_meeting_id);
+        return $this->db->get(db_prefix() . 'sale_review_meeting_attendees')->result_array();
+    }
+
+
+    public function get_sale_meeting_attendees_with_relations($sale_meeting_id)
+    {
+     
+        $this->db->select(db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name
+        ,' . db_prefix() . 'staff.staffid as member_id,' . db_prefix() . 'staff.designation as member_role
+        ,' . db_prefix() . 'sale_review_meeting_attendees.id as meeting_attendee_id,' . db_prefix() . 'sale_review_meeting_attendees.status as member_status');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'sale_review_meeting_attendees.staff_id');
+        $this->db->where('sale_review_meeting_attendees.sale_review_meeting_id', $sale_meeting_id);
+        return $this->db->get(db_prefix() . 'sale_review_meeting_attendees')->result_array();
+    }
+
+
+    public function delete_sale_review_meeting_attendees($sale_meeting_id) {
+        $this->db->where('sale_review_meeting_attendees.sale_review_meeting_id', $sale_meeting_id);
+        $this->db->delete(db_prefix() . 'sale_review_meeting_attendees');
+
+        log_activity('Sale Review Meeting Attendees Deleted [ID: ' . $sale_meeting_id);
+
+        hooks()->do_action('after_sale_review_meeting_attendees_deleted', $sale_meeting_id);
+
+        return true;
+    }
 
 
     public function update_sale_review_meeting_with_task_id($data,$id)

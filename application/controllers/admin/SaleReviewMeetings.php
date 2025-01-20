@@ -200,7 +200,7 @@ class SaleReviewMeetings extends AdminController
             $data                = $this->input->post();
           
             if ($id == '') {    // CREATE CASE
-             
+              
                 if (staff_cant('create', 'sale_review_meetings')) {
                     access_denied('SaleReviewMeetings');
                 }
@@ -238,14 +238,48 @@ class SaleReviewMeetings extends AdminController
                     }
                 }
               
-              
+                // Check for null or empty values
+                $hasEmptyValuesStaff = in_array(null, $data['staff_id'], true) || in_array('', $data['staff_id'], true);
+
+                // Alternative: Using array_filter
+                $filteredStaff = array_filter($data['staff_id'], function($value) {
+                    return $value === null || $value === '';
+                });
+
+                if ($hasEmptyValuesStaff || !empty($filteredStaff)) {
+                    set_alert('warning', _l('Please Select Required Meeting Attendees'));
+                    redirect(admin_url('SaleReviewMeetings/salereviewmeeting'));
+                } 
+
+                // Initialize an empty array to hold the final result
+                $resultArray = [];
+                for ($i = 0; $i < count($data['staff_id']); $i++) {
+                    // Use the staff_id as the key and attendee_status as the value
+                    $resultArray[$data['staff_id'][$i]] = $data['attendee_status'][$i];
+                }
+
+            
+
                 $id = $this->sale_review_meetings_model->add_sale_review_meeting($data);
                 // $id = 7;
                 if ($id) {
+                    if(!empty($resultArray)){
+                        foreach ($resultArray as $key => $value) {
+                            $data2['sale_review_meeting_id'] = $id;
+                            $data2['staff_id'] = $key;
+                            $data2['status'] = $value;
+                            $assignees[] = $key;
+                            $this->sale_review_meetings_model->add_sale_review_meeting_attendees($data2);
+                        }        
+                    }
+                    else{
+                        $assignees = array();
+                    }
+                   
                     ///////////////////////////////////
                     if (staff_cant('edit', 'tasks') && staff_cant('create', 'tasks')) {
                         set_alert('success',  _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Because User Has No Permission Of It'));
-                        redirect(admin_url('SaleReviewMeetings'));
+                        redirect(admin_url('SaleReviewMeetings/view/'.$id));
                         ajax_access_denied();
                     }
                     $task_data = [];
@@ -279,13 +313,13 @@ class SaleReviewMeetings extends AdminController
                     $task_data['billable'] = 0;
                     $task_data['milestone'] = 0;
                     $task_data['sale_review_meeting_id'] = $id;
-                    if (isset($data['staff_id'])) {
-                        $assignees[] = $data['staff_id'];
-                        unset($data['assignees']);
-                    }
-                    else{
-                        $assignees = array();
-                    }
+                    // if (isset($data['staff_id'])) {
+                    //     $assignees[] = $data['staff_id'];
+                    //     unset($data['assignees']);
+                    // }
+                    // else{
+                    //     $assignees = array();
+                    // }
                     $task_id      = $this->tasks_model->add_sale_review_task($task_data,$assignees);
                 
                     if ($task_id) {
@@ -294,16 +328,19 @@ class SaleReviewMeetings extends AdminController
                     
                         if($update){
                             set_alert('success', _l('Sale Review Meeting Added Successfully With Its Relevant Task'));
-                            redirect(admin_url('SaleReviewMeetings'));
+                            // redirect(admin_url('SaleReviewMeetings'));
+                            redirect(admin_url('SaleReviewMeetings/view/'.$id));
                         }
                         else{
                             set_alert('success', _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Due To Some Issue'));
-                            redirect(admin_url('SaleReviewMeetings'));
+                            // redirect(admin_url('SaleReviewMeetings'));
+                            redirect(admin_url('SaleReviewMeetings/view/'.$id));
                         }
                     }
                     else{
                         set_alert('success', _l('Sale Review Meeting Added Successfully But Its Task Is Not Added Due To Some Issue'));
-                        redirect(admin_url('SaleReviewMeetings'));
+                        // redirect(admin_url('SaleReviewMeetings'));
+                        redirect(admin_url('SaleReviewMeetings/view/'.$id));
                     }
                     ///////////////////////////////////
                  
@@ -344,13 +381,50 @@ class SaleReviewMeetings extends AdminController
                     }
                 }
 
+                  // Check for null or empty values
+                  $hasEmptyValuesStaff = in_array(null, $data['staff_id'], true) || in_array('', $data['staff_id'], true);
+
+                  // Alternative: Using array_filter
+                  $filteredStaff = array_filter($data['staff_id'], function($value) {
+                      return $value === null || $value === '';
+                  });
+  
+                  if ($hasEmptyValuesStaff || !empty($filteredStaff)) {
+                      set_alert('warning', _l('Please Select Required Meeting Attendees'));
+                      redirect(admin_url('SaleReviewMeetings/salereviewmeeting/'.$id));
+                  } 
+  
+                  // Initialize an empty array to hold the final result
+                  $resultArray = [];
+                  for ($i = 0; $i < count($data['staff_id']); $i++) {
+                      // Use the staff_id as the key and attendee_status as the value
+                      $resultArray[$data['staff_id'][$i]] = $data['attendee_status'][$i];
+                  }
+
+
                 $success = $this->sale_review_meetings_model->update_sale_review_meeting($data, $id);
                 if ($success) {
+                    if(!empty($resultArray)){
+                        $this->sale_review_meetings_model->delete_sale_review_meeting_attendees($success);
+                        foreach ($resultArray as $key => $value) {
+                            $data2['sale_review_meeting_id'] = $success;
+                            $data2['staff_id'] = $key;
+                            $data2['status'] = $value;
+                            $assignees[] = $key;
+                            $this->sale_review_meetings_model->add_sale_review_meeting_attendees($data2);
+                        }        
+                    }
+                    else{
+                        $assignees = array();
+                    }
+
                     ///////////////////////////////////////////////////////////
                     if (staff_cant('edit', 'tasks')) {
                         set_alert('success',  _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Because User Has No Permission Of It'));
-                        redirect(admin_url('SaleReviewMeetings'));
+                        // redirect(admin_url('SaleReviewMeetings'));
+                        redirect(admin_url('SaleReviewMeetings/view/'.$id));
                         ajax_access_denied();
+
                     }
                     $task_data = [];
                    
@@ -383,13 +457,13 @@ class SaleReviewMeetings extends AdminController
                     $task_data['billable'] = 0;
                     $task_data['milestone'] = 0;
                     $task_data['sale_review_meeting_id'] = $id;
-                    if (isset($data['staff_id'])) {
-                        $assignees[] = $data['staff_id'];
-                        unset($data['assignees']);
-                    }
-                    else{
-                        $assignees = array();
-                    }
+                    // if (isset($data['staff_id'])) {
+                    //     $assignees[] = $data['staff_id'];
+                    //     unset($data['assignees']);
+                    // }
+                    // else{
+                    //     $assignees = array();
+                    // }
                     $saleMeeting = $this->sale_review_meetings_model->get_sale_meetings($id);
                     
                     if($saleMeeting->task_id){
@@ -397,12 +471,14 @@ class SaleReviewMeetings extends AdminController
                         if ($task_id) {
                          
                             set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
-                            redirect(admin_url('SaleReviewMeetings'));
+                            // redirect(admin_url('SaleReviewMeetings'));
+                            redirect(admin_url('SaleReviewMeetings/view/'.$id));
                           
                         }
                         else{
                             set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
-                            redirect(admin_url('SaleReviewMeetings'));
+                            // redirect(admin_url('SaleReviewMeetings'));
+                            redirect(admin_url('SaleReviewMeetings/view/'.$id));
                         }
                     }
                     else{
@@ -411,19 +487,23 @@ class SaleReviewMeetings extends AdminController
                             $data2['task_id'] = $task_id;
                             $update = $this->sale_review_meetings_model->update_sale_review_meeting_with_task_id($data2,$id);
                             set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
-                            redirect(admin_url('SaleReviewMeetings'));
+                            // redirect(admin_url('SaleReviewMeetings'));
+                            redirect(admin_url('SaleReviewMeetings/view/'.$id));
                             if($update){
                                 set_alert('success', _l('Sale Review Meeting Updated Successfully With Its Relevant Task'));
-                                redirect(admin_url('SaleReviewMeetings'));
+                                // redirect(admin_url('SaleReviewMeetings'));
+                                redirect(admin_url('SaleReviewMeetings/view/'.$id));
                             }
                             else{
                                 set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
-                                redirect(admin_url('SaleReviewMeetings'));
+                                // redirect(admin_url('SaleReviewMeetings'));
+                                redirect(admin_url('SaleReviewMeetings/view/'.$id));
                             }
                         }
                         else{
                             set_alert('success', _l('Sale Review Meeting Updated Successfully But Its Task Is Not Updated Due To Some Issue'));
-                            redirect(admin_url('SaleReviewMeetings'));
+                            // redirect(admin_url('SaleReviewMeetings'));
+                            redirect(admin_url('SaleReviewMeetings/view/'.$id));
                         }
                     }
                   
@@ -431,7 +511,8 @@ class SaleReviewMeetings extends AdminController
 
                 }
                 // redirect(admin_url('visitplans/view/' . $id));
-                redirect(admin_url('SaleReviewMeetings'));
+                // redirect(admin_url('SaleReviewMeetings'));
+                redirect(admin_url('SaleReviewMeetings/view/'.$id));
             }
         }
         if ($id == '') {
@@ -441,7 +522,18 @@ class SaleReviewMeetings extends AdminController
         {
           
 
+            $attendee_array = array();
             $data['sale_review_meeting']  = $this->sale_review_meetings_model->get_sale_meetings($id);
+            $attendees  = $this->sale_review_meetings_model->get_sale_meeting_attendees($id);
+            if(!empty($attendees)){
+                foreach ($attendees as $key => $value) {
+                    $attendee_array[] = [
+                        'staff_id' => $value['staff_id'],
+                        'status' => $value['status'],
+                    ];
+                }
+            }
+          $data['attendees'] = $attendee_array;
             // $data['sale_review_meeting_updates'] = $this->sale_review_meetings_model->get_sale_meeting_updates($id);
             $title                   = _l('edit', _l('Sale Review Meeting'));
         }
@@ -552,6 +644,22 @@ class SaleReviewMeetings extends AdminController
         
 
             $data['title']          = _l('Sale Review Meeting No.').$data['sale_meeting']->id;
+        
+            $attendee_array = array();
+            $data['sale_review_meeting']  = $this->sale_review_meetings_model->get_sale_meetings($data['sale_meeting']->id);
+            $attendees  = $this->sale_review_meetings_model->get_sale_meeting_attendees_with_relations($data['sale_meeting']->id);
+         
+            if(!empty($attendees)){
+                foreach ($attendees as $key => $value) {
+                    $attendee_array[] = [
+                        'staff_id' => $value['member_id'],
+                        'staff_name' => $value['member_first_name'].' '.$value['member_last_name'],
+                        'staff_role' => $value['member_role'],
+                        'status' => $value['member_status'],
+                    ];
+                }
+            }
+          $data['attendees'] = $attendee_array;
         
             $this->load->view('admin/sale_review_meetings/view', $data);
         } else {

@@ -116,12 +116,52 @@
 
 
 
+                <?php if(!empty($attendees)){ ?>
+                <div class="row">
+                    <hr class="hr-panel-separator" />
+                    <div align="center" class="col-md-12">
+                        <h5 class="tw-font-semibold tw-text-base tw-mb-4">
+                            <?php echo _l('Meeting Attendees'); ?>
+                        </h5>
+                        <hr class="hr-panel-separator" />
+                    </div>
+
+
+                    <div class="col-md-12">
+                        <table class="table table-bordered table-striped tw-text-sm">
+                            <thead>
+                                <tr>
+                                    <th class="tw-text-neutral-500"><?php echo _l('#'); ?></th>
+                                    <th class="tw-text-neutral-500"><?php echo _l('Name'); ?></th>
+                                    <th class="tw-text-neutral-500"><?php echo _l('Role'); ?></th>
+                                    <th class="tw-text-neutral-500"><?php echo _l('Status'); ?></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <?php foreach ($attendees as $key=> $attendee) { ?>
+                                    <tr>
+                                        <td class="tw-text-neutral-900"><?php echo e($key+1); ?></td>
+                                        <td class="tw-text-neutral-900"><?php echo e($attendee['staff_name'])?></td>
+                                        <td class="tw-text-neutral-900"><?php echo e($attendee['staff_role']); ?></td>
+                                        <td class="tw-text-neutral-900"><?php echo e($attendee['status']); ?></td>
+                                    </tr>
+                                <?php } ?>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+        <?php  } ?>
+
+
 
 
 
 
         <?php if(!empty($sale_meeting_updates)){ ?>
                 <div class="row">
+                    <br>
+                    <br>
+                    <br>
                     <hr class="hr-panel-separator" />
                     <div align="center" class="col-md-12">
                         <h5 class="tw-font-semibold tw-text-base tw-mb-4">
@@ -160,6 +200,7 @@
                     </div>
                 </div>
         <?php  } ?>
+
             </div>
         </div>
         <?php hooks()->do_action('admin_project_overview_end_of_project_overview_left', $project) ?>

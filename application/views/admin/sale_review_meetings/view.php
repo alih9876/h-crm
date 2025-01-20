@@ -49,6 +49,13 @@
                                             <?php echo _l('New Sale Review Meeting'); ?>
                                         </a>
                                     <?php } ?>
+                                    <?php if (staff_can('edit', 'sale_review_meetings')) { ?>
+                                        <a href="<?php echo admin_url('SaleReviewMeetings/salereviewmeeting/'); ?><?php echo $sale_meeting->id ?>"
+                                            class="btn btn-primary pull-left display-block mright5">
+                                            <i class="fa-regular fa-edit tw-mr-1"></i>
+                                            <?php echo _l('Edit Sale Review Meeting'); ?>
+                                        </a>
+                                    <?php } ?>
                                     <?php if (staff_can('edit', 'sale_review_meeting_updates') || staff_can('create', 'sale_review_meeting_updates')) { ?>
                                             <a href="#sale_review_meeting_update_modal_<?php echo $sale_meeting->id ?>"
                                                     data-toggle="modal" class="btn btn-primary pull-left display-block mright5">

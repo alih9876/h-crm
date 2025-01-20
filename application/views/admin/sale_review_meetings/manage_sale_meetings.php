@@ -49,9 +49,9 @@
                                                             <th style="min-width:6rem; position:sticky; left:16rem;">
                                                                 <?php echo _l('Date'); ?>
                                                             </th>
-                                                            <th style="min-width:6rem; position:sticky; left:22rem;">
+                                                            <!-- <th style="min-width:6rem; position:sticky; left:22rem;">
                                                                 <?php echo _l('Officer Concerned'); ?>
-                                                            </th>
+                                                            </th> -->
                                                             <th style="min-width:6rem;">
                                                                 <?php echo _l('Deadline'); ?>
                                                             </th>
@@ -144,9 +144,9 @@
                                                                     ?>                                 
                                                                     <?php echo e($dateTime->format('d-M-Y')); ?>
                                                                 </td>
-                                                                <td style="min-width:6rem; position:sticky; left:22rem; background: white !important; ">
+                                                                <!-- <td style="min-width:6rem; position:sticky; left:22rem; background: white !important; ">
                                                                     <?php echo e($sale_meeting['member_first_name'] . ' ' . $sale_meeting['member_last_name']); ?>
-                                                                </td>
+                                                                </td> -->
                                                                 <td>
                                                                     <?php
                                                                     if ($sale_meeting['deadline']) {
