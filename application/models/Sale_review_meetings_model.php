@@ -373,7 +373,7 @@ class Sale_review_meetings_model extends App_Model
         $date = $data['date'];
         $dateTime = new DateTime($date);
         $data1['date'] = $dateTime->format('Y-m-d');
-        $data1['staff_id'] = (int)$data['staff_id']; 
+        // $data1['staff_id'] = (int)$data['staff_id']; 
 
         if($data['deadline']){
             $deadline = $data['deadline'];

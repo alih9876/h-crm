@@ -43,12 +43,12 @@
                             </div>
 
 
-                            <div class="sm:tw-col-span-1 project-overview-id">
+                            <!-- <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('Officer Concerned'); ?> 
                                 </dt>
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($sale_meeting->member_first_name.' '.$sale_meeting->member_last_name); ?></dd>
-                            </div>
+                            </div> -->
 
 
                           
@@ -79,11 +79,16 @@
                                     <?php echo _l('Deadline'); ?> 
                                 </dt>
                                 <?php
-                                 
-                                    $dateTime = new DateTime($sale_meeting->deadline);
+                                    if($sale_meeting->deadline){
+                                        $dateTime = new DateTime($sale_meeting->deadline);
+                                        $result = $dateTime->format('d-M-Y');
+                                    }
+                                    else{
+                                        $result = '-';  
+                                    }
                               
                                 ?>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($result); ?></dd>
                             </div>
 
 
@@ -92,11 +97,16 @@
                                     <?php echo _l('Revision Deadline'); ?> 
                                 </dt>
                                 <?php
-                                 
-                                    $dateTime = new DateTime($sale_meeting->rev_deadline);
+                                    if($sale_meeting->rev_deadline){
+                                        $dateTime = new DateTime($sale_meeting->rev_deadline);
+                                        $result = $dateTime->format('d-M-Y');
+                                    }
+                                    else{
+                                        $result = '-';  
+                                    }
                               
                                 ?>
-                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($dateTime->format('d-M-Y')); ?></dd>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php  echo e($result); ?></dd>
                             </div>
 
                          
