@@ -307,6 +307,52 @@ class Projects_model extends App_Model
 
 
 
+    public function get_all_achieved($current_year_id = null)
+    {
+        $this->db->select('SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
+        $result = $this->db->get(db_prefix() . 'projects')->row_array();
+        return $result['total_amount'] ?? 0; // Return 0 if no data found
+        // return $this->db->get(db_prefix() . 'targets')->result_array();
+    }
+
+
+    public function get_all_achieved_by_product($current_year_id = null)
+    {
+        $this->db->select('SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'projects.product_id', 'left');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
+        $this->db->group_by(db_prefix() .'projects.product_id');
+        $query = $this->db->get(db_prefix() . 'projects');
+        return $query->result_array(); // Returns the result as an array
+    }
+
+
+
+    public function get_all_achieved_by_sector($current_year_id = null)
+    {
+        $this->db->select('SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'projects.sector_id', 'left');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
+        $this->db->group_by(db_prefix() .'projects.sector_id');
+        $query = $this->db->get(db_prefix() . 'projects');
+        return $query->result_array(); // Returns the result as an array
+    }
+
+    
+
+    public function get_all_achieved_by_member($current_year_id = null)
+    {
+        $this->db->select('SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->join(db_prefix() . 'project_members', db_prefix() . 'project_members.project_id=' . db_prefix() . 'projects.id');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'project_members.staff_id', 'left');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
+        // $this->db->group_by(db_prefix() .'projects.sector_id');
+        $this->db->group_by(db_prefix() .'project_members.staff_id');
+        $query = $this->db->get(db_prefix() . 'projects');
+        return $query->result_array(); // Returns the result as an array
+    }
+
 
     public function calculate_total_by_project_hourly_rate($seconds, $hourly_rate)
     {

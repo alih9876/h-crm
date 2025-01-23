@@ -11,6 +11,51 @@ class Targets_model extends App_Model
         parent::__construct();
     }
 
+    public function get_all_budgets($current_year_id = null)
+    {
+        $this->db->select('SUM(' . db_prefix() . 'targets.amount) as total_amount');
+        $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+        $result = $this->db->get(db_prefix() . 'targets')->row_array();
+        return $result['total_amount'] ?? 0; // Return 0 if no data found
+        // return $this->db->get(db_prefix() . 'targets')->result_array();
+    }
+
+
+    public function get_all_budgets_by_product($current_year_id = null)
+{
+    $this->db->select(db_prefix() .'targets.product_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'products.name as product_name');
+    $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'targets.product_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->group_by(db_prefix() .'targets.product_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
+
+public function get_all_budgets_by_sector($current_year_id = null)
+{
+    $this->db->select(db_prefix() .'targets.sector_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'departments.name as sector_name');
+    $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'targets.sector_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->group_by(db_prefix() .'targets.sector_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
+
+
+
+public function get_all_budgets_by_member($current_year_id = null)
+{
+    $this->db->select(db_prefix() .'targets.member_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'staff.firstname as member_first_name
+    ,'.db_prefix() . 'staff.lastname as member_last_name');
+    $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'targets.member_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->group_by(db_prefix() .'targets.member_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
     /**
      * Get lead
      * @param  string $id Optional - leadid

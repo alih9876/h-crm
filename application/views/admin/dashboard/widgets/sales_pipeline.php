@@ -6,7 +6,7 @@
             <div class="horizontal-scrollable-tabs panel-full-width-tabs">
                 <div class="scroller scroller-left arrow-left"><i class="fa fa-angle-left"></i></div>
                 <div class="scroller scroller-right arrow-right"><i class="fa fa-angle-right"></i></div>
-                <h4 class="tw-text-center">Sales Pipeline</h4>
+                <h4 class="tw-text-center">Inquiries</h4>
             </div>
             <div class="tab-content tw-mt-5">
                 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
@@ -14,15 +14,16 @@
                         <thead>
                         <tr>
                             <th><?php echo _l('#'); ?></th>
+                            <th><?php echo _l('Name'); ?></th>
                             <th><?php echo _l('Segment'); ?></th>
                             <th><?php echo _l('Sector'); ?></th>
-                            <th><?php echo _l('Customer'); ?></th>
+                            <th><?php echo _l('Member'); ?></th>
                             <th><?php echo _l('Remarks'); ?></th>
                             <th><?php echo _l('Enquiry Status'); ?></th>
                         </tr>
                         </thead>
                         <tbody>
-                        <?php foreach ($sales_pipelines as $key=> $pipeline) {
+                        <?php foreach ($inquiries as $key=> $inq) {
                                 if($key + 1 > 5){
                                     break;
                                 }
@@ -33,35 +34,40 @@
                                 </td>
                                 <td>      
                                     <span>
-                                        <?php echo e($pipeline['segment']); ?>
+                                        <?php echo e($inq['name']); ?>
+                                    </span>
+                                </td>
+                                <td>      
+                                    <span>
+                                        <?php echo e($inq['segment']); ?>
                                     </span>
                                 </td>
                                 <td>
                                     <span>
-                                        <?php echo e($pipeline['sector_name']); ?>
+                                        <?php echo e($inq['sector_name']); ?>
                                     </span>
                                 </td>
                                 <td>
                                     <span>
-                                        <?php echo e($pipeline['customer_name']); ?>
+                                        <?php echo e($inq['member_first_name'].' '.$inq['member_last_name']); ?>
                                     </span>
                                 </td>
 
                                 <td>
                                     <span>
                                         <?php
-                                            $decodedString = html_entity_decode($pipeline['remarks']);
+                                            $decodedString = html_entity_decode($inq['remarks']);
                                             $plainText = strip_tags($decodedString);
                                             $formattedText = wordwrap($plainText, 120, "\n", true);
                                         ?>
-                                        <?php echo e($pipeline['remarks'] ? $formattedText : ''); ?>
+                                        <?php echo e($inq['remarks'] ? $formattedText : ''); ?>
                                     </span>
                                 </td>
                                 <td>
-                                <div class="circular-progress" data-percent="<?php echo $pipeline['enquiry_status'] ?>"
+                                <div class="circular-progress" data-percent="<?php echo $inq['enquiry_status'] ?>"
                                     data-total="100" data-color=" #6f7e92" data-light-color="#c9d4e1">
                                     <div class="inner-circle">
-                                        <?php echo e($pipeline['enquiry_status']); ?>
+                                        <?php echo e($inq['enquiry_status']); ?>
                                     </div>
                                 </div>
                                 </td>

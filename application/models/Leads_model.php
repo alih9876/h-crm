@@ -18,11 +18,19 @@ class Leads_model extends App_Model
      */
     public function get($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'leads.name, ' . db_prefix() . 'leads.id,' . db_prefix() . 'leads_status.name as status_name,' . db_prefix() . 'leads_sources.name as source_name,' . db_prefix() . 'departments.name as sector_name,' . db_prefix() . 'products.name as product_name');
+        $this->db->select('*,' . db_prefix() . 'leads.name,
+         ' . db_prefix() . 'leads.id,
+         ' . db_prefix() . 'leads_status.name as status_name,
+         ' . db_prefix() . 'leads_sources.name as source_name,
+         ' . db_prefix() . 'staff.firstname as member_first_name,
+         ' . db_prefix() . 'staff.lastname as member_last_name,
+         ' . db_prefix() . 'departments.name as sector_name,
+         ' . db_prefix() . 'products.name as product_name');
         $this->db->join(db_prefix() . 'leads_status', db_prefix() . 'leads_status.id=' . db_prefix() . 'leads.status', 'left');
         $this->db->join(db_prefix() . 'leads_sources', db_prefix() . 'leads_sources.id=' . db_prefix() . 'leads.source', 'left');
         $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'leads.department_id', 'left');
         $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'leads.product_id', 'left');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'leads.assigned', 'left');
 
         $this->db->where($where);
 
