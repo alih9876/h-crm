@@ -1,4 +1,215 @@
-<?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
+
+<?php if($allEnquiries > 0){ ?>
+<div class="tw-bg-white panel_s tw-rounded-md" style="display: block;margin: 0;padding: 2rem; width: 100%;">
+    <div class="horizontal-tabs">
+        <ul class="nav nav-tabs nav-tabs-horizontal" role="tablist">
+            <li role="presentation" class="active">
+                <a href="#all_enquiries" aria-controls="all_enquiries" role="tab" data-toggle="tab">
+                    <i class="fa fa-list menu-icon"></i> <?php echo _l('All'); ?>
+                </a>
+            </li>
+            <li role="presentation">
+                <a href="#team_wise_enquiries" onclick="init_table_staff_projects(true);" aria-controls="team_wise_enquiries"
+                    role="tab" data-toggle="tab">
+                    <i class="fa fa-users menu-icon"></i> <?php echo _l('Member'); ?>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="tab-content tw-mt-5">
+        <div role="tabpanel" class="tab-pane active" id="all_enquiries">
+            <figure class="highcharts-figure">
+                <div id="container_all_enquiries"></div>
+            </figure>
+        </div>
+        <div role="tabpanel" class="tab-pane" id="team_wise_enquiries">
+            <figure class="highcharts-figure">
+                <div id="container_team_wise_enquiries"></div>
+            </figure>
+        </div>
+    </div>
+  
+<?php  }?>
+
+    <script>
+        // Highcharts.chart( 'container_all_enquiries', {
+        //     chart: {
+        //         type: 'column'
+        //     },
+        //     title: {
+        //         text: 'Enquiries'
+        //     },
+        //     subtitle: {
+        //         text: ''
+        //     },
+        //     xAxis: {
+        //         categories: [ 'A'],
+           
+        //         crosshair: true,
+        //         accessibility: {
+        //             description: 'Categories'
+        //         }
+        //     },
+        //     credits: {
+        //         enabled: false
+        //     },
+        //     yAxis: {
+        //         min: 0,
+        //         title: {
+        //             text: 'Budget (Mn)'
+        //             // text: ''
+        //         },
+        //         labels: {
+        //             formatter: function() {
+        //                 return 'Rs. ' + this.value + ' Mn';
+        //             }
+        //         }
+        //     },
+        //     tooltip: {
+        //         // valueSuffix: ''
+        //         valueSuffix: ' Mn',
+        //          valuePrefix: 'Rs. '
+        //     },
+        //     plotOptions: {
+        //         column: {
+        //             pointPadding: 0.2,
+        //             borderWidth: 0
+        //         }
+        //     },
+        //     series: [
+        //         {
+        //             name: 'Target',
+        //             data: [<?= $allBudget ?>]
+        //         },
+        //         {
+        //             name: 'Achieved',
+        //             data: [<?= $allAchieved ?>]
+        //         }
+        //     ]
+        // } );
+
+
+        Highcharts.chart('container_all_enquiries', {
+            chart: {
+                type: 'bar'
+            },
+            title: {
+                text: 'Enquiries'
+            },
+            xAxis: {
+                categories: ['Enquiries']
+            },
+            yAxis: {
+                min: 0,
+                allowDecimals: false, // Ensures no decimals are shown
+                tickInterval: 1, // Sets the interval to 1
+                title: {
+                    text: 'Number of Enquiries'
+                }
+            },
+            credits: {
+                enabled: false
+            },
+            series: [{
+                name: 'Enquiries',
+                data: [<?= $allEnquiries; ?>]
+            }]
+        });
+
+
+    </script>
+
+<script>
+    Highcharts.chart( 'container_team_wise_enquiries', {
+            chart: {
+                type: 'column'
+            },
+            title: {
+                text: 'Member wise Enquiries'
+            },
+            xAxis: {
+                categories: [ <?= $enquiryMembersNames ?> ], // List of member names
+                crosshair: true,
+                accessibility: {
+                    description: 'Members'
+                }
+            },
+            yAxis: {
+                min: 0,
+                allowDecimals: false, // Ensure whole numbers
+                title: {
+                    text: 'Number of Enquiries'
+                }
+            },
+        
+            tooltip: {
+                outside: false,
+                formatter: function () {
+                    return `<b>${this.key}</b><br>` +
+                           `Number Of Enquiries: ${this.points[0].point.y}<br>`;
+                },
+                shared: true // Allows multiple series to be displayed in the tooltip
+            },
+
+        
+            plotOptions: {
+                column: {
+                    pointPadding: 0.2,
+                    borderWidth: 0,
+                    dataLabels: {
+                        useHTML: true,
+                        enabled: true,
+                        formatter: function () {
+                            return `<div style="text-align: center;">
+                                    <img src="${ this.point.image }" style="width: 50px; height: 50px; border-radius: 50%; margin-bottom: 5px;" />
+                                    <br>${ this.y }
+                            </div>`;
+
+                            return `Total: ${this.y}`;
+                        }
+                    }
+                }
+            },
+
+
+            series: [
+                {
+                    name: 'Enquiries',
+                    data: <?= $enquiryMembersImages ?> // Pass combined data for each person
+                }
+            ],
+
+            credits: {
+                enabled: false
+            }
+        } );
+
+     
+
+</script>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <div class="widget tw-mt-5" id="widget-<?php echo create_widget_id(); ?>" data-name="<?php echo _l('user_widget'); ?>">
     <div class="panel_s user-data">
         <div class="panel-body">
@@ -73,21 +284,7 @@
                                 </td>
                             </tr>
                         <?php } ?>
-                        <!-- <tr>
-                            <td>1.</td>
-                            <td>Commercial</td>
-                            <td>Boilers</td>
-                            <td>Indus Sugar Mills</td>
-                            <td>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fuga, quidem dicta deserunt quae quo laboriosam illo explicabo? Aperiam facere fugit dignissimos harum tempora a, facilis, illum eveniet mollitia esse libero!</td>
-                            <td>
-                                <div class="circular-progress" data-percent="24"
-                                    data-total="89" data-color=" #6f7e92" data-light-color="#c9d4e1">
-                                    <div class="inner-circle">
-                                        <?php echo e($total_leads_converted); ?>%
-                                    </div>
-                                </div>
-                            </td>
-                        </tr> -->
+                   
                         </tbody>
                     </table>
             </div>
@@ -137,10 +334,6 @@
                 const color = bar.dataset.color || "#1bcfb4";
                 const lightColor = bar.dataset.lightColor || "#A8ECE2";
 
-                // const gradient = `conic-gradient(
-                //     ${ color } ${ percent }%, 
-                //     ${ lightColor } ${ percent }%
-                // )`;
                 const gradient = `conic-gradient(
                     ${ color } ${ percent }, 
                     ${ lightColor } ${ percent }
@@ -148,10 +341,9 @@
 
                 bar.style.background = gradient;
 
-                // bar.querySelector( ".inner-circle" ).textContent = `${ Math.round( percent ) }%`;
                 bar.querySelector( ".inner-circle" ).textContent = `${ Math.round( percent ) }`;
             } );
         } );
 
     </script>
-</div>
+</div> -->

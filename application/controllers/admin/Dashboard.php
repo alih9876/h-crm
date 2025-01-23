@@ -17,6 +17,7 @@ class Dashboard extends AdminController
         $this->load->model('departments_model');
         $this->load->model('targets_model');
         $this->load->model('projects_model');
+        $this->load->model('leads_model');
         $this->load->model('todo_model');
         $data['departments'] = $this->departments_model->get();
 
@@ -91,6 +92,55 @@ class Dashboard extends AdminController
             set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
+
+        $members_enquiries_string = null;
+        $enquiry_members_names_string = null;
+
+        $allEnquiries  = (int)$this->leads_model->get_all_enquiries_count($current_year_id);
+      
+        $allEnquiriesByMembers  = $this->leads_model->get_all_enquiries_by_member($current_year_id);
+      
+        if(!empty($allEnquiriesByMembers)){
+            foreach ($allEnquiriesByMembers as $key => $value) {
+                $enquiry_member_names[] = $value['member_first_name'].' '.$value['member_last_name'];
+                $member_enquiries[] = (int)$value['total_records'];
+                $enquiry_member_images[] = staff_profile_image_url($value['member_id'], 'thumb');
+            }
+          
+            $quotedArray = array_map(function($item) {
+                return "'$item'";
+            }, $enquiry_member_names);
+
+            $quotedArray3 = array_map(function($item) {
+                return "'$item'";
+            }, $enquiry_member_images);
+        
+            foreach ($member_enquiries as $key => $value) {
+                $dataArray2[] = [
+                'y' => $value,
+                'image'=>"" . str_replace("\\/", "/", $enquiry_member_images[$key]) . "",
+                // 'image' => $quotedArray2[$key] ?? null // Use null if the image key does not exist
+                ];
+                }
+            $enquiryMemberImages=json_encode($dataArray2,JSON_PRETTY_PRINT);
+            $enquiry_members_names_string = implode(',',$quotedArray);
+            $members_enquiries_string = implode(',',$member_enquiries);
+
+            $data['allEnquiries'] = $allEnquiries;
+            $data['enquiryMembersNames'] = $enquiry_members_names_string;
+            $data['enquiryMembersImages'] = $enquiryMemberImages;
+            $data['membersEnquiries'] = $members_enquiries_string;
+        
+          
+         
+           
+
+        }
+
+
+
+
+
         $sale_members = $this->staff_model->get();
         $data['sales_members'] = $sale_members;
         $data['sales_pipelines']  = $this->sale_pipelines_model->get_pipelines('',[],$current_year_id);

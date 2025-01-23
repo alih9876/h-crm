@@ -11,6 +11,61 @@ class Leads_model extends App_Model
         parent::__construct();
     }
 
+
+    // public function get_all_enquiries($current_year_id = null)
+    // {
+    //     $this->db->select('SUM(' . db_prefix() . 'targets.amount) as total_amount');
+    //     $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    //     $result = $this->db->get(db_prefix() . 'targets')->row_array();
+    //     return $result['total_amount'] ?? 0; // Return 0 if no data found
+    //     // return $this->db->get(db_prefix() . 'targets')->result_array();
+    // }
+
+
+    public function get_all_enquiries_count($current_year_id = null)
+{
+    $this->db->select('COUNT(*) as total_records'); // Use COUNT(*) to count all rows
+    $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id); // Apply the condition
+    $result = $this->db->get(db_prefix() . 'leads')->row_array(); // Execute the query and get a single row
+    return $result['total_records'] ?? 0; // Return 0 if no data found
+}
+
+
+
+public function get_all_enquiries_by_member($current_year_id = null)
+{
+    // $this->db->select(db_prefix() .'leads.assigned, COUNT(*) as total_records,'.db_prefix() . 'staff.firstname as member_first_name
+    // ,'.db_prefix() . 'staff.lastname as member_last_name');
+    // $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'leads.assigned', 'left');
+    // $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
+    // $this->db->group_by(db_prefix() .'leads.member_id');
+    // $query = $this->db->get(db_prefix() . 'leads');
+    // return $query->result_array(); // Returns the result as an array
+
+
+
+    $this->db->select(db_prefix() . 'leads.assigned, COUNT(*) as total_records, ' .
+    db_prefix() . 'staff.firstname as member_first_name, ' .
+    db_prefix() . 'staff.lastname as member_last_name');
+    $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid = ' . db_prefix() . 'leads.assigned', 'left');
+    $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
+    $this->db->group_by(db_prefix() . 'leads.assigned'); // Updated to group by assigned field
+    $query = $this->db->get(db_prefix() . 'leads');
+
+    if (!$query) {
+        echo $this->db->last_query();
+        echo $this->db->error();
+        return false;
+    }
+    
+    return $query->result_array();
+}
+
+
+
+
+
+
     /**
      * Get lead
      * @param  string $id Optional - leadid
