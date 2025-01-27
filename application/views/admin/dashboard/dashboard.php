@@ -1,5 +1,25 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
 <?php init_head(); ?>
+
+<style>
+    #widget-todos,
+    #widget-projects_activity,
+    #payments,
+    #widget-contracts_expiring,
+    #widget-tickets_report,
+    #widget-user_data{
+        display: none !important;
+    }
+
+    #widget-leads_chart{
+        margin-right: 1rem !important;
+    }
+
+    #widget-projects_chart{
+        margin-left: 1rem !important;
+    }
+</style>
+
 <div id="wrapper">
     <div class="screen-options-area"></div>
     <div class="screen-options-btn" style="margin: 0.5rem 0;">
@@ -20,37 +40,25 @@
 
             <div class="clearfix"></div>
 
-            <div class="col-md-12 mtop20" data-container="top-12">
-                <?php render_dashboard_widgets('top-12'); ?>
-            </div>
-
             <div class="col-md-12 mx-2" data-container="budget_chart">
                 <?php $this->load->view('admin/dashboard/widgets/budget_chart'); ?>
             </div>
 
-            <div class="col-md-12 mx-2" data-container="sales-pipeline">
+            <div class="col-md-12 mx-2 tw-mt-5" data-container="sales-pipeline">
                 <?php $this->load->view('admin/dashboard/widgets/sales_pipeline'); ?>
             </div>
 
-            <div class="col-md-12 mx-2" data-container="sales-team">
-                <?php $this->load->view('admin/dashboard/widgets/sales_team'); ?>
-            </div>
 
-            <?php hooks()->do_action('after_dashboard_top_container'); ?>
-
-            <div class="col-md-6" data-container="middle-left-6">
-                <?php render_dashboard_widgets('middle-left-6'); ?>
-            </div>
             <div class="col-md-6" data-container="middle-right-6">
                 <?php render_dashboard_widgets('middle-right-6'); ?>
             </div>
 
             <?php hooks()->do_action('after_dashboard_half_container'); ?>
 
-            <div class="col-md-8" data-container="left-8">
+            <div class="col-md-12" data-container="left-8">
                 <?php render_dashboard_widgets('left-8'); ?>
             </div>
-            <div class="col-md-4" data-container="right-4">
+            <div class="col-md-12 ui-sortable tw-flex" data-container="right-4">
                 <?php render_dashboard_widgets('right-4'); ?>
             </div>
 

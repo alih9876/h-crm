@@ -58,7 +58,7 @@
     <script>
         Highcharts.chart( 'container_all_budget', {
             chart: {
-                type: 'column'
+                type: 'bar'
             },
             title: {
                 text: 'Budget'
@@ -115,7 +115,7 @@
     <script>
         Highcharts.chart( 'container_product_wise_budget', {
             chart: {
-                type: 'column'
+                type: 'bar'
             },
             title: {
                 text: 'Product wise Budget'
@@ -178,7 +178,7 @@
 <script>
         Highcharts.chart( 'container_sector_wise_budget', {
             chart: {
-                type: 'column'
+                type: 'bar'
             },
             title: {
                 text: 'Sector wise Budget'
@@ -242,7 +242,7 @@
     <script>
         Highcharts.chart( 'container_team_wise_budget', {
             chart: {
-                type: 'column'
+                type: 'bar'
             },
             title: {
                 text: 'Team Member wise Budget'
