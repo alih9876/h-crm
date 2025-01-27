@@ -40,10 +40,10 @@ function app_init_admin_sidebar_menu_items()
     }
 
     $CI->app_menu->add_sidebar_menu_item('projects', [
-        'name'     => _l('projects'),
+        'name'     => _l('Sale Orders'),
         'href'     => admin_url('projects'),
         'icon'     => 'fa-solid fa-chart-gantt',
-        'position' => 10,
+        'position' => 2,
         'badge'    => [],
     ]);
 
