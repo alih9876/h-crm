@@ -43,10 +43,10 @@
                                                             <th>
                                                                 <?php echo _l('#'); ?>
                                                             </th>
-                                                            <th style="min-width:16rem; position:sticky; left:0;">
+                                                            <th style="min-width:16rem; position:sticky; left:0;z-index:9;">
                                                                 <?php echo _l('Action'); ?>
                                                             </th>
-                                                            <th style="min-width:6rem; position:sticky; left:16rem;">
+                                                            <th style="min-width:6rem; position:sticky; left:16rem;z-index:9;">
                                                                 <?php echo _l('Date'); ?>
                                                             </th>
                                                             <!-- <th style="min-width:6rem; position:sticky; left:22rem;">
