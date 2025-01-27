@@ -1,6 +1,6 @@
-<div class="tw-bg-white panel_s tw-rounded-md" style="display: block;margin: 0;padding: 2rem; width: 100%;">
+<div class="tw-bg-white panel_s tw-rounded-md" style="display: block;margin: 0;padding: 0.5rem; width: 100%;">
     <div class="horizontal-tabs">
-        <ul class="nav nav-tabs nav-tabs-horizontal" role="tablist">
+        <ul class="nav nav-tabs nav-tabs-horizontal" style="margin-bottom: 0 !important;" role="tablist">
             <li role="presentation" class="active">
                 <a href="#all_budget" aria-controls="all_budget" role="tab" data-toggle="tab">
                     <i class="fa fa-list menu-icon"></i> <?php echo _l('All'); ?>
@@ -26,7 +26,7 @@
             </li>
         </ul>
     </div>
-    <div class="tab-content tw-mt-5">
+    <div class="tab-content tw-mt-2">
         <div role="tabpanel" class="tab-pane active" id="all_budget">
             <figure class="highcharts-figure">
                 <div id="container_all_budget"></div>
