@@ -14,18 +14,16 @@ function app_init_admin_sidebar_menu_items()
         'badge'    => [],
     ]);
 
-    if (
-        staff_can('view',  'targets') || (staff_can('create',  'targets'))
-    ) {
-        $CI->app_menu->add_sidebar_menu_item('targets', [
-            'name'     => _l('Targets'),
-            'href'     => admin_url('targets'),
-            'position' => 5,
-            'icon'     => 'fa-regular fa-user',
-            'badge'    => [],
+    if (is_staff_member()) {
+        $CI->app_menu->add_sidebar_menu_item('leads', [
+            // 'name'     => _l('als_leads'),
+            'name' => _l('Enquiries'),
+            'href' => admin_url('leads'),
+            'icon' => 'fa-solid fa-envelopes-bulk',
+            'position' => 2,
+            'badge' => [],
         ]);
     }
-
 
     if (
         staff_can('view',  'customers')
@@ -35,12 +33,11 @@ function app_init_admin_sidebar_menu_items()
         $CI->app_menu->add_sidebar_menu_item('customers', [
             'name'     => _l('als_clients'),
             'href'     => admin_url('clients'),
-            'position' => 5,
+            'position' => 9,
             'icon'     => 'fa-regular fa-user',
             'badge'    => [],
         ]);
     }
-
 
     $CI->app_menu->add_sidebar_menu_item('projects', [
         'name'     => _l('projects'),
@@ -49,8 +46,6 @@ function app_init_admin_sidebar_menu_items()
         'position' => 10,
         'badge'    => [],
     ]);
-
-
 
     // if (is_staff_member()) {
     //     $CI->app_menu->add_sidebar_menu_item('orders', [
@@ -62,32 +57,15 @@ function app_init_admin_sidebar_menu_items()
     //     ]);
     // }
 
-    
-
-    if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('leads', [
-            // 'name'     => _l('als_leads'),
-            'name'     => _l('Enquiries'),
-            'href'     => admin_url('leads'),
-            'icon'     => 'fa-solid fa-envelopes-bulk',
-            'position' => 20,
-            'badge'    => [],
-        ]);
-    }
-
-
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('sale_review_meetings', [
             'name'     => _l('Sale Review Meetings'),
             'href'     => admin_url('SaleReviewMeetings'),
             'icon'     => 'fa-solid fa-users',
-            'position' => 25,
+            'position' => 3,
             'badge'    => [],
         ]);
     }
-
-
-
     
     // if (is_staff_member()) {
     //     $CI->app_menu->add_sidebar_menu_item('sale_pipelines', [
@@ -99,22 +77,15 @@ function app_init_admin_sidebar_menu_items()
     //     ]);
     // }
 
-
-
- 
-
-
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('plans', [
             'name'     => _l('Visit Plans'),
             'href'     => admin_url('VisitPlans'),
             'icon'     => 'fa-solid fa-clock',
-            'position' => 35,
+            'position' => 4,
             'badge'    => [],
         ]);
     }
-
-
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('fiscal_year', [
@@ -126,30 +97,25 @@ function app_init_admin_sidebar_menu_items()
         ]);
     }
 
-
-
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('total_available_market', [
             'name'     => _l('Total Available Market'),
             'href'     => admin_url('tams'),
             'icon'     => 'fa-solid fa-square-poll-vertical',
-            'position' => 45,
+            'position' => 5,
             'badge'    => [],
         ]);
     }
-
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('challenges', [
             'name'     => _l('Challenges faced by S&M'),
             'href'     => admin_url('challenges'),
             'icon'     => 'fa-solid fa-flag-checkered',
-            'position' => 45,
+            'position' => 6,
             'badge'    => [],
         ]);
     }
-
-
 
     if (is_staff_member()) {
         $CI->app_menu->add_sidebar_menu_item('quarters', [
@@ -161,44 +127,16 @@ function app_init_admin_sidebar_menu_items()
         ]);
     }
 
-    
-
-    if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('product_types', [
-            'name'     => _l('Product Types'),
-            'href'     => admin_url('ProductCategories'),
-            'icon'     => 'fa-solid fa-th-large',
-            'position' => 45,
-            'badge'    => [],
-        ]);
-    }
-
-
-    if (is_staff_member()) {
-        $CI->app_menu->add_sidebar_menu_item('products', [
-            'name'     => _l('Products'),
-            'href'     => admin_url('products'),
-            'icon'     => 'fa-solid fa-box-open',
-            'position' => 45,
-            'badge'    => [],
-        ]);
-    }
-
-
-
-
     if (staff_can('view-timesheets', 'reports') || staff_can('view', 'reports')) {
         $CI->app_menu->add_sidebar_menu_item('reports', [
             'collapse' => true,
             'name'     => _l('als_reports'),
             'href'     => admin_url('reports'),
             'icon'     => 'fa-regular fa-chart-bar',
-            'position' => 45,
+            'position' => 8,
             'badge'    => [],
         ]);
     }
-
-   
 
     if (staff_can('view',  'reports')) {
         $CI->app_menu->add_sidebar_children_item('reports', [
@@ -306,11 +244,10 @@ function app_init_admin_sidebar_menu_items()
     //     ]);
     // }
 
-
     $CI->app_menu->add_sidebar_menu_item('sales', [
         'collapse' => true,
         'name'     => _l('als_sales'),
-        'position' => 45,
+        'position' => 10,
         'icon'     => 'fa-solid fa-receipt',
         'badge'    => [],
     ]);
@@ -414,83 +351,13 @@ function app_init_admin_sidebar_menu_items()
         ]);
     }
 
- 
     $CI->app_menu->add_sidebar_menu_item('tasks', [
         'name'     => _l('als_tasks'),
         'href'     => admin_url('tasks'),
         'icon'     => 'fa-regular fa-circle-check',
-        'position' => 45,
+        'position' => 7,
         'badge'    => [],
     ]);
-
-    if ((!is_staff_member() && get_option('access_tickets_to_none_staff_members') == 1) || is_staff_member()) {
-        $enable_badge = get_option('enable_support_menu_badges');
-        $CI->app_menu->add_sidebar_menu_item('support', [
-            'collapse' => $enable_badge ? true : null,
-            'name'     => _l('Customer Complaints'),
-            'href'     => admin_url('tickets'),
-            'icon'     => 'fa-regular fa-life-ring',
-            'position' => 45,
-            'badge'    => [],
-        ]);
-
-        $CI->load->model('tickets_model');
-        $statuses = $CI->tickets_model->get_ticket_status();
-
-        if ($enable_badge) {
-            foreach ($statuses as $status) {
-                $CI->app_menu->add_sidebar_children_item('support', [
-                    'slug'     => 'support-' . $status['ticketstatusid'],
-                    'name'     => ticket_status_translate($status['ticketstatusid']),
-                    'href'     => admin_url('tickets/index/' . $status['ticketstatusid']),
-                    'position' => $status['statusorder'],
-                    'badge'    => [
-                        'value' => $CI->tickets_model->ticket_count($status['ticketstatusid']),
-                        'color' => $status['statuscolor'],
-                    ],
-                ]);
-            }
-        }
-    }
-
- 
-
-
-  
-
-
-
-
-  
-
-
-
-  
-
-
-  
-
-
-
-    if ((staff_can('view',  'estimate_request') || staff_can('view_own',  'estimate_request'))) {
-        $CI->app_menu->add_sidebar_menu_item('estimate_request', [
-            'name'     => _l('estimate_request'),
-            'href'     => admin_url('estimate_request'),
-            'position' => 46,
-            'icon'     => 'fa-regular fa-file',
-            'badge'    => [],
-        ]);
-    }
-
-    if (staff_can('view',  'knowledge_base')) {
-        $CI->app_menu->add_sidebar_menu_item('knowledge-base', [
-            'name'     => _l('als_kb'),
-            'href'     => admin_url('knowledge_base'),
-            'icon'     => 'fa-regular fa-folder-closed',
-            'position' => 50,
-            'badge'    => [],
-        ]);
-    }
 
     // Utilities
     $CI->app_menu->add_sidebar_menu_item('utilities', [
@@ -554,8 +421,83 @@ function app_init_admin_sidebar_menu_items()
         ]);
     }
 
-
     // Setup menu
+    if (
+        staff_can('view', 'targets') || (staff_can('create', 'targets'))
+    ) {
+        $CI->app_menu->add_setup_menu_item('targets', [
+            'name' => _l('Targets'),
+            'href' => admin_url('targets'),
+            'position' => 5,
+            'badge' => [],
+        ]);
+    }
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_setup_menu_item('product_types', [
+            'name' => _l('Product Types'),
+            'href' => admin_url('ProductCategories'),
+            'position' => 45,
+            'badge' => [],
+        ]);
+    }
+
+    if (is_staff_member()) {
+        $CI->app_menu->add_setup_menu_item('products', [
+            'name' => _l('Products'),
+            'href' => admin_url('products'),
+            'position' => 45,
+            'badge' => [],
+        ]);
+    }
+
+    if ((!is_staff_member() && get_option('access_tickets_to_none_staff_members') == 1) || is_staff_member()) {
+        $enable_badge = get_option('enable_support_menu_badges');
+        $CI->app_menu->add_setup_menu_item('support', [
+            'collapse' => $enable_badge ? true : null,
+            'name'     => _l('Customer Complaints'),
+            'href'     => admin_url('tickets'),
+            'position' => 45,
+            'badge'    => [],
+        ]);
+
+        $CI->load->model('tickets_model');
+        $statuses = $CI->tickets_model->get_ticket_status();
+
+        if ($enable_badge) {
+            foreach ($statuses as $status) {
+                $CI->app_menu->add_sidebar_children_item('support', [
+                    'slug'     => 'support-' . $status['ticketstatusid'],
+                    'name'     => ticket_status_translate($status['ticketstatusid']),
+                    'href'     => admin_url('tickets/index/' . $status['ticketstatusid']),
+                    'position' => $status['statusorder'],
+                    'badge'    => [
+                        'value' => $CI->tickets_model->ticket_count($status['ticketstatusid']),
+                        'color' => $status['statuscolor'],
+                    ],
+                ]);
+            }
+        }
+    }
+
+    if ((staff_can('view',  'estimate_request') || staff_can('view_own',  'estimate_request'))) {
+        $CI->app_menu->add_setup_menu_item('estimate_request', [
+            'name'     => _l('estimate_request'),
+            'href'     => admin_url('estimate_request'),
+            'position' => 46,
+            'badge'    => [],
+        ]);
+    }
+
+    if (staff_can('view',  'knowledge_base')) {
+        $CI->app_menu->add_setup_menu_item('knowledge-base', [
+            'name'     => _l('als_kb'),
+            'href'     => admin_url('knowledge_base'),
+            'position' => 50,
+            'badge'    => [],
+        ]);
+    }
+
     if (staff_can('view',  'staff')) {
         $CI->app_menu->add_setup_menu_item('staff', [
             'name'     => _l('als_staff'),
