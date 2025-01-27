@@ -111,7 +111,7 @@
         }
 
         .sidebar li.menu-item.active::after {
-            z-index: 14;
+            z-index: 4;
             content: " ";
             display: block;
             position: absolute;

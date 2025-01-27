@@ -1,4 +1,9 @@
 <?php defined('BASEPATH') or exit('No direct script access allowed'); ?>
+<style>
+    .lead-edit .row{
+        margin: 0 !important;
+    }
+</style>
 <div class="<?php if ($openEdit == true) {
     echo 'open-edit ';
     } ?>lead-wrapper" <?php if (isset($lead) && ($lead->junk == 1 || $lead->lost == 1)) {

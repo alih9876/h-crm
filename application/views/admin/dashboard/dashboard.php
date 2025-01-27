@@ -7,16 +7,19 @@
     #payments,
     #widget-contracts_expiring,
     #widget-tickets_report,
-    #widget-user_data{
+    #widget-user_data,
+    #widget-finance_overview{
         display: none !important;
     }
 
     #widget-leads_chart{
         margin-right: 1rem !important;
+        width: 50% !important;
     }
 
     #widget-projects_chart{
         margin-left: 1rem !important;
+        width: 50% !important;
     }
 </style>
 
