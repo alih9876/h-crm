@@ -11,6 +11,61 @@ class Leads_model extends App_Model
         parent::__construct();
     }
 
+
+    // public function get_all_enquiries($current_year_id = null)
+    // {
+    //     $this->db->select('SUM(' . db_prefix() . 'targets.amount) as total_amount');
+    //     $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    //     $result = $this->db->get(db_prefix() . 'targets')->row_array();
+    //     return $result['total_amount'] ?? 0; // Return 0 if no data found
+    //     // return $this->db->get(db_prefix() . 'targets')->result_array();
+    // }
+
+
+    public function get_all_enquiries_count($current_year_id = null)
+{
+    $this->db->select('COUNT(*) as total_records'); // Use COUNT(*) to count all rows
+    $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id); // Apply the condition
+    $result = $this->db->get(db_prefix() . 'leads')->row_array(); // Execute the query and get a single row
+    return $result['total_records'] ?? 0; // Return 0 if no data found
+}
+
+
+
+public function get_all_enquiries_by_member($current_year_id = null)
+{
+    // $this->db->select(db_prefix() .'leads.assigned, COUNT(*) as total_records,'.db_prefix() . 'staff.firstname as member_first_name
+    // ,'.db_prefix() . 'staff.lastname as member_last_name');
+    // $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'leads.assigned', 'left');
+    // $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
+    // $this->db->group_by(db_prefix() .'leads.member_id');
+    // $query = $this->db->get(db_prefix() . 'leads');
+    // return $query->result_array(); // Returns the result as an array
+
+
+
+    $this->db->select(db_prefix() . 'leads.assigned, COUNT(*) as total_records, ' .
+    db_prefix() . 'staff.firstname as member_first_name, ' .
+    db_prefix() . 'staff.lastname as member_last_name');
+    $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid = ' . db_prefix() . 'leads.assigned', 'left');
+    $this->db->where(db_prefix() . 'leads.fiscal_year_id', $current_year_id);
+    $this->db->group_by(db_prefix() . 'leads.assigned'); // Updated to group by assigned field
+    $query = $this->db->get(db_prefix() . 'leads');
+
+    if (!$query) {
+        echo $this->db->last_query();
+        echo $this->db->error();
+        return false;
+    }
+    
+    return $query->result_array();
+}
+
+
+
+
+
+
     /**
      * Get lead
      * @param  string $id Optional - leadid
@@ -18,11 +73,19 @@ class Leads_model extends App_Model
      */
     public function get($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'leads.name, ' . db_prefix() . 'leads.id,' . db_prefix() . 'leads_status.name as status_name,' . db_prefix() . 'leads_sources.name as source_name,' . db_prefix() . 'departments.name as sector_name,' . db_prefix() . 'products.name as product_name');
+        $this->db->select('*,' . db_prefix() . 'leads.name,
+         ' . db_prefix() . 'leads.id,
+         ' . db_prefix() . 'leads_status.name as status_name,
+         ' . db_prefix() . 'leads_sources.name as source_name,
+         ' . db_prefix() . 'staff.firstname as member_first_name,
+         ' . db_prefix() . 'staff.lastname as member_last_name,
+         ' . db_prefix() . 'departments.name as sector_name,
+         ' . db_prefix() . 'products.name as product_name');
         $this->db->join(db_prefix() . 'leads_status', db_prefix() . 'leads_status.id=' . db_prefix() . 'leads.status', 'left');
         $this->db->join(db_prefix() . 'leads_sources', db_prefix() . 'leads_sources.id=' . db_prefix() . 'leads.source', 'left');
         $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'leads.department_id', 'left');
         $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'leads.product_id', 'left');
+        $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'leads.assigned', 'left');
 
         $this->db->where($where);
 
@@ -103,7 +166,41 @@ class Leads_model extends App_Model
         if($sequence_no != null){
             $data['sequence_no'] = $sequence_no;
         }
-     
+        
+        if($data['status'] == 2){  // Enquiry
+            $data['enquiry_status'] = 10;
+        }
+        else if($data['status'] == 4){  // UnderDiscussion
+            $data['enquiry_status'] = 20;
+        }
+        else if($data['status'] == 5){  // Technical evaluation
+            $data['enquiry_status'] = 30;
+        }
+        else if($data['status'] == 6){  // Proposal Submitted
+            $data['enquiry_status'] = 40;
+        }
+        else if($data['status'] == 7){  // Negotiation
+            $data['enquiry_status'] = 50;
+        }
+        else if($data['status'] == 1){  // Contract awarded
+            $data['enquiry_status'] = 60;
+        }
+        else if($data['status'] == 8){  // Production in progress
+            $data['enquiry_status'] = 70;
+        }
+        else if($data['status'] == 9){  // Product Delivered
+            $data['enquiry_status'] = 90;
+        }
+        else if($data['status'] == 10){  // Payment received
+            $data['enquiry_status'] = 100;
+        }
+        else if($data['status'] == 11){  // Feasible
+            $data['enquiry_status'] = 5;
+        }
+        else if($data['status'] == 12){  // Not Feasible
+            $data['enquiry_status'] = 0;
+        }
+   
       
         if (isset($data['custom_contact_date']) || isset($data['custom_contact_date'])) {
             if (isset($data['contacted_today'])) {

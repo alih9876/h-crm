@@ -26,40 +26,153 @@
                                         <!-- <?php echo render_input('action', 'Action', isset($sale_review_meeting) ? $sale_review_meeting->action : '', 'text'); ?> -->
                                 </div>
                         </div>
-                        <div class="row">
-                            <div class="col-md-6">
-                                        <?php $value = (isset($sale_review_meeting) ? _d($sale_review_meeting->date) : _d(date('Y-m-d'))); ?>
-                                        <?php echo render_date_input('date', 'Date', $value); ?>
-                            </div>
 
-
+                    <!-- <div class="row">
                             <div class="col-md-6">
                                 <?php
                                  $selected = (isset($sale_review_meeting) ? $sale_review_meeting->staff_id : '');
-                                 echo render_select_with_input_group('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Officer Concerned', $selected, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_officer();return false;"><i class="fa fa-plus"></i></a></div>',['data-actions-box' => true],[], '', '',false);
+                                 echo render_select_with_input_group('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Meeting Attendees', $selected, '<div class="input-group-btn"><a href="#" class="btn btn-default" onclick="new_officer();return false;"><i class="fa fa-plus"></i></a></div>',['data-actions-box' => true],[], '', '',false);
                                 // echo render_select('staff_id', $staff, ['staffid', ['firstname', 'lastname']], 'Officer Concerned', $selected, ['data-actions-box' => true], [], '', '', false);
                                 ?>
                             </div>
-                          
-                        </div>
-                       
-                      
 
+                            <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label for="attendee_status"><?php echo _l('Attendees Status'); ?></label>
+                                            <div class="clearfix"></div>
+                                            <select name="attendee_status" id="attendee_status" class="selectpicker" data-live-search="true" data-width="100%"
+                                                data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                            
+                                                <option value="<?php echo e('Present'); ?>">
+                                <?php echo e("Present"); ?>
+                                </option>
+                                  <option value="<?php echo e('Absent'); ?>">
+                                <?php echo e("Absent"); ?>
+                                </option>
+                                  <option value="<?php echo e('Leave'); ?>">
+                                <?php echo e("Leave"); ?>
+                                </option>
+                                <option value="<?php echo e('Official Duty'); ?>">
+                                <?php echo e("Official Duty"); ?>
+                                </option>
+                          
+                                          
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                          
+                    </div> -->
+                       
+
+                    <div class="row">
+    <div class="col-md-12">
+        <div class="attendees-wrapper">
+            <div class="attendees-list">
+            <?php if (isset($attendees) && !empty($attendees)): ?>
+                    <!-- Populate rows dynamically for edit -->
+                    <?php foreach ($attendees as $key => $attendee): ?>
+                        <div class="attendee-row" data-row="<?php echo $key; ?>">
+                            <div class="row">
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <?php
+                                        $selected_staff = $attendee['staff_id'];
+                                        echo render_select(
+                                            'staff_id[]', // Name of the field
+                                            $staff,       // Staff list options
+                                            ['staffid', ['firstname', 'lastname']], // Field keys for value and display text
+                                            'Meeting Attendees', // Label
+                                            $selected_staff, // Selected value
+                                            ['data-actions-box' => true], // Extra attributes
+                                            [], // Extra class or custom options
+                                            '', '', false
+                                        );
+                                        ?>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="form-group">
+                                        <label for="attendee_status"><?php echo _l('Attendees Status'); ?></label>
+                                        <select name="attendee_status[]" class="selectpicker" data-live-search="true" data-width="100%">
+                                            <option value="Present" <?php echo $attendee['status'] == 'Present' ? 'selected' : ''; ?>>Present</option>
+                                            <option value="Absent" <?php echo $attendee['status'] == 'Absent' ? 'selected' : ''; ?>>Absent</option>
+                                            <option value="Leave" <?php echo $attendee['status'] == 'Leave' ? 'selected' : ''; ?>>Leave</option>
+                                            <option value="Official Duty" <?php echo $attendee['status'] == 'Official Duty' ? 'selected' : ''; ?>>Official Duty</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-2">
+                                    <div class="form-group">
+                                        <label class="control-label">&nbsp;</label><br/>
+                                        <button type="button" class="btn btn-danger remove-attendee">
+                                            <i class="fa fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                <?php endif; ?>
+                <!-- Template row that will be cloned -->
+                <div class="attendee-row" data-row="0">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <div class="form-group">
+                                <?php
+                                $selected = (isset($sale_review_meeting) ? $sale_review_meeting->staff_id : '');
+                                echo render_select('staff_id[]', $staff, ['staffid', ['firstname', 'lastname']], 'Meeting Attendees', $selected, ['data-actions-box' => true], [], '', '', false);
+                                ?>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <div class="form-group">
+                                <label for="attendee_status"><?php echo _l('Attendees Status'); ?></label>
+                                <select name="attendee_status[]" class="selectpicker" data-live-search="true" data-width="100%">
+                                    <option value="Present"><?php echo e("Present"); ?></option>
+                                    <option value="Absent"><?php echo e("Absent"); ?></option>
+                                    <option value="Leave"><?php echo e("Leave"); ?></option>
+                                    <option value="Official Duty"><?php echo e("Official Duty"); ?></option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="form-group">
+                                <label class="control-label">&nbsp;</label><br/>
+                                <button type="button" class="btn btn-success add-attendee">
+                                    <i class="fa fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+                      
                         <div class="row">
                             <div class="col-md-12">
+                                        <?php $value = (isset($sale_review_meeting) ? _d($sale_review_meeting->date) : _d(date('Y-m-d'))); ?>
+                                        <?php echo render_date_input('date', 'Date', $value); ?>
+                            </div>    
+                        </div>
+
+                        <?php if ((isset($sale_review_meeting))){ ?>
+                            <div class="row">
+                                <div class="col-md-12">
                                 <div class="form-group">
                                     
                                                         <label for="completion_status"><?php echo _l('Completion Status'); ?></label>
                                                         <div class="clearfix"></div>
                                     <select name="completion_status" id="completion_status" class="selectpicker" data-live-search="true" data-width="100%"
                                                 data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                                            
-                                <option value="<?php echo e('Overdue'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Overdue')) {
-                                    echo 'selected';
-                                } ?>>
-                                <?php echo e("Overdue"); ?>
-                                </option>
-
+                                  
+                                                
                                 <option value="<?php echo e('Open'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Open')) {
                                     echo 'selected';
                                 } ?>>
@@ -71,20 +184,27 @@
                                 } ?>>
                                 <?php echo e("Closed"); ?>
                                 </option>
+                                
+
+                                <option value="<?php echo e('Overdue'); ?>" <?php if ((isset($sale_review_meeting) && $sale_review_meeting->completion_status == 'Overdue')) {
+                                    echo 'selected';
+                                } ?>>
+                                <?php echo e("Overdue"); ?>
+                                </option>
+
+                             
 
                                           
                                     </select>
                                 </div>
+                                </div>             
                             </div>
-
-
-                                
-                        </div>
+                        <?php } ?>
 
 
                         
                            
-                              
+                    <?php if ((isset($sale_review_meeting))){ ?>    
                         <div class="row">
                                 <div class="col-md-6">
                                         <?php $value = (isset($sale_review_meeting) ? _d($sale_review_meeting->deadline) : null); ?>
@@ -96,7 +216,7 @@
                                         <?php echo render_date_input('rev_deadline', 'Revision Deadline', $value); ?>
                                 </div>
                         </div>
-
+                    <?php } ?>
 
                     
 
@@ -124,6 +244,134 @@ var original_project_status = '<?php echo e($project->status); ?>';
 <?php } ?>
 
 $(function() {
+
+    $(document).ready(function() {
+    // Initialize the first row's selectpicker
+    $('.selectpicker').selectpicker();
+
+    // Handle adding new attendee row
+    // $(document).on('click', '.add-attendee', function() {
+    //     var attendeesList = $('.attendees-list');
+    //     var newRow = $('.attendee-row').first().clone(); // Changed to false to prevent copying data
+    //     var rowCount = $('.attendee-row').length;
+
+
+    //     newRow.find('select').val('');
+    //     newRow.attr('data-row', rowCount);
+    //     newRow.attr('data-row', rowCount);
+    //     // Reinitialize selectpicker for the cloned row
+    //  newRow.find('.selectpicker').selectpicker('destroy').selectpicker();
+    //  var btnGroup = newRow.find('.form-group:last');
+    //     btnGroup.prepend(`
+    //         <button type="button" class="btn btn-danger remove-attendee mr-2">
+    //             <i class="fa fa-minus"></i>
+    //         </button>
+    //     `);
+
+    //   // Append the new row
+    //   attendeesList.append(newRow);
+    //     // Reset the clone's select elements
+    //     // newRow.find('select').each(function() {
+    //     //     $(this).val('');
+    //     //     $(this).find('option:selected').removeAttr('selected');
+    //     // });
+
+    //     // Clear any previously selected values in the bootstrap-select
+    //     // newRow.find('.bootstrap-select').each(function() {
+    //     //     $(this).remove();
+    //     // });
+
+    //     // newRow.attr('data-row', rowCount);
+
+    //     // Add remove button for new rows
+    //     // var btnGroup = newRow.find('.form-group:last');
+    //     // btnGroup.prepend(`
+    //     //     <button type="button" class="btn btn-danger remove-attendee mr-2">
+    //     //         <i class="fa fa-minus"></i>
+    //     //     </button>
+    //     // `);
+
+    //     // Reinitialize selectpicker for the new row
+    //     // newRow.find('select').selectpicker();
+
+    //     // Append the new row
+    //     // attendeesList.append(newRow);
+    // });
+    $(document).on('click', '.add-attendee', function() {
+        var newGroup = $('<div class="attendee-group"></div>');
+        var newRow = `
+            <div class="row attendee-row">
+                <div class="col-md-5">
+                    <?php
+                    echo render_select('staff_id[]', $staff, ['staffid', ['firstname', 'lastname']], 'Meeting Attendees', '');
+                    ?>
+                </div>
+                <div class="col-md-5">
+                    <div class="form-group">
+                        <label><?php echo _l('Attendees Status'); ?></label>
+                        <select name="attendee_status[]" class="form-control selectpicker" data-live-search="true">
+                            <option value="Present"><?php echo _l('Present'); ?></option>
+                            <option value="Absent"><?php echo _l('Absent'); ?></option>
+                            <option value="Leave"><?php echo _l('Leave'); ?></option>
+                            <option value="Official Duty"><?php echo _l('Official Duty'); ?></option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="form-group">
+                        <label>&nbsp;</label><br>
+                        <button type="button" class="btn btn-danger remove-attendee me-2">
+                            <i class="fa fa-minus"></i>
+                        </button>
+                        <button type="button" class="btn btn-success add-attendee">
+                            <i class="fa fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        `;
+        
+        newGroup.html(newRow);
+        $('.attendees-list').append(newGroup);
+        
+        // Initialize selectpicker for new row
+        newGroup.find('.selectpicker').selectpicker();
+    });
+
+    // Handle removing attendee row
+    $(document).on('click', '.remove-attendee', function() {
+        var totalRows = $('.attendee-row').length;
+        if(totalRows > 1) { // Only allow remove if there's more than one row
+            $(this).closest('.attendee-row').remove();
+        }
+    });
+
+    // Form validation
+    var form = $('form');
+    var originalValidateFunction = form.validate().settings.submitHandler;
+
+    form.validate({
+        submitHandler: function(form) {
+            var isValid = true;
+            
+            // Validate each attendee row
+            $('.attendee-row').each(function() {
+                var staffId = $(this).find('select[name="staff_id[]"]').val();
+                var status = $(this).find('select[name="attendee_status[]"]').val();
+
+                if (!staffId || !status) {
+                    alert('Please fill in both Meeting Attendee and Status for all rows');
+                    isValid = false;
+                    return false;
+                }
+            });
+
+            if (isValid && typeof originalValidateFunction === 'function') {
+                originalValidateFunction.call(this, form);
+            }
+        }
+    });
+});
 
     $(document).ready(function () {
         $('select[name="visit_type"]').trigger('change');
@@ -193,7 +441,7 @@ $(function() {
         action: 'required',
         date: 'required',
         staff_id: 'required',
-        completion_status: 'required',
+        // completion_status: 'required',
   
     });
 

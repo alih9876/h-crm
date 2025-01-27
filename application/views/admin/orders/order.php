@@ -46,34 +46,37 @@
                                 ><?php echo $dept['name'] ?></option>
                                     <?php  }  ?>
                                 </select>
+                              
                             </div>
                         
                         </div>
                         <div class="row">
-                        <div class="col-md-12">
+                     
+                            <div class="col-md-12">
                                 <div class="f_client_id">
                                     <div class="form-group select-placeholder">
+                                  
                                                 <label for="clientid"
-                                                    class="control-label"><?php echo _l('estimate_select_customer'); ?></label>
-                                                <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search<?php if (isset($order) && empty($order->client_id)) {
-                                        echo ' customer-removed';
-                                    } ?>" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
-                                                    <?php $selected = (isset($order) ? $order->client_id : '');
-                                         if ($selected == '') {
-                                             $selected = (isset($customer_id) ? $customer_id: '');
-                                         }
+                                                
+                                                    class="control-label"><?php echo _l('estimate_select_customer'); ?>
+                                                </label>
+                                        <select id="clientid" name="clientid" data-live-search="true" data-width="100%" class="ajax-search" data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php
+                                        $selected = (isset($order) ? $order->client_id : '');
                                          if ($selected != '') {
                                              $rel_data = get_relation_data('customer', $selected);
                                              $rel_val  = get_relation_values($rel_data, 'customer');
                                              echo '<option value="' . $rel_val['id'] . '" selected>' . $rel_val['name'] . '</option>';
                                          } ?>
-                                                </select>
+                                        </select>
                                     </div>
                                 </div>
+                             
                                 <!-- <?php
                                  $selected = (isset($order) ? $order->client_id : '');
                                 echo render_select('client_id', $clients, ['userid', ['firstname','lastname']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', false);
                                 ?> -->
+                             
                             </div>
                         </div>
                        
@@ -82,6 +85,7 @@
                         <div class="row">
                             <div class="col-md-12">
 
+                              
                                 <div class="form-group select-placeholder projects-wrapper
                                 <?php if ((!isset($order)) || (isset($order) && !customer_has_projects($order->client_id))) 
                                     {

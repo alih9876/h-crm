@@ -165,7 +165,9 @@
                                                     <th>
                                                         <?php echo _l('Visit Type'); ?>
                                                     </th>
-                                                  
+                                                    <th>
+                                                        <?php echo _l('Previous Visit No'); ?>
+                                                    </th>
                                                     <th>
                                                         <?php echo _l('Date'); ?>
                                                     </th>
@@ -254,6 +256,19 @@
                                                                 }
                                                             ?>    
                                                             <?php echo e($visitType); ?>
+                                                        </td>
+                                                        <td>
+                                                            <!-- <?php echo e($plan['previous_visit_no']); ?> -->
+                                                             <?php if($plan['previous_visit_plan_id']){ 
+                                                                ?>
+                                                             <?php
+                                                                    $dateTime = new DateTime($plan['previous_visit_date']); 
+                                                             ?>
+                                                                    <?php echo 'Visit Plan No. '.$plan['previous_visit_no'].' ( Date: '.$dateTime->format('d.m.Y').' )' ?>
+                                                            <?php }
+                                                            else{  ?>
+                                                                 <?php echo '' ?>
+                                                          <?php  } ?>
                                                         </td>
                                                         <td>
                                                               <?php

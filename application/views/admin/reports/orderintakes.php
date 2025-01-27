@@ -35,10 +35,22 @@
                                     <?php echo _l('Customer'); ?></th>
                                 <th style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;">
                                     <?php echo _l('Item Description'); ?></th>
-                                <th colspan="4"><?php echo _l('1st Qtr'); ?></th>
-                                <th colspan="4"><?php echo _l('2nd Qtr'); ?></th>
-                                <th colspan="4"><?php echo _l('3rd Qtr'); ?></th>
-                                <th colspan="4"><?php echo _l('4th Qtr'); ?></th>
+                                <th><?php echo _l('1st Qtr'); ?></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th><?php echo _l('2nd Qtr'); ?></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th><?php echo _l('3rd Qtr'); ?></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th><?php echo _l('4th Qtr'); ?></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
                                 <th><?php echo _l('Total'); ?></th>
                             </tr>
                             <tr>
@@ -72,7 +84,23 @@
                                     class="tw-font-bold">Sugar</td>
                                 <td class="tw-bg-white"
                                     style="min-width:18rem; position: sticky; left: 12rem; z-index: 9;"></td>
-                                <td colspan="18" class="tw-bg-white"></td>
+                                <td class="tw-bg-white"></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
                             </tr>
                             <tr>
                                 <td class="tw-bg-white">2</td>

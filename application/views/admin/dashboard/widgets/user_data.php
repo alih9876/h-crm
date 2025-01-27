@@ -25,17 +25,17 @@
                                 aria-controls="home_my_reminders" role="tab" data-toggle="tab">
                                 <i class="fa-regular fa-clock menu-icon"></i> <?php echo _l('my_reminders'); ?>
                                 <?php
-                        $total_reminders = total_rows(
-    db_prefix() . 'reminders',
-    [
-                           'isnotified' => 0,
-                           'staff'      => get_staff_user_id(),
-                        ]
-);
-                        if ($total_reminders > 0) {
-                            echo '<span class="badge">' . $total_reminders . '</span>';
-                        }
-                        ?>
+                                    $total_reminders = total_rows(
+                                    db_prefix() . 'reminders',
+                                    [
+                                                        'isnotified' => 0,
+                                                        'staff'      => get_staff_user_id(),
+                                                        ]
+                                );
+                                if ($total_reminders > 0) {
+                                    echo '<span class="badge">' . $total_reminders . '</span>';
+                                }
+                                ?>
                             </a>
                         </li>
                         <?php if ((get_option('access_tickets_to_none_staff_members') == 1 && !is_staff_member()) || is_staff_member()) { ?>
@@ -53,7 +53,7 @@
                                 <i class="fa fa-bullhorn menu-icon"></i> <?php echo _l('home_announcements'); ?>
                                 <?php if ($total_undismissed_announcements != 0) {
                             echo '<span class="badge">' . $total_undismissed_announcements . '</span>';
-                        } ?>
+                            } ?>
                             </a>
                         </li>
                         <?php } ?>

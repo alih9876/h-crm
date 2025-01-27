@@ -17,6 +17,7 @@ class Orders extends AdminController
         check_current_fiscal_year_id();
         $this->load->library('session'); // Ensure the session library is loaded
         $this->load->model('orders_model');
+        $this->load->model('staff_model');
         $this->load->model('currencies_model');
         $this->load->model('products_model');
         $this->load->model('leads_model');
@@ -128,8 +129,11 @@ class Orders extends AdminController
         {
             $data['order']  = $this->orders_model->get_orders($id);
             $title                   = _l('edit', _l('Order'));
-        }
 
+            $clientProjects               = $this->clients_model->get_projects($data['order']->client_id);
+            $data['clientProjects'] = $clientProjects;
+        }
+ 
         if ($this->input->get('customer_id')) {
             $data['customer_id'] = $this->input->get('customer_id');
         }
@@ -151,7 +155,8 @@ class Orders extends AdminController
         $clients               = $this->clients_model->get_with_contacts('',[]);
         $data['clients'] = $clients;
 
-       
+     
+
         $projects               = $this->projects_model->get('',[],$current_year_id);
         $data['projects'] = $projects;
         

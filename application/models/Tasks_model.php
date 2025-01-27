@@ -422,7 +422,7 @@ class Tasks_model extends App_Model
         $this->db->insert(db_prefix() . 'tasks', $data);
         $insert_id = $this->db->insert_id();
         if ($insert_id) {
-                if (isset($assignees)) {
+                if (!empty($assignees)) {
                     foreach ($assignees as $staff_id) {
                         $this->add_task_assignees([
                             'taskid'   => $insert_id,
@@ -728,8 +728,6 @@ class Tasks_model extends App_Model
                 $this->delete_task_assignees([
                     'taskid'   => $id,
                 ]);
-
-              
                 foreach ($assignees as $staff_id) {
                     $this->add_task_assignees([
                         'taskid'   => $id,

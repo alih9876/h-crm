@@ -9,7 +9,7 @@
                     <div class="row">
                         <div class="col-md-7 project-heading">
                             <div class="tw-flex tw-flex-wrap tw-items-center">
-                                <h3 class="hide project-name"><?php echo e($project->name); ?></h3>
+                                <h3 class="hide project-name"><?php echo e($project->name.' ('.$project->order_no.')'); ?></h3>
                                 <div id="project_view_name" class="tw-mr-3 tw-max-w-[350px]">
                                     <div class="tw-w-full">
                                         <select class="selectpicker" id="project_top" data-width="100%"

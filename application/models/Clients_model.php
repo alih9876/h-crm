@@ -24,6 +24,20 @@ class Clients_model extends App_Model
      * @return mixed
      */
 
+     public function get_projects($client_id)
+     {
+        $this->db->select('*,' . db_prefix() . 'projects.id, ' . db_prefix() . 'projects.name');
+ 
+        if ($client_id) {
+            $this->db->where(db_prefix() . 'projects.clientid', $client_id);
+            $projects =  $this->db->get(db_prefix() . 'projects')->result_array();
+            return $projects;
+        }
+
+     }
+
+
+
      public function get_with_contacts($id = '', $where = [])
      {
          $this->db->select(implode(',', prefixed_table_fields_array(db_prefix() . 'clients')) . ',' . get_sql_select_client_company() .','. db_prefix() . 'contacts.firstname,'. db_prefix() . 'contacts.lastname');

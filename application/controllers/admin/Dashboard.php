@@ -15,6 +15,9 @@ class Dashboard extends AdminController
     {
         close_setup_menu();
         $this->load->model('departments_model');
+        $this->load->model('targets_model');
+        $this->load->model('projects_model');
+        $this->load->model('leads_model');
         $this->load->model('todo_model');
         $data['departments'] = $this->departments_model->get();
 
@@ -89,11 +92,203 @@ class Dashboard extends AdminController
             set_alert('warning', _l('Current Financial Year Not Set'));
             redirect(admin_url('settings'));
         }
+
+        $members_enquiries_string = null;
+        $enquiry_members_names_string = null;
+
+        $allEnquiries  = (int)$this->leads_model->get_all_enquiries_count($current_year_id);
+      
+        $allEnquiriesByMembers  = $this->leads_model->get_all_enquiries_by_member($current_year_id);
+      
+        if(!empty($allEnquiriesByMembers)){
+            foreach ($allEnquiriesByMembers as $key => $value) {
+                $enquiry_member_names[] = $value['member_first_name'].' '.$value['member_last_name'];
+                $member_enquiries[] = (int)$value['total_records'];
+                $enquiry_member_images[] = staff_profile_image_url($value['member_id'], 'thumb');
+            }
+          
+            $quotedArray = array_map(function($item) {
+                return "'$item'";
+            }, $enquiry_member_names);
+
+            $quotedArray3 = array_map(function($item) {
+                return "'$item'";
+            }, $enquiry_member_images);
+        
+            foreach ($member_enquiries as $key => $value) {
+                $dataArray2[] = [
+                'y' => $value,
+                'image'=>"" . str_replace("\\/", "/", $enquiry_member_images[$key]) . "",
+                // 'image' => $quotedArray2[$key] ?? null // Use null if the image key does not exist
+                ];
+                }
+            $enquiryMemberImages=json_encode($dataArray2,JSON_PRETTY_PRINT);
+            $enquiry_members_names_string = implode(',',$quotedArray);
+            $members_enquiries_string = implode(',',$member_enquiries);
+
+            $data['allEnquiries'] = $allEnquiries;
+            $data['enquiryMembersNames'] = $enquiry_members_names_string;
+            $data['enquiryMembersImages'] = $enquiryMemberImages;
+            $data['membersEnquiries'] = $members_enquiries_string;
+        
+          
+         
+           
+
+        }
+
+
+
+
+
         $sale_members = $this->staff_model->get();
         $data['sales_members'] = $sale_members;
         $data['sales_pipelines']  = $this->sale_pipelines_model->get_pipelines('',[],$current_year_id);
-        // print_r($data['sales_members']);
+        $allBudget  = (int)$this->targets_model->get_all_budgets($current_year_id);
+        // $data['allBudget'] = 'Rs. '.$allBudget.' Mn';
+        // $data['allBudget'] = "'Rs. $allBudget Mn'";
+        $data['allBudget'] = $allBudget;
+     
+        $allAchieved  = (int)$this->projects_model->get_all_achieved($current_year_id);
+        $data['allAchieved'] = $allAchieved;
+
+        $data['inquiries']  = $this->leads_model->get('',[],$current_year_id);
+      
+ //////////////////////////////////////////////////////////////////////////////       
+        $product_budgets_string = null;
+        $product_names_string = null;
+        $product_achieved_string = null;
+
+        $allBudgetByProducts  = $this->targets_model->get_all_budgets_by_product($current_year_id);
+        if(!empty($allBudgetByProducts)){
+            foreach ($allBudgetByProducts as $key => $value) {
+                $product_names[] = $value['product_name'];
+                $product_budgets[] = (int)$value['total_amount'];
+            }
+            $quotedArray = array_map(function($item) {
+                return "'$item'";
+            }, $product_names);
+            
+            $product_names_string = implode(',',$quotedArray);
+            $product_budgets_string = implode(',',$product_budgets);
+        }
+
+        $allAchievedByProducts  = $this->projects_model->get_all_achieved_by_product($current_year_id);
+     
+        if(!empty($allAchievedByProducts)){
+            foreach ($allAchievedByProducts as $key => $value) {
+                $product_achieved[] = (int)$value['total_amount'];
+            }
+            $product_achieved_string = implode(',',$product_achieved);
+        }
+        $data['productsAllAchieved'] = $product_achieved_string;
+        $data['productsAllBudgets'] = $product_budgets_string;
+    
+        $data['productsNames'] = $product_names_string;
+ //////////////////////////////////////////////////////////////////////////////
+ 
+
+
+
+
+        //////////////////////////////////////////////////////////////////////////////      
+        $sector_budgets_string = null;
+        $sector_names_string = null;
+        $sector_achieved_string = null;
+
+        $allBudgetBySectors  = $this->targets_model->get_all_budgets_by_sector($current_year_id);
+        if(!empty($allBudgetBySectors)){
+            foreach ($allBudgetBySectors as $key => $value) {
+                $sector_names[] = $value['sector_name'];
+                $sector_budgets[] = (int)$value['total_amount'];
+            }
+            $quotedArray = array_map(function($item) {
+                return "'$item'";
+            }, $sector_names);
+            
+            $sector_names_string = implode(',',$quotedArray);
+            $sector_budgets_string = implode(',',$sector_budgets);
+        }
+
+        $allAchievedBySectors  = $this->projects_model->get_all_achieved_by_sector($current_year_id);
+     
+        if(!empty($allAchievedBySectors)){
+            foreach ($allAchievedBySectors as $key => $value) {
+                $sector_achieved[] = (int)$value['total_amount'];
+            }
+            $sector_achieved_string = implode(',',$sector_achieved);
+        }
+      
+        $data['sectorsAllAchieved'] = $sector_achieved_string;
+        $data['sectorsAllBudgets'] = $sector_budgets_string;
+        $data['sectorsNames'] = $sector_names_string;
+        //////////////////////////////////////////////////////////////////////////////
+ 
+
+
+
+
+
+        /////////////////////////////////////////////////////////////////////////////
+        $members_budgets_string = null;
+        $members_names_string = null;
+        $members_achieved_string = null;
+        $dataArray = []; // Initialize the final array
+        $memberImages = null;
+
+        $allBudgetByMembers  = $this->targets_model->get_all_budgets_by_member($current_year_id);
+        if(!empty($allBudgetByMembers)){
+            foreach ($allBudgetByMembers as $key => $value) {
+                $member_names[] = $value['member_first_name'].' '.$value['member_last_name'];
+                $member_budgets[] = (int)$value['total_amount'];
+            }
+          
+            $quotedArray = array_map(function($item) {
+                return "'$item'";
+            }, $member_names);
+            
+        
+          
+          
+
+            $members_names_string = implode(',',$quotedArray);
+            $members_budgets_string = implode(',',$member_budgets);
+        }
+    
+
+        $allAchievedByMembers  = $this->projects_model->get_all_achieved_by_member($current_year_id);
+    
+        if(!empty($allAchievedByMembers)){
+            foreach ($allAchievedByMembers as $key => $value) {
+                $member_achieved[] = (int)$value['total_amount'];
+                $member_images[] = staff_profile_image_url($value['member_id'], 'thumb');
+            }
+            $quotedArray2 = array_map(function($item) {
+                return "'$item'";
+            }, $member_images);
+
+          // Loop through the arrays and merge them into the desired structure
+          foreach ($member_achieved as $key => $value) {
+        $dataArray[] = [
+        'y' => $value,
+        'image'=>"" . str_replace("\\/", "/", $member_images[$key]) . "",
+        // 'image' => $quotedArray2[$key] ?? null // Use null if the image key does not exist
+        ];
+        }
+        $memberImages=json_encode($dataArray,JSON_PRETTY_PRINT);
+            $members_achieved_string = implode(',',$member_achieved);
+        }
+
+        $data['membersAllAchieved'] = $members_achieved_string;
+        $data['membersAllBudgets'] = $members_budgets_string;
+    
+        $data['membersNames'] = $members_names_string;
+     
+        $data['membersImages'] = $memberImages;
+        // print_r($data['membersImages']);
         // exit;
+    
+        //////////////////////////////////////////////////////////////////////////////
         $data = hooks()->apply_filters('before_dashboard_render', $data);
         $this->load->view('admin/dashboard/dashboard', $data);
     }

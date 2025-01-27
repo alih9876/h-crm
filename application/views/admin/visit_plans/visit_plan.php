@@ -145,8 +145,31 @@
 
                         <div class="row" id="follow_up_type_div">
                                 <div class="col-md-12">
-                                        <?php $value = (isset($visit_plan) ? _d($visit_plan->previous_visit_date) : ''); ?>
-                                        <?php echo render_date_input('prev_visit_date', 'Previous Visit Date', $value); ?>
+                                    <div class="form-group">
+                                            <label for="previous_visit_plan_id"
+                                            ><?php echo _l('Previous Visit Plan'); ?></label>
+                                            <select id="previous_visit_plan_id" name="previous_visit_plan_id" data-live-search="true" data-width="100%"
+                                                class="selectpicker"
+                                                data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                                <?php $selected = (isset($visit_plan) ? $visit_plan->previous_visit_plan_id : '');
+                                                 ?>
+                                                
+                                                <option value=""><?php echo _l('Select Previous Visit Plan'); ?></option>
+                                                 <?php 
+                                                foreach ($previous_visit_plans as $key => $prev) {
+                                                    $dateTime = new DateTime($prev['date']); 
+                                                    ?>
+                                                    <option value="<?php echo $prev['id'] ?>"
+                                        <?php if ($selected == $prev['id']) {
+                                            echo 'selected';
+                                        } ?>
+                                        ><?php echo 'Visit Plan No. '.$prev['visit_no'].'( Date: '.$dateTime->format('d.m.Y').' )' ?></option>
+                                            <?php  }  ?>
+                                            </select>
+                                    </div>
+
+                                        <!-- <?php $value = (isset($visit_plan) ? _d($visit_plan->previous_visit_date) : ''); ?>
+                                        <?php echo render_date_input('prev_visit_date', 'Previous Visit Date', $value); ?> -->
                                 </div>
                         </div>
 
@@ -297,7 +320,8 @@ $(function() {
             visit_date: 'required',
             visit_no: 'required',
             visit_type: 'required',
-            prev_visit_date: 'required',
+            // prev_visit_date: 'required',
+            previous_visit_plan_id: 'required',
             time_from: 'required',
             time_to: 'required',
             billing_type: 'required',
@@ -313,6 +337,7 @@ $(function() {
             visit_no: 'required',
             visit_type: 'required',
             // prev_visit_date: 'required',
+            // previous_visit_plan_id: 'required',
             time_from: 'required',
             time_to: 'required',
             billing_type: 'required',
@@ -343,7 +368,8 @@ $(function() {
         visit_date: 'required',
         visit_no: 'required',
         visit_type: 'required',
-        prev_visit_date: 'required',
+        // prev_visit_date: 'required',
+        previous_visit_plan_id: 'required',
         time_from: 'required',
         time_to: 'required',
         billing_type: 'required',

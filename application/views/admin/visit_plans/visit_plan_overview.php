@@ -144,8 +144,35 @@
                                 </dd>
                             </div>
 
+                            <?php if ($visit_plan->previous_visit_plan_id) { ?>
+                            <div class="sm:tw-col-span-1 project-overview-deadline">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Previous Visit Plan No.'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
+                                    <?php echo e($visit_plan-> previous_visit_no); ?>
+                                </dd>
+                            </div>
+                            <?php } ?>
 
-                            <?php if ($visit_plan->previous_visit_week_no) { ?>
+
+                            <?php if ($visit_plan->previous_visit_plan_id) { ?>
+                            <div class="sm:tw-col-span-1 project-overview-deadline">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Previous Visit Plan Date'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900">
+                                <?php
+                                 $dateTime = new DateTime($visit_plan->previous_visit_date);
+                             ?>
+                                   <?php  echo e($dateTime->format('d.m.Y')); ?>
+                                </dd>
+                            </div>
+                            <?php } ?>
+
+
+
+                            <!-- <?php if ($visit_plan->previous_visit_week_no) { ?>
                             <div class="sm:tw-col-span-1 project-overview-deadline">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('Previous Visit Week No.'); ?>
@@ -168,7 +195,7 @@
                                    <?php  echo e($dateTime->format('d.m.Y')); ?>
                                 </dd>
                             </div>
-                            <?php } ?>
+                            <?php } ?> -->
 
                         
 

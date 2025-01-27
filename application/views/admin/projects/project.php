@@ -46,7 +46,32 @@
                         ?>
                                 <?php $value = (isset($project) ? $project->name : ''); ?>
                                 <?php echo render_input('name', 'project_name', $value); ?>
+
+                                <?php
+                                 $selected = (isset($project) ? $project->product_id : '');
+                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+
+                                <label for="sector_id"
+                                    ><?php echo _l('Sector'); ?></label>
+                                    <select id="sector_id" name="sector_id" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($project) ? $project->sector_id : '');
+                                         ?>
+                                         <option value=""><?php echo _l('----Select Sector----'); ?></option>
+                                         <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+                                </select>
+
                                 <div class="form-group select-placeholder">
+                                <br>
                                     <label for="clientid"
                                         class="control-label"><?php echo _l('project_customer'); ?></label>
                                     <select id="clientid" name="clientid" data-live-search="true" data-width="100%"
@@ -233,12 +258,22 @@
                                 </div>
                                 <?php $rel_id_custom_field = (isset($project) ? $project->id : false); ?>
                                 <?php echo render_custom_fields('projects', $rel_id_custom_field); ?>
+
+                                <p class="bold"><?php echo _l('Terms of payment'); ?></p>
+                                <?php echo render_textarea('terms_of_payment', '', (isset($project) ? $project->terms_of_payment : ''), ['rows' => 6, 'placeholder' => _l('Terms of payment'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($project) || isset($project) && $project->terms_of_payment == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+
+
                                 <p class="bold"><?php echo _l('project_description'); ?></p>
                                 <?php $contents = ''; if (isset($project)) {
                             $contents           = $project->description;
                         } ?>
+
+                               
                                 <?php echo render_textarea('description', '', $contents, [], [], '', 'tinymce'); ?>
 
+
+                                <p class="bold"><?php echo _l('Remarks'); ?></p>
+                                <?php echo render_textarea('remarks', '', (isset($project) ? $project->remarks : ''), ['rows' => 6, 'placeholder' => _l('Remarks'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($project) || isset($project) && $project->remarks == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
                                 <?php if (isset($estimate)) {?>
                                 <hr class="hr-panel-separator" />
                                 <h5 class="font-medium"><?php echo _l('estimate_items_convert_to_tasks') ?></h5>
@@ -507,6 +542,8 @@ $(function() {
     appValidateForm($('form'), {
         name: 'required',
         clientid: 'required',
+        product_id: 'required',
+        sector_id: 'required',
         start_date: 'required',
         billing_type: 'required',
         'notify_contacts[]': {

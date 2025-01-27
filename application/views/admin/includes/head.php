@@ -9,6 +9,26 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <style>
+.update-cell {
+    padding: 8px;
+    vertical-align: top;
+}
+
+.update-item {
+    border: 1px solid #ddd;
+    margin-bottom: 4px;
+    padding: 6px;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.update-item:last-child {
+    margin-bottom: 0;
+}
+</style>
+
+
     <title><?php echo isset($title) ? $title : get_option('companyname'); ?></title>
 
     <?php echo app_compile_css(); ?>

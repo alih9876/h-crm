@@ -24,6 +24,10 @@
                 <?php render_dashboard_widgets('top-12'); ?>
             </div>
 
+            <div class="col-md-12 mx-2" data-container="budget_chart">
+                <?php $this->load->view('admin/dashboard/widgets/budget_chart'); ?>
+            </div>
+
             <div class="col-md-12 mx-2" data-container="sales-pipeline">
                 <?php $this->load->view('admin/dashboard/widgets/sales_pipeline'); ?>
             </div>
@@ -62,13 +66,13 @@
                 <?php render_dashboard_widgets('bottom-right-4'); ?>
             </div>
 
-            <div class="col-md-12 mx-2" data-container="sales-team">
+            <!-- <div class="col-md-12 mx-2" data-container="sales-team">
                 <?php $this->load->view('admin/dashboard/widgets/summary'); ?>
-            </div>
+            </div> -->
 
-            <div class="col-md-12 mx-2" data-container="sales-team">
+            <!-- <div class="col-md-12 mx-2" data-container="sales-team">
                 <?php $this->load->view('admin/dashboard/widgets/meeting_calendar'); ?>
-            </div>
+            </div> -->
 
             <?php hooks()->do_action('after_dashboard'); ?>
         </div>

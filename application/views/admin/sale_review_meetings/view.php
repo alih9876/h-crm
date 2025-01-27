@@ -3,11 +3,9 @@
 <div id="wrapper">
     <?php echo form_hidden('sale_review_meeting_id', $sale_meeting->id) ?>
     <div class="content">
-        <div class="row">
-            <div class="col-md-12">
-                <div class="_buttons">
                     <div class="row">
                         <div class="col-md-12 project-heading">
+                       
                             <div class="tw-flex tw-flex-wrap tw-items-center">
                                 <h3 class="project-name"><?php echo e('Sale Review Meeting No.').e($sale_meeting->id); ?></h3>
                              
@@ -28,9 +26,112 @@
                                 </div>
                              
                             </div>
+
+                          
                         </div>
+                    </div>
 
 
+                <div class="row">
+                        <div class="col-md-12">
+                            <div  class="_buttons">
+                                    <?php if (staff_can('view',  'sale_review_meetings') && $prev_sale_meeting_id) { ?>
+                                    <a href="<?php echo admin_url(); ?>SaleReviewMeetings/view/<?php echo e($prev_sale_meeting_id); ?>"
+                                        class="btn btn-primary mright5 test pull-left display-block">
+                                        <i class=" fa fa-arrow-left tw-mr-1"></i>
+                                        <?php echo _l('Previous'); ?></a>
+                                    <?php } ?>
+
+                                    <?php if (staff_can('create', 'sale_review_meetings')) { ?>
+                                        <a href="<?php echo admin_url('SaleReviewMeetings/salereviewmeeting'); ?>"
+                                            class="btn btn-primary pull-left display-block mright5">
+                                            <i class="fa-regular fa-plus tw-mr-1"></i>
+                                            <?php echo _l('New Sale Review Meeting'); ?>
+                                        </a>
+                                    <?php } ?>
+                                    <?php if (staff_can('edit', 'sale_review_meetings')) { ?>
+                                        <a href="<?php echo admin_url('SaleReviewMeetings/salereviewmeeting/'); ?><?php echo $sale_meeting->id ?>"
+                                            class="btn btn-primary pull-left display-block mright5">
+                                            <i class="fa-regular fa-edit tw-mr-1"></i>
+                                            <?php echo _l('Edit Sale Review Meeting'); ?>
+                                        </a>
+                                    <?php } ?>
+                                    <?php if (staff_can('edit', 'sale_review_meeting_updates') || staff_can('create', 'sale_review_meeting_updates')) { ?>
+                                            <a href="#sale_review_meeting_update_modal_<?php echo $sale_meeting->id ?>"
+                                                    data-toggle="modal" class="btn btn-primary pull-left display-block mright5">
+                                                    <i class="fa-regular fa-plus tw-mr-1"></i>
+                                                    <?php echo _l('Add Meeting Update'); ?>
+                                    </a>   
+                                            
+                                            
+
+
+
+
+
+
+
+
+
+
+                                                      <!-- Sale Meeting Update Modal -->
+                                                      <div class="modal fade"
+                                                                                class="sale_review_meeting_update_modal_class"
+                                                                                id="sale_review_meeting_update_modal_<?php echo $sale_meeting->id ?>"
+                                                                                tabindex="-1" role="dialog"
+                                                                                aria-labelledby="sale_review_meeting_update_modal_label">
+                                                                                <div class="modal-dialog" role="document">
+                                                                                    <div class="modal-content">
+                                                                                        <div class="modal-header">
+                                                                                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                                                                                <span aria-hidden="true">&times;</span>
+                                                                                            </button>
+                                                                                            <h4 class="modal-title" id="sale_review_meeting_update_modal_label">
+                                                                                                <?php echo _l('New Meeting Update'); ?>
+                                                                                            </h4>
+                                                                                        </div>
+                                                                                    <?php echo form_open(admin_url('SaleReviewMeetings/sale_review_meeting_update') , ['id' => 'sale_review_meeting_update_form_' . $sale_meeting->id , 'class' => 'sale_review_meeting_update_form']); ?>
+                                                                                    <div class="modal-body">
+                                                                                        <div class="form-group">
+                                                                                            <?php echo render_input('sale_review_meeting_id', '', $sale_meeting->id, 'hidden'); ?>
+                                                                                        </div>
+                                                                                        <div class="form-group">
+                                                                                            <?php echo render_date_input('date', 'Date', _d(date('Y-m-d'))); ?>
+                                                                                        </div>
+                                                                                        <br>
+                                                                                        <br>
+                                                                                        <div class="form-group">
+                                                                                            <?php echo render_textarea('update_detail', 'Update Detail', ''); ?>
+                                                                                        </div>
+                                                                                    </div>
+                                                                                    <div class="modal-footer">
+                                                                                        <button type="button" class="btn btn-default clear_data"
+                                                                                            data-dismiss="modal">
+                                                                                            <?php echo _l('close'); ?>
+                                                                                        </button>
+                                                                                        <button type="submit" class="btn btn-primary">
+                                                                                            <?php echo _l('submit'); ?>
+                                                                                        </button>
+                                                                                    </div>
+                                                                                    <?php echo form_close(); ?>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                            <!-- Sale Meeting Update Modal -->
+
+                                    <?php } ?>
+                    
+                                    
+                                    <?php if (staff_can('view',  'sale_review_meetings') && $next_sale_meeting_id) { ?>
+                                    <a href="<?php echo admin_url(); ?>SaleReviewMeetings/view/<?php echo e($next_sale_meeting_id); ?>"
+                                        class="btn btn-primary mright5 test pull-left display-block">
+                                        <i class=" fa fa-arrow-right tw-mr-1"></i>
+                                        <?php echo _l('Next'); ?></a>
+                                    <?php } ?>
+
+                            </div>
+                        </div>
+                </div>
 
                 <div class="project-menu-panel tw-my-5">
                  
@@ -40,12 +141,8 @@
 
            
 
-              
-
-            </div>
-        </div>
-    </div>
 </div>
+
 </div>
 </div>
 
