@@ -92,11 +92,9 @@ return App_table::find('leads')
             db_prefix() . 'leads.name as name',
             db_prefix() . 'leads.segment as segment',
             db_prefix() . 'leads.quantity as quantity',
-            db_prefix() . 'leads.amount as amount',
+            // db_prefix() . 'leads.amount as amount',
             db_prefix() . 'leads.plan_start_date as plan_start_date',
             db_prefix() . 'leads.probability as probability',
-            db_prefix() . 'leads.budget_target as budget_target',
-            db_prefix() . 'leads.achieved as achieved',
         ];
         if (is_gdpr() && $consentLeads == '1') {
             $aColumns[] = '1';
@@ -104,6 +102,7 @@ return App_table::find('leads')
         $aColumns = array_merge($aColumns, [
             db_prefix() . 'leads.email as email',
             db_prefix() . 'leads.phonenumber as phonenumber',
+            db_prefix() . 'leads.lead_value as lead_value',
             'lead_value',
             '(SELECT GROUP_CONCAT(name SEPARATOR ",") FROM ' . db_prefix() . 'taggables JOIN ' . db_prefix() . 'tags ON ' . db_prefix() . 'taggables.tag_id = ' . db_prefix() . 'tags.id WHERE rel_id = ' . db_prefix() . 'leads.id and rel_type="lead" ORDER by tag_order ASC LIMIT 1) as tags',
             'firstname as assigned_firstname',
@@ -225,11 +224,12 @@ return App_table::find('leads')
             $row[] = e($aRow['product_name']);
 
             // $base_currency = get_base_currency();
-            // $row[]         = e(($aRow['lead_value'] != 0 ? app_format_money($aRow['lead_value'], $base_currency->id) : ''));
+       
             $row[] = e($aRow['quantity']);
 
             // $row[] .= render_tags($aRow['tags']);
-            $row[] = e($aRow['amount']);
+            // $row[] = e($aRow['amount']);
+            $row[]         = e(($aRow['lead_value'] != 0 ? app_format_money($aRow['lead_value'], $base_currency->id) : ''));
 
         
             $assignedOutput = '';
@@ -304,9 +304,9 @@ return App_table::find('leads')
             
             ';
 
-            $row[] = e($aRow['budget_target']);
+            // $row[] = e($aRow['budget_target']);
 
-            $row[] = e($aRow['achieved']);
+            // $row[] = e($aRow['achieved']);
 
             $row[] = ($aRow['lastcontact'] == '0000-00-00 00:00:00' || !is_date($aRow['lastcontact']) ? '' : '<span data-toggle="tooltip" data-title="' . e(_dt($aRow['lastcontact'])) . '" class="text-has-action is-date">' . e(time_ago($aRow['lastcontact'])) . '</span>');
 

@@ -233,10 +233,14 @@
                                  'name'     => _l('Quantity'),
                                  'th_attrs' => ['class' => 'toggleable', 'id' => 'th-quantity'],
                                 ];
+                            //   $_table_data[] = [
+                            //    'name'     => _l('Amount'),
+                            //    'th_attrs' => ['class' => 'toggleable', 'id' => 'th-amount'],
+                            //   ];
                               $_table_data[] = [
-                               'name'     => _l('Amount'),
-                               'th_attrs' => ['class' => 'toggleable', 'id' => 'th-amount'],
-                              ];
+                                'name'     => _l('Enquiry Value'),
+                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-enquiry-value'],
+                               ];
                               $_table_data[] = [
                                'name'     => _l('leads_dt_assigned'),
                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-assigned'],
@@ -257,14 +261,14 @@
                                 'name'     => _l('Probability'),
                                 'th_attrs' => ['class' => 'toggleable', 'id' => 'th-probability'],
                                ];
-                               $_table_data[] = [
-                                'name'     => _l('Budget Target'),
-                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-budget-target'],
-                               ];
-                               $_table_data[] = [
-                                'name'     => _l('Achieved'),
-                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-achieved'],
-                               ];
+                            //    $_table_data[] = [
+                            //     'name'     => _l('Budget Target'),
+                            //     'th_attrs' => ['class' => 'toggleable', 'id' => 'th-budget-target'],
+                            //    ];
+                            //    $_table_data[] = [
+                            //     'name'     => _l('Achieved'),
+                            //     'th_attrs' => ['class' => 'toggleable', 'id' => 'th-achieved'],
+                            //    ];
                               $_table_data[] = [
                                'name'     => _l('leads_dt_last_contact'),
                                'th_attrs' => ['class' => 'toggleable', 'id' => 'th-last-contact'],
