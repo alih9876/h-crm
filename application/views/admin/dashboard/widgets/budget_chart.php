@@ -95,7 +95,7 @@
                  valuePrefix: 'Rs. '
             },
             plotOptions: {
-                column: {
+                bar: {
                     pointPadding: 0.2,
                     borderWidth: 0
                 }
@@ -112,6 +112,7 @@
             ]
         } );
     </script>
+
     <script>
         Highcharts.chart( 'container_product_wise_budget', {
             chart: {
@@ -157,7 +158,7 @@
                  valuePrefix: 'Rs. '
             },
             plotOptions: {
-                column: {
+                bar: {
                     pointPadding: 0.2,
                     borderWidth: 0
                 }
@@ -175,7 +176,7 @@
         } );
     </script>
 
-<script>
+    <script>
         Highcharts.chart( 'container_sector_wise_budget', {
             chart: {
                 type: 'bar'
@@ -220,7 +221,7 @@
                  valuePrefix: 'Rs. '
             },
             plotOptions: {
-                column: {
+                bar: {
                     pointPadding: 0.2,
                     borderWidth: 0
                 }
@@ -237,7 +238,6 @@
             ]
         } );
     </script>
-
 
     <script>
         Highcharts.chart( 'container_team_wise_budget', {
@@ -283,27 +283,24 @@
                 valuePrefix: 'Rs. '
             },
             plotOptions: {
-                column: {
+                bar: {
                     pointPadding: 0.2,
                     borderWidth: 0,
                     dataLabels: {
                         enabled: true,
-                        
+                        inside: true,
                         useHTML: true,
-                        formatter: function ()
-                        {
-                            if ( this.series.name === 'Achieved' )
-                            {
-                                return `<div style="text-align: center;">
-                                    <img src="${ this.point.image }" style="width: 50px; height: 50px; border-radius: 50%; margin-bottom: 5px;" />
-                                    <br>${ this.y }
-                                </div>`;
-                                
-                            } else
-                            {
-                                return `${ this.y }`;
-                            }
+                        formatter: function () {
+                        if (this.series.name === "Achieved") {
+                            return `<div style="display: flex; align-items: center; gap: 10px;">
+                                <img src="${this.point.image}" style="width: 30px; height: 30px; border-radius: 50%; border: 1px solid #ccc;" />
+                            </div>`;
                         }
+                    },
+                    style: {
+                        textAlign: 'left',
+                        fontSize: '12px'
+                    }
                     }
                 }
             },
@@ -323,9 +320,6 @@
                 {
                     name: 'Achieved',
                     data: <?= $membersImages  ?>
-                 
-                  
-                  
                 }
             ],
             credits: {
@@ -334,4 +328,5 @@
         } );
 
     </script>
+
 </div>
