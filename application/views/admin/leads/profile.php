@@ -646,22 +646,18 @@
                 <?php echo render_input('quantity', 'Quantity (Nos.)', $value); ?>
             </div>
             
-            <div class="col-md-4">
+            <!-- <div class="col-md-4">
                 <?php $value = (isset($lead) ? $lead->amount : ''); ?>
                 <?php echo render_input('amount', 'Amount Opp_Size (Mil)', $value,'number'); ?>
-            </div>
-
-
+            </div> -->
 
             <div class="col-md-4">
                 <?php $value = (isset($lead) ? _d($lead->plan_start_date) : _d(date('Y-m-d'))); ?>
                 <?php echo render_date_input('plan_start_date', 'Plan Start Date', $value); ?>
             </div>
-        </div>
 
-        <div class = "row">
-            <div class="col-md-12">
-                 <label for="quarter_id"
+            <div class="col-md-4">
+                <label for="quarter_id"
                                     ><?php echo _l('Expected Realization'); ?></label>
                     <select required id="quarter_id" name="quarter_id" data-live-search="true" data-width="100%"
                                     class="selectpicker"
@@ -682,6 +678,29 @@
             </div>
         </div>
 
+        <!-- <div class = "row">
+            <div class="col-md-12">
+                 <label for="quarter_id"
+                                    ><?php echo _l('Expected Realization'); ?></label>
+                    <select required id="quarter_id" name="quarter_id" data-live-search="true" data-width="100%"
+                                    class="selectpicker"
+                                    data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                    <?php $selected = (isset($lead) ? $lead->quarter_id : '');
+                                    ?>
+
+                                <option value=""><?php echo _l('Select Quarter'); ?></option>
+                                 <?php
+                                 foreach ($quarters as $key => $quat) { ?>
+                                        <option value="<?php echo $quat['id'] ?>"
+                            <?php if ($selected == $quat['id']) {
+                                echo 'selected';
+                                } ?>
+                            ><?php echo $quat['quarter'] ?></option>
+                            <?php } ?>
+                    </select>
+            </div>
+        </div> -->
+
         <div class = "row">
             <div class="col-md-12">
                         <br>
@@ -701,7 +720,7 @@
         </div>
 
 
-        <div class = "row">
+        <!-- <div class = "row">
             <div class="col-md-6">         
                     <?php $value = (isset($lead) ? $lead->budget_target : ''); ?>
                     <?php echo render_input('budget_target', 'Budget Target', $value,'number'); ?>
@@ -710,7 +729,7 @@
                     <?php $value = (isset($lead) ? $lead->achieved : ''); ?>
                     <?php echo render_input('achieved', 'Achieved', $value,'number'); ?>
             </div>
-        </div>
+        </div> -->
 
             <div class="clearfix"></div>
             <hr class="mtop5 mbot10" />
