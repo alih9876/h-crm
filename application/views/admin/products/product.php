@@ -38,7 +38,6 @@
 
                     <div>
                         <div class="col-md-12">
-                        <div class="form-group">
                             <label for="product_category_id" class=""><?php echo _l('Type'); ?></label>
                           
 
@@ -50,30 +49,8 @@
                                 <option value="<?php echo $category['id']; ?>"><?php echo ucfirst($category['name']); ?></option>
                                 <?php } ?>
                             </select>
-                            </div>
                         </div>
                     </div>
-
-
-                    <!-- <div>
-                    <div class="col-md-12">
-                    <div class="form-group">
-                                <?php echo render_input('quantity', 'Quantity', isset($product) ? $product->quantity : '', 'number'); ?>
-                                          
-                    </div>
-                    </div>
-                    </div>
-
-
-
-                    <div>
-                    <div class="col-md-12">
-                    <div class="form-group">
-                                <?php echo render_input('amount', 'Amount', isset($product) ? $product->amount : '', 'number'); ?>
-                                          
-                    </div>
-                    </div>
-                    </div> -->
 
 
                     <div>
@@ -115,6 +92,7 @@
                     </div>
                     <hr class="hr-panel-separator" />
         <?php if (count($product_attachments) > 0) {
+                  echo '<br>';
                         echo '<div class="row">';
                         foreach ($product_attachments as $attachment) {
                            $path     = get_upload_path_by_type('product') . $product->id . '/' . $attachment['attachment_name'];
