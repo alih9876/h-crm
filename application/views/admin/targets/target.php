@@ -42,11 +42,16 @@
 
                             <div class="col-md-6">
                                 <?php
-                                 $selected = (isset($target) ? $target->product_id : '');
+                                 $selected = (isset($target) ? $target->product_segment_id : '');
                                 // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
-                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
+                                echo render_select('product_segment_id', $product_segments, ['id', ['name']], 'Product Segment', $selected, ['data-actions-box' => true], [], '', '', true);
                                 ?>
                             </div>
+
+
+
+                        
+
 
                        
                         
@@ -55,10 +60,20 @@
                       
 
                         <div class="row">
+
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($target) ? $target->product_id : '');
+                                // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+
+
                             <div class="col-md-6">
                                 <div class="form-group select-placeholder">
                                     <label for="member_id" class="control-label">
-                                        <?php echo _l('Member Person'); ?>
+                                        <?php echo _l('Staff'); ?>
                                     </label>
                                     <select name="member_id" id="member_id" class="form-control selectpicker"
                                         data-live-search="true"
@@ -83,13 +98,25 @@
                             </div>
 
                          
-                            <div class="col-md-6">
-                                        <?php echo render_input('amount', 'Target', isset($target) ? $target->amount : '', 'number'); ?>
-                                </div>
+                         
                         </div>
 
 
-               
+                        <div class="row">
+                                <div class="col-md-6">
+                                    <?php echo render_input('amount', 'Target', isset($target) ? $target->amount : '', 'number'); ?>
+                                </div>
+
+                             <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($target) ? $target->customer_id : '');
+                                // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                echo render_select('customer_id', $customers, ['userid', ['company']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+
+                              
+                        </div>
 
                     
                     
@@ -184,6 +211,7 @@ $(function() {
 
     appValidateForm($('form'), {
         product_id: 'required',
+        product_segment_id: 'required',
         department_id: 'required',
         amount: 'required',
         member_id: 'required',
