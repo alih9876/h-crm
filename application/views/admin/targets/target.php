@@ -104,20 +104,33 @@
 
                         <div class="row">
                                 <div class="col-md-6">
-                                    <?php echo render_input('amount', 'Target', isset($target) ? $target->amount : '', 'number'); ?>
+                                    <?php echo render_input('amount', 'Target (Rs in Mn)', isset($target) ? $target->amount : '', 'number'); ?>
                                 </div>
 
-                             <div class="col-md-6">
+                            <div class="col-md-6">
+                                <?php
+                                 $selected = (isset($target) ? $target->quarter_id : '');
+                                // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
+                                echo render_select('quarter_id', $quarters, ['id', ['quarter']], 'Quarter', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?>
+                            </div>
+
+
+                            
+
+                              
+                        </div>
+
+
+                        <div class="row">
+                            <div class="col-md-12">
                                 <?php
                                  $selected = (isset($target) ? $target->customer_id : '');
                                 // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
                                 echo render_select('customer_id', $customers, ['userid', ['company']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', true);
                                 ?>
                             </div>
-
-                              
                         </div>
-
                     
                     
                   
@@ -215,6 +228,7 @@ $(function() {
         department_id: 'required',
         amount: 'required',
         member_id: 'required',
+        quarter_id: 'required',
     
     });
 
