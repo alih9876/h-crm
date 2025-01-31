@@ -86,7 +86,7 @@ class ProductCategories extends AdminController
             
                 $id = $this->product_categories_model->add_category($data);
                 if ($id) {
-                    set_alert('success', _l('added_successfully', _l('Product Type')));
+                    set_alert('success', _l('added_successfully', _l('Product Segment')));
                     redirect(admin_url('ProductCategories'));
                 }
             } 
@@ -99,13 +99,13 @@ class ProductCategories extends AdminController
                 $success = $this->product_categories_model->update_category($data, $id);
              
                 if ($success) {
-                    set_alert('success', _l('updated_successfully', _l('Product Type')));
+                    set_alert('success', _l('updated_successfully', _l('Product Segment')));
                 }
                 redirect(admin_url('ProductCategories'));
             }
         }
         if ($id == '') {
-            $title                            = _l('add_new', _l('Product Type'));
+            $title                            = _l('add_new', _l('Product Segment'));
             if ($this->input->get('via_estimate_id')) {
                 $this->load->model('estimates_model');
             }
@@ -113,7 +113,7 @@ class ProductCategories extends AdminController
         else 
         {
             $data['product_category']  = $this->product_categories_model->get_categories($id);
-            $title                   = _l('edit', _l('Product Type'));
+            $title                   = _l('edit', _l('Product Segment'));
         }
 
         if ($this->input->get('customer_id')) {
@@ -135,18 +135,18 @@ class ProductCategories extends AdminController
             $success1 = $this->product_categories_model->has_products($product_category_id);
           
             if($success1){
-                set_alert('warning', _l('Given Product Type Has Its Related Products Present. Delete Them First'));
+                set_alert('warning', _l('Given Product Segment Has Its Related Products Present. Delete Them First'));
                 redirect(admin_url('ProductCategories'));
             }
             $success2 = $this->product_categories_model->delete_category($product_category_id);
   
             if ($success2) {
-                set_alert('success', _l('deleted', _l('Product Type')));
+                set_alert('success', _l('deleted', _l('Product Segment')));
                 // redirect(previous_url() ?: $_SERVER['HTTP_REFERER']);
                 redirect(admin_url('ProductCategories'));
             } 
             else {
-                set_alert('warning', _l('problem_deleting', _l('Product Type')));
+                set_alert('warning', _l('problem_deleting', _l('Product Segment')));
                 redirect(admin_url('ProductCategories'));
             }
         }

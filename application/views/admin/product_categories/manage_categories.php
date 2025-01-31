@@ -10,12 +10,12 @@
                         <!-- <a href="<?php echo admin_url('ProductCategories/productcategory'); ?>"
                             class="btn btn-primary pull-left display-block mright5">
                             <i class="fa-regular fa-plus tw-mr-1"></i>
-                            <?php echo _l('New Product Type'); ?>
+                            <?php echo _l('New Product Segment'); ?>
                         </a> -->
 
                         <a href="#product_category_modal" data-toggle="modal" class="btn btn-primary pull-left display-block mright5">
                         <i class="fa-regular fa-plus tw-mr-1"></i>
-                        <?php echo _l('New Product Type'); ?>
+                        <?php echo _l('New Product Segment'); ?>
                         </a>
                     <?php } ?>
     
@@ -97,7 +97,7 @@
                                     <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                                         <span aria-hidden="true">&times;</span>
                                     </button>
-                                    <h4 class="modal-title" id="product_category_modal_label"><?php echo _l('New Product Type'); ?></h4>
+                                    <h4 class="modal-title" id="product_category_modal_label"><?php echo _l('New Product Segment'); ?></h4>
                                 </div>
                                 <?php echo form_open($this->uri->uri_string().'/productcategory', ['id' => 'product_category_form']); ?>
                                 <div class="modal-body">

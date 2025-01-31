@@ -42,7 +42,10 @@
                                                         <?php echo _l('Code'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('Type'); ?>
+                                                        <?php echo _l('Sector'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Segment'); ?>
                                                     </th>
                                                     <!-- <th>
                                                         <?php echo _l('Quantity'); ?>
@@ -92,6 +95,11 @@
                                                     </span>
                                                     </td>
 
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($product['sector_name']); ?>
+                                                    </span>
+                                                    </td>
 
 
                                                     <td>
@@ -147,7 +155,42 @@
                                 <?php echo form_open_multipart($this->uri->uri_string().'/product', ['id' => 'product_form']); ?>
                                 <div class="modal-body">
                                 <div class="form-group">
-                                                    <?php echo render_input('name', 'Name', isset($product) ? $product->name : '', 'text'); ?>
+                                        <label for="sector_id" class="control-label"><?php echo _l('Sector'); ?></label>
+                                        <select name="sector_id" data-live-search="true" id="sector_id" class="form-control selectpicker" >
+                                        <?php $selected = (isset($product) ? $product->sector_id : '');
+                                         ?>
+
+                                        <option value=""><?php echo "Select Sector"; ?></option>
+                                        <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+
+                                        </select>
+                                       
+                                </div>
+
+                                <div class="form-group">
+                                        <label for="product_category_id" class="control-label"><?php echo _l('Segment'); ?></label>
+                                        <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
+                                        <option value=""><?php echo "Select Segment"; ?></option>
+                                        <?php foreach($product_categories as $category){
+
+                                            ?>
+                                            <option value="<?php echo $category['id']; ?>"><?php echo ucfirst($category['name']); ?></option>
+                                            <?php } ?>
+                                        </select>
+                                       
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="name" class="control-label"><?php echo _l('Name'); ?></label>
+                                    <input type="text" name="name" id="name" class="form-control" value="<?php echo set_value('name',$product->name) ?>">
+                                                    <!-- <?php echo render_input('name', 'Name', isset($product) ? $product->name : '', 'text'); ?> -->
                                          
 
                                 </div>
@@ -160,18 +203,7 @@
                                 </div>
 
 
-                                <div class="form-group">
-                                        <label for="product_category_id" class="control-label"><?php echo _l('Type'); ?></label>
-                                        <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
-                                        <option value=""><?php echo "Select Type"; ?></option>
-                                        <?php foreach($product_categories as $category){
-
-                                            ?>
-                                            <option value="<?php echo $category['id']; ?>"><?php echo ucfirst($category['name']); ?></option>
-                                            <?php } ?>
-                                        </select>
-                                       
-                                </div>
+                              
 
                      
                             
@@ -259,11 +291,27 @@ $(function() {
     appValidateForm($('form'), {
         name: 'required',
         code: 'required',
+        sector_id: 'required',
         product_category_id: 'required',
     });
 
     
 
+    $('#product_category_id').on('change', function () {
+        var value = $(this).val();
+        $.ajax({
+            type: "GET",
+            url: admin_url+'products/get_product_segment_name',
+            data: {
+                segment_id: value,
+            },
+            dataType: "JSON",
+            success: function (response) {
+                $('#name').val(response.segment_name)
+            }
+        });
+       
+    });
 });
 
 

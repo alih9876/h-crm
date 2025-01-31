@@ -17,6 +17,8 @@ class Targets extends AdminController
         check_current_fiscal_year_id();
         $this->load->library('session'); // Ensure the session library is loaded
         $this->load->model('targets_model');
+        $this->load->model('product_categories_model');
+        $this->load->model('products_model');
         $this->load->model('orders_model');
         $this->load->model('staff_model');
         $this->load->model('currencies_model');
@@ -45,6 +47,7 @@ class Targets extends AdminController
       
         $data['targets']  = $this->targets_model->get_targets('',[],$current_year_id);
     
+      
         $data['title']    = _l('Targets');
         $data['table'] = App_table::find('targets');
  
@@ -130,7 +133,14 @@ class Targets extends AdminController
         $departments                = $this->departments_model->get();
         $data['departments'] = $departments;
 
+        $data['product_segments']  = $this->product_categories_model->get_categories();
+        $data['products']  = $this->products_model->get_products();
+        $data['customers']  = $this->clients_model->get();
+
      
+        // print_r($data['customers']);
+        // exit;
+
         if ($this->input->get('customer_id')) {
             $data['customer_id'] = $this->input->get('customer_id');
         }

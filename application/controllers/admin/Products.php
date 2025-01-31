@@ -18,8 +18,27 @@ class Products extends AdminController
         parent::__construct();
         $this->load->model('products_model');
         $this->load->model('product_categories_model');
+        $this->load->model('departments_model');
         $this->load->helper('date');
     }
+
+    public function get_product_segment_name()
+{
+    $result = array();
+    if ($this->input->is_ajax_request()) {
+        $segment_id = $this->input->get('segment_id');
+        // Your logic here
+        $data  = $this->product_categories_model->get_categories($segment_id);
+        if($data){
+            $result = [
+                'segment_name' => $data->name,
+            ];
+        }
+      
+        echo json_encode($result);
+    }
+}
+
 
     public function index($id = '')
     {
@@ -53,6 +72,9 @@ class Products extends AdminController
         $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
             $this->session->userdata('leads_kanban_view') == 'true';
       
+            $departments                = $this->departments_model->get();
+            $data['departments'] = $departments;
+
         $this->load->view('admin/products/manage_products', $data);
     }
 
@@ -140,6 +162,9 @@ class Products extends AdminController
         $data['staff']    = $this->staff_model->get('', ['active' => 1]);
         $data['product_categories']  = $this->product_categories_model->get_categories();
       
+        $departments                = $this->departments_model->get();
+        $data['departments'] = $departments;
+
         $data['title'] = $title;
       
         $this->load->view('admin/products/product', $data);

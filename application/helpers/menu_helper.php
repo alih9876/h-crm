@@ -435,7 +435,7 @@ function app_init_admin_sidebar_menu_items()
 
     if (is_staff_member()) {
         $CI->app_menu->add_setup_menu_item('product_types', [
-            'name' => _l('Product Types'),
+            'name' => _l('Product Segments'),
             'href' => admin_url('ProductCategories'),
             'position' => 45,
             'badge' => [],
