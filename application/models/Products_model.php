@@ -20,8 +20,9 @@ class Products_model extends App_Model
 
     public function get_products($id = '', $where = [])
     {
-        $this->db->select('*,' . db_prefix() . 'products.id,' .db_prefix() . 'products.name,' .db_prefix() . 'product_categories.name as category_name');
+        $this->db->select('*,' . db_prefix() . 'products.id,' .db_prefix() . 'products.name,' .db_prefix() . 'product_categories.name as category_name,' .db_prefix() . 'departments.name as sector_name');
         $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'products.product_category_id', 'left');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'products.sector_id', 'left');
         
         $this->db->where($where);
 
@@ -107,6 +108,7 @@ class Products_model extends App_Model
         $data1['name'] = $data['name']; 
         $data1['code'] = $data['code']; 
         $data1['product_category_id'] = $data['product_category_id']; 
+        $data1['sector_id'] = $data['sector_id']; 
         // $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
         // $data1['amount'] = $data['amount']?$data['amount']:null; 
         $data1['description'] = $data['description']; 
@@ -154,6 +156,7 @@ class Products_model extends App_Model
         $data1['name'] = $data['name']; 
         $data1['code'] = $data['code']; 
         $data1['product_category_id'] = $data['product_category_id'];
+        $data1['sector_id'] = $data['sector_id']; 
         // $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
         // $data1['amount'] = $data['amount']?$data['amount']:null; 
         $data1['description'] = $data['description']; 

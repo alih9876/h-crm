@@ -240,7 +240,7 @@ class AdminController extends App_Controller
         ]);
 
         $this->app->add_quick_actions_link([
-            'name'       => _l('Product Type'),
+            'name'       => _l('Product Segments'),
             'url'        => 'ProductCategories/productcategory',
             'permission' => 'ProductCategories',
             'position'   => 45,

@@ -18,11 +18,61 @@
                         </div>
                     <div class="tab-content tw-mt-3">
                             <div role="tabpanel" class="tab-pane active" id="tab_project">
-                            
+                          
+                    <div>
+                        <div class="col-md-12">
+                                    <label for="sector_id" class="control-label"><?php echo _l('Sector'); ?></label>
+                                        <select name="sector_id" data-live-search="true" id="sector_id" class="form-control selectpicker" >
+                                        <?php $selected = (isset($product) ? $product->sector_id : '');
+                                         ?>
+
+                                        <option value=""><?php echo "Select Sector"; ?></option>
+                                        <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+
+                                        </select>
+                        </div>
+                    </div>
+
+
+
+                    <div>
+                        <div class="col-md-12">
+                            <br>
+                            <label for="product_category_id" class=""><?php echo _l('Segment'); ?></label>
+                          
+
+                            <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
+                                <?php $selected = (isset($product) ? $product->product_category_id : '');
+                                         ?>
+
+                            <?php
+                             foreach($product_categories as $key=> $category){
+                                ?>
+                                <option value="<?php echo $category['id']; ?>"
+                                <?php if ($selected == $category['id']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo ucfirst($category['name']); ?></option>
+                                <?php } ?>
+                            </select>
+                        </div>
+                    </div>
                    
                         <div>
+                           
                                 <div class="col-md-12">
-                                        <?php echo render_input('name', 'Name', isset($product) ? $product->name : '', 'text'); ?>
+                                <br>
+                                <label for="name" class="control-label"><?php echo _l('Name'); ?></label>
+                                <input type="text" name="name" id="name" class="form-control" value="<?php echo set_value('name',$product->name) ?>">
+                                <br>
+                                        <!-- <?php echo render_input('name', 'Name', isset($product) ? $product->name : '', 'text'); ?> -->
                                 </div>
 
                         </div>
@@ -36,21 +86,7 @@
                         </div>
 
 
-                    <div>
-                        <div class="col-md-12">
-                            <label for="product_category_id" class=""><?php echo _l('Type'); ?></label>
-                          
-
-                            <select name="product_category_id" data-live-search="true" id="product_category_id" class="form-control selectpicker" >
-                               
-                            <?php
-                             foreach($product_categories as $key=> $category){
-                                ?>
-                                <option value="<?php echo $category['id']; ?>"><?php echo ucfirst($category['name']); ?></option>
-                                <?php } ?>
-                            </select>
-                        </div>
-                    </div>
+                
 
 
                     <div>
@@ -162,8 +198,25 @@ var original_project_status = '<?php echo e($project->status); ?>';
 
 $(function() {
 
+    $('#product_category_id').on('change', function () {
+        var value = $(this).val();
+        $.ajax({
+            type: "GET",
+            url: admin_url+'products/get_product_segment_name',
+            data: {
+                segment_id: value,
+            },
+            dataType: "JSON",
+            success: function (response) {
+                $('#name').val(response.segment_name)
+            }
+        });
+       
+    });
+
     $(document).ready(function () {
         $('select[name="visit_type"]').trigger('change');
+        // $('select[id="product_category_id"]').trigger('change');
     });
     $contacts_select = $('#notify_contacts'),
         $contacts_wrapper = $('#notify_contacts_wrapper'),
@@ -215,6 +268,7 @@ $(function() {
     appValidateForm($('form'), {
         name: 'required',
         code: 'required',
+        sector_id: 'required',
         product_category_id: 'required',
     });
 
