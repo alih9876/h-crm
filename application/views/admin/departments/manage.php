@@ -33,7 +33,7 @@
                 <div class="tw-mb-2 sm:tw-mb-4">
                     <a href="#" onclick="new_department(); return false;" class="btn btn-primary">
                         <i class="fa-regular fa-plus tw-mr-1"></i>
-                        <?php echo _l('new_department'); ?>
+                        <?php echo _l('New Sector'); ?>
                     </a>
                 </div>
 
@@ -42,7 +42,8 @@
                         <?php render_datatable([
                     _l('id'),
                     _l('department_list_name'),
-                    _l('department_email'),
+                    // _l('department_email'),
+                    _l('Sector Email'),
                     _l('department_calendar_id'),
                     _l('options'),
                 ], 'departments'); ?>
@@ -60,8 +61,8 @@
                 <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
                         aria-hidden="true">&times;</span></button>
                 <h4 class="modal-title">
-                    <span class="edit-title"><?php echo _l('edit_department'); ?></span>
-                    <span class="add-title"><?php echo _l('new_department'); ?></span>
+                    <span class="edit-title"><?php echo _l('Edit Sector'); ?></span>
+                    <span class="add-title"><?php echo _l('New Sector'); ?></span>
                 </h4>
             </div>
             <div class="modal-body">
@@ -73,7 +74,7 @@
                             tabindex="-1" />
                         <input type="password" class="fake-autofill-field" name="fakepasswordremembered" value=''
                             tabindex="-1" />
-                        <?php echo render_input('name', 'department_name'); ?>
+                        <?php echo render_input('name', 'Sector Name'); ?>
                         <?php if (get_option('google_api_key') != '') { ?>
                         <?php echo render_input('calendar_id', 'department_calendar_id'); ?>
                         <?php } ?>
@@ -82,7 +83,7 @@
                             <label for="hidefromclient"><?php echo _l('department_hide_from_client'); ?></label>
                         </div>
                         <hr />
-                        <?php echo render_input('email', 'department_email', '', 'email'); ?>
+                        <?php echo render_input('email', 'Sector Email', '', 'email'); ?>
                         <br />
                         <h4><?php echo _l('email_to_ticket_config'); ?></h4>
                         <br />

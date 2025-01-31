@@ -98,60 +98,57 @@ class AdminController extends App_Controller
     private function init_quick_actions_links()
     {
         $this->app->add_quick_actions_link([
-            'name'       => _l('invoice'),
-            'permission' => 'invoices',
-            'url'        => 'invoices/invoice',
-            'position'   => 5,
-            'icon'       => 'fa-solid fa-file-invoice',
+            'name'            => _l('lead'),
+            'url'             => '#',
+            'custom_url'      => true,
+            'permission'      => 'is_staff_member',
+            'href_attributes' => [
+                'onclick' => 'init_lead(); return false;',
+            ],
+            'position' => 5,
+            'icon' => 'fa-solid fa-envelopes-bulk',
         ]);
 
         $this->app->add_quick_actions_link([
-            'name'       => _l('estimate'),
-            'permission' => 'estimates',
-            'url'        => 'estimates/estimate',
-            'position'   => 10,
-            'icon'       => 'fa-regular fa-file',
-        ]);
-
-        $this->app->add_quick_actions_link([
-            'name'       => _l('proposal'),
-            'permission' => 'proposals',
-            'url'        => 'proposals/proposal',
-            'position'   => 15,
-            'icon'       => 'fa-regular fa-file-powerpoint',
-        ]);
-
-        $this->app->add_quick_actions_link([
-            'name'       => _l('credit_note'),
-            'permission' => 'credit_notes',
-            'url'        => 'credit_notes/credit_note',
-            'position'   => 20,
-            'icon'       => 'fa-regular fa-file-lines',
-        ]);
-
-        $this->app->add_quick_actions_link([
-            'name'       => _l('client'),
-            'permission' => 'customers',
-            'url'        => 'clients/client',
-            'position'   => 25,
-            'icon'       => 'fa-regular fa-building',
-        ]);
-
-        $this->app->add_quick_actions_link([
-            'name'       => _l('subscription'),
-            'permission' => 'subscriptions',
-            'url'        => 'subscriptions/create',
-            'position'   => 30,
-            'icon'       => 'fa-solid fa-repeat',
-        ]);
-
-
-        $this->app->add_quick_actions_link([
-            'name'       => _l('project'),
+            'name'       => _l('Sale Order'),
             'url'        => 'projects/project',
             'permission' => 'projects',
-            'position'   => 35,
+            'position'   => 10,
             'icon'       => 'fa-solid fa-chart-gantt',
+        ]);
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('Sale Meeting'),
+            'url'        => 'SaleReviewMeetings/salereviewmeeting',
+            'permission' => 'SaleReviewMeetings',
+            'position'   => 15,
+            'icon'     => 'fa-solid fa-users',
+        ]);
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('Visit Plan'),
+            'url'        => 'VisitPlans/visitplan',
+            'permission' => 'VisitPlans',
+            'position'   => 20,
+            'icon'     => 'fa-solid fa-clock',
+        ]);
+
+        $this->app->add_quick_actions_link([
+            'name'            => _l('TAM'),
+            'url'        => 'Tams/tam',
+            'permission'      => 'Tams',
+           
+            'position' => 25,
+            'icon'     => 'fa-solid fa-square-poll-vertical',
+        ]);
+
+        $this->app->add_quick_actions_link([
+            'name'            => _l('Challenge'),
+            'url'        => 'Challenges/challenge',
+            'permission'      => 'Challenges',
+           
+            'position' => 30,
+            'icon'     => 'fa-solid fa-flag-checkered',
         ]);
 
 
@@ -167,34 +164,152 @@ class AdminController extends App_Controller
             'icon'       => 'fa-regular fa-circle-check',
         ]);
 
+
         $this->app->add_quick_actions_link([
-            'name'            => _l('lead'),
-            'url'             => '#',
-            'custom_url'      => true,
-            'permission'      => 'is_staff_member',
-            'href_attributes' => [
-                'onclick' => 'init_lead(); return false;',
-            ],
-            'position' => 45,
-            'icon'     => 'fa-solid fa-tty',
+            'name'       => _l('client'),
+            'permission' => 'customers',
+            'url'        => 'clients/client',
+            'position'   => 45,
+            'icon'     => 'fa-regular fa-user',
+        ]);
+        
+        $this->app->add_quick_actions_link([
+            'name'       => _l('proposal'),
+            'permission' => 'proposals',
+            'url'        => 'proposals/proposal',
+            'position'   => 45,
+            'icon'       => 'fa-regular fa-file-powerpoint',
+        ]);
+
+
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('estimate'),
+            'permission' => 'estimates',
+            'url'        => 'estimates/estimate',
+            'position'   => 45,
+            'icon'       => 'fa-regular fa-file',
+        ]);
+
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('invoice'),
+            'permission' => 'invoices',
+            'url'        => 'invoices/invoice',
+            'position'   => 45,
+            'icon'       => 'fa-solid fa-file-invoice',
+        ]);
+
+      
+
+    
+        $this->app->add_quick_actions_link([
+            'name'       => _l('credit_note'),
+            'permission' => 'credit_notes',
+            'url'        => 'credit_notes/credit_note',
+            'position'   => 45,
+            'icon'       => 'fa-regular fa-file-lines',
         ]);
 
         $this->app->add_quick_actions_link([
-            'name'       => _l('expense'),
-            'permission' => 'expenses',
-            'url'        => 'expenses/expense',
-            'position'   => 50,
-            'icon'       => 'fa-solid fa-file-lines',
+            'name'       => _l('Financial Year'),
+            'permission' => 'FiscalYear',
+            'url'        => 'FiscalYear/fiscalyear',
+            'position'   => 45,
+            'icon'       => 'fa-solid fa-calendar-days',
         ]);
+
+
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('Quarter'),
+            'permission' => 'Quarters',
+            'url'        => 'Quarters/quarter',
+            'position'   => 45,
+            'icon'     => 'fa-solid fa-circle-half-stroke',
+        ]);
+
 
 
         $this->app->add_quick_actions_link([
             'name'       => _l('contract'),
             'permission' => 'contracts',
             'url'        => 'contracts/contract',
-            'position'   => 55,
+            'position'   => 45,
             'icon'       => 'fa-solid fa-file-contract',
         ]);
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('Product Type'),
+            'url'        => 'ProductCategories/productcategory',
+            'permission' => 'ProductCategories',
+            'position'   => 45,
+            'icon'       => 'fa-solid fa-file-contract',
+        ]);
+
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('Product'),
+            'url'        => 'Products/product',
+            'permission' => 'Products',
+            'position'   => 45,
+            'icon'       => 'fa-solid fa-file-contract',
+        ]);
+
+
+
+        $this->app->add_quick_actions_link([
+            'name'       => _l('Target'),
+            'permission' => 'Targets',
+            'url'        => 'Targets/target',
+            'position'   => 45,
+            'icon'     => 'fa-solid fa-file-contract',
+        ]);
+
+
+      
+        $this->app->add_quick_actions_link([
+            'name'       => _l('staff_member'),
+            'url'        => 'staff/member',
+            'permission' => 'staff',
+            'position'   => 45,
+            'icon'       => 'fa-regular fa-user',
+        ]);
+
+
+
+      
+
+
+
+
+
+
+        // $this->app->add_quick_actions_link([
+        //     'name'       => _l('subscription'),
+        //     'permission' => 'subscriptions',
+        //     'url'        => 'subscriptions/create',
+        //     'position'   => 45,
+        //     'icon'       => 'fa-solid fa-repeat',
+        // ]);
+
+
+       
+
+
+    
+
+     
+        // $this->app->add_quick_actions_link([
+        //     'name'       => _l('expense'),
+        //     'permission' => 'expenses',
+        //     'url'        => 'expenses/expense',
+        //     'position'   => 50,
+        //     'icon'       => 'fa-solid fa-file-lines',
+        // ]);
+
+
+      
 
 
         $this->app->add_quick_actions_link([
@@ -218,14 +333,7 @@ class AdminController extends App_Controller
 
         $this->app->add_quick_actions_link($tickets);
 
-        $this->app->add_quick_actions_link([
-            'name'       => _l('staff_member'),
-            'url'        => 'staff/member',
-            'permission' => 'staff',
-            'position'   => 70,
-            'icon'       => 'fa-regular fa-user',
-        ]);
-
+     
         $this->app->add_quick_actions_link([
             'name'       => _l('calendar_event'),
             'url'        => 'utilities/calendar?new_event=true&date=' . _d(date('Y-m-d')),

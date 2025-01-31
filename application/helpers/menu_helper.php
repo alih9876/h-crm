@@ -445,7 +445,7 @@ function app_init_admin_sidebar_menu_items()
     if (is_staff_member()) {
         $CI->app_menu->add_setup_menu_item('products', [
             'name' => _l('Products'),
-            'href' => admin_url('products'),
+            'href' => admin_url('Products'),
             'position' => 45,
             'badge' => [],
         ]);
@@ -531,7 +531,7 @@ function app_init_admin_sidebar_menu_items()
 
         $CI->app_menu->add_setup_children_item('support', [
             'slug'     => 'departments',
-            'name'     => _l('acs_departments'),
+            'name'     => _l('Sectors'),
             'href'     => admin_url('departments'),
             'position' => 5,
             'badge'    => [],

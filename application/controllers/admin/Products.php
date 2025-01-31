@@ -121,6 +121,7 @@ class Products extends AdminController
             if ($this->input->get('via_estimate_id')) {
                 $this->load->model('estimates_model');
             }
+            $data['product_attachments'] = array();
         } 
         else 
         {
