@@ -7,6 +7,8 @@ defined('BASEPATH') or exit('No direct script access allowed');
  *
  * @return boolean
  */
+
+ 
 function show_recaptcha()
 {
     if (get_option('recaptcha_secret_key') == '' || get_option('recaptcha_site_key') == '') {
@@ -557,3 +559,25 @@ if(!function_exists('dd')) {
         die;
     }
 }
+
+
+
+// Helper functions for CSS classes
+function get_participation_class($participation) {
+    if ($participation >= 60) return 'tw-bg-success-500'; // Green
+    if ($participation >= 30) return 'tw-bg-primary-500'; // Blue
+    return 'tw-bg-danger-500'; // Red
+}
+
+function get_status_class($status) {
+    if ($status == 'Present') return 'tw-bg-success-500'; // Green
+    if ($status == 'Official Duty') return 'tw-bg-warning-300 tw-font-bold'; // Same as Leave but bold text
+    if ($status == 'Leave') return 'tw-bg-warning-500'; // Yellow for Leave
+    if ($status == 'Absent') return 'tw-bg-danger-500'; // Red for Absent
+    return 'tw-bg-gray-500'; // Default for unknown statuses
+
+    // if ($status == 'Present') return 'tw-bg-success-500';
+    // if ($status == 'Leave') return '';
+    // return '';
+}
+
