@@ -199,6 +199,17 @@ class Clients_model extends App_Model
             unset($data['contact_phonenumber']);
         }
 
+    
+        $customerStatus = $data['customer_status'];
+        if($customerStatus == 'D'){
+            $data['active'] = 0;
+            $data['registration_confirmed'] = 0;
+        }
+        else{
+            $data['active'] = 1;
+            $data['registration_confirmed'] = 1; 
+        }
+
         $this->db->insert(db_prefix() . 'clients', array_merge($data, [
             'datecreated' => date('Y-m-d H:i:s'),
             'addedfrom'   => is_staff_logged_in() ? get_staff_user_id() : 0,
@@ -290,6 +301,15 @@ class Clients_model extends App_Model
             $updated = true;
         }
 
+        $customerStatus = $data['customer_status'];
+        if($customerStatus == 'D'){
+            $data['active'] = 0;
+            $data['registration_confirmed'] = 0;
+        }
+        else{
+            $data['active'] = 1;
+            $data['registration_confirmed'] = 1; 
+        }
         $this->db->where('userid', $id);
         $this->db->update(db_prefix() . 'clients', $data);
 
