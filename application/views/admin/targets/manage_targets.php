@@ -55,6 +55,10 @@
                                                     </th>
 
                                                     <th>
+                                                        <?php echo _l('Month'); ?>
+                                                    </th>
+
+                                                    <th>
                                                         <?php echo _l('Target (Rs in Mn)'); ?>
                                                     </th>
                                                   
@@ -102,6 +106,22 @@
                                                     <td>
                                                         <?php echo e($target['customer_name']); ?>
                                                     </td>
+                                                    <td>
+                                                    <?php
+                                     
+                                     if($target['month']){
+                                        $month_name = date("F", mktime(0, 0, 0, $target['month'], 1));
+                                     }
+                                     else{
+                                        $month_name= '';
+                                     }
+                                     echo e($month_name);
+                                     ?>
+                                      
+
+                                                      
+                                                    </td>
+
                                                     <td>
                                                         <?php echo e($target['amount'].' Mn'); ?>
                                                     </td>
