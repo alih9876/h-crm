@@ -1619,7 +1619,8 @@ class Clients_model extends App_Model
     {
         $contact_id = get_primary_contact_user_id($client_id);
         $this->db->where('userid', $client_id);
-        $this->db->update(db_prefix() . 'clients', ['active' => 1, 'registration_confirmed' => 1]);
+        // $this->db->update(db_prefix() . 'clients', ['active' => 1, 'registration_confirmed' => 1]);
+        $this->db->update(db_prefix() . 'clients', ['active' => 1, 'registration_confirmed' => 1, 'customer_status'=> 'A']);
 
         $this->db->where('id', $contact_id);
         $this->db->update(db_prefix() . 'contacts', ['active' => 1]);
