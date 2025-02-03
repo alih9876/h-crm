@@ -35,58 +35,33 @@
                                 <th><?php echo _l('Participant'); ?></th>
                                 <th><?php echo _l('Role'); ?></th>
                                 <th><?php echo _l('Participation'); ?></th>
-                                <th><?php echo _l('5-Aug'); ?></th>
-                                <th><?php echo _l('12-Aug'); ?></th>
-                                <th><?php echo _l('19-Aug'); ?></th>
-                                <th><?php echo _l('26-Aug'); ?></th>
-                                <th><?php echo _l('2-Sep'); ?></th>
-                                <th><?php echo _l('9-Sep'); ?></th>
-                                <th><?php echo _l('18-Sep'); ?></th>
-                                <th><?php echo _l('25-Sep'); ?></th>
-                                <th><?php echo _l('30-Sep'); ?></th>
-                                <th><?php echo _l('7-Oct'); ?></th>
-                                <th><?php echo _l('14-Oct'); ?></th>
-                                <th><?php echo _l('24-Oct'); ?></th>
-                                <th><?php echo _l('28-Oct'); ?></th>
-                                <th><?php echo _l('4-Nov'); ?></th>
-                                <th><?php echo _l('11-Nov'); ?></th>
-                                <th><?php echo _l('18-Nov'); ?></th>
-                                <th><?php echo _l('25-Nov'); ?></th>
-                                <th><?php echo _l('2-Dec'); ?></th>
-                                <th><?php echo _l('9-Dec'); ?></th>
-                                <th><?php echo _l('16-Dec'); ?></th>
-                                <th><?php echo _l('23-Dec'); ?></th>
-                                <th><?php echo _l('30-Dec'); ?></th>
-                                <th><?php echo _l('6-Jan'); ?></th>
-                                <th><?php echo _l('13-Jan'); ?></th>
-                                <th><?php echo _l('20-Jan'); ?></th>
-                                <th><?php echo _l('27-Jan'); ?></th>
-                                <th><?php echo _l('3-Jan'); ?></th>
-                                <th><?php echo _l('10-Feb'); ?></th>
-                                <th><?php echo _l('17-Feb'); ?></th>
-                                <th><?php echo _l('24-Feb'); ?></th>
-                                <th><?php echo _l('3-Mar'); ?></th>
-                                <th><?php echo _l('10-Mar'); ?></th>
-                                <th><?php echo _l('17-Mar'); ?></th>
-                                <th><?php echo _l('24-Mar'); ?></th>
-                                <th><?php echo _l('31-Mar'); ?></th>
-                                <th><?php echo _l('7-Apr'); ?></th>
-                                <th><?php echo _l('14-Apr'); ?></th>
-                                <th><?php echo _l('21-Apr'); ?></th>
-                                <th><?php echo _l('28-Apr'); ?></th>
-                                <th><?php echo _l('5-May'); ?></th>
-                                <th><?php echo _l('12-May'); ?></th>
-                                <th><?php echo _l('19-May'); ?></th>
-                                <th><?php echo _l('26-May'); ?></th>
-                                <th><?php echo _l('2-Jun'); ?></th>
-                                <th><?php echo _l('9-Jun'); ?></th>
-                                <th><?php echo _l('16-Jun'); ?></th>
-                                <th><?php echo _l('23-Jun'); ?></th>
-                                <th><?php echo _l('30-Jun'); ?></th>
+                                <?php foreach ($sale_meeting_dates as $date): ?>
+                                    <th><?php echo date('d-M', strtotime($date['date'])); ?></th>
+                                <?php endforeach; ?>
                             </tr>
                         </thead>
                         <tbody>
-                            <tr>
+
+                        <?php foreach ($sale_meeting_attendance_data as $index => $staff): ?>
+                                <tr>
+                                    <td><?php echo $index + 1; ?></td>
+                                    <td style="min-width: 10rem !important;">
+                                        <?php echo $staff['firstname'] . ' ' . $staff['lastname']; ?>
+                                    </td>
+                                    <td style="min-width: 6rem !important;"><?php echo $staff['designation']; ?></td>
+                                    <td style="color: white !important;" 
+                                        class="<?php echo get_participation_class($staff['participation']); ?>">
+                                        <?php echo $staff['participation']; ?>%
+                                    </td>
+                                    <?php foreach ($staff['attendance_detail'] as $attendance): ?>
+                                        <td style="color: white !important;" 
+                                            class="<?php echo get_status_class($attendance['status']); ?>">
+                                            <?php echo $attendance['status'] ? substr($attendance['status'], 0, 1) : ''; ?>
+                                        </td>
+                                    <?php endforeach; ?>
+                                </tr>
+                        <?php endforeach; ?>
+                            <!-- <tr>
                                 <td>1</td>
                                 <td style="min-width: 10rem !important;">Syed Rizwan Ali</td>
                                 <td style=min-width: 6rem !important;">Chair</td>
@@ -139,115 +114,7 @@
                                 <td style="color: white !important;"> </td>
                                 <td style="color: white !important;"> </td>
                                 <td style="color: white !important;"> </td>
-                            </tr>
-                            <tr>
-                                <td>1</td>
-                                <td style=" min-width: 10rem !important;">Maj Shahzad</td>
-                                <td style="min-width: 6rem !important;">Head Def</td>
-                                <td style="color: white !important;" class="tw-bg-danger-500">56%</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"></td>
-                                <td style="color: white !important;"></td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-danger-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-danger-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-danger-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">L</td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                            </tr>
-                            <tr>
-                                <td>1</td>
-                                <td style="min-width: 10rem !important;">Qasim Rehman</td>
-                                <td style="min-width: 6rem !important;">Member</td>
-                                <td style="color: white !important;" class="tw-bg-warning-500">75%</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td>L</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td>L</td>
-                                <td>L</td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;"> </td>
-                                <td style="color: white !important;" class="tw-bg-success-500">P</td>
-                            </tr>
+                            </tr> -->
                         </tbody>
                     </table>
                 </div>

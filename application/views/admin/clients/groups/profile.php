@@ -81,11 +81,14 @@
                     </div>
                     <div class="col-md-<?php echo !isset($client) ? 12 : 8; ?>">
                         <?php hooks()->do_action('before_customer_profile_company_field', $client ?? null); ?>
+
                         <?php $value = (isset($client) ? $client->company : ''); ?>
                         <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
                         <?php echo render_input('company', 'client_company', $value, 'text', $attrs); ?>
+
                         <div id="company_exists_info" class="hide"></div>
                         <?php hooks()->do_action('after_customer_profile_company_field', $client ?? null); ?>
+
                         <?php if (get_option('company_requires_vat_number_field') == 1) {
                       $value = (isset($client) ? $client->vat : '');
                       echo render_input('vat', 'client_vat_number', $value);
@@ -124,6 +127,7 @@
                          echo render_select('groups_in[]', $groups, ['id', 'name'], 'customer_groups', $selected, ['multiple' => true, 'data-actions-box' => true], [], '', '', false);
                      }
                      ?>
+
                         <div class="row">
                             <div class="col-md-<?php echo !is_language_disabled() ? 6 : 12; ?>">
                                 <i class="fa-regular fa-circle-question pull-left tw-mt-0.5 tw-mr-1"
@@ -146,6 +150,9 @@
                      echo render_select('default_currency', $currencies, ['id', 'name', 'symbol'], 'invoice_add_edit_currency', $selected, $s_attrs);
                      ?>
                             </div>
+
+                          
+
                             <?php if (!is_language_disabled()) { ?>
                             <div class="col-md-6">
 
@@ -174,6 +181,112 @@
                             <?php } ?>
                         </div>
 
+                    <div class="row">
+                                <div class="col-md-6">
+                                    <label for="customer_status"><?php echo _l('Status'); ?></label>
+                                    <select id="customer_status" name="customer_status" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php 
+                                            $selected = (isset($client) ? $client->customer_status : 'A');
+                                         ?>
+                                          <!-- <option value=""><?php echo _l('----Select Status----'); ?></option> -->
+                                            <option value="<?php echo 'A' ?>"
+                                            <?php if ($selected == 'A') {
+                                                echo 'selected';
+                                            } ?>
+                                            ><?php echo 'Active' ?>
+                                            </option>
+
+                                            <option value="<?php echo 'D' ?>"
+                                            <?php if ($selected == 'D') {
+                                                echo 'selected';
+                                            } ?>
+                                            ><?php echo 'In Active' ?>
+                                            </option>
+                                      
+                                    </select>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <?php $value = (isset($client) ? $client->revenue_authority : ''); ?>
+                                    <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
+                                    <?php echo render_input('revenue_authority', 'Revenue Authority', $value, 'text', $attrs); ?>
+                                </div>
+                    </div>
+
+
+                    <div class="row">
+                                <div class="col-md-6">
+                                    <label for="sale_tax_reg"><?php echo _l('Sales Tax Reg.'); ?></label>
+                                    <select id="sale_tax_reg" name="sale_tax_reg" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php 
+                                            $selected = (isset($client) ? $client->sales_tax_reg : 'N');
+                                         ?>
+                                          <!-- <option value=""><?php echo _l('----Select Status----'); ?></option> -->
+                                            <option value="<?php echo 'N' ?>"
+                                            <?php if ($selected == 'N') {
+                                                echo 'selected';
+                                            } ?>
+                                            ><?php echo 'No' ?>
+                                            </option>
+
+                                            <option value="<?php echo 'Y' ?>"
+                                            <?php if ($selected == 'Y') {
+                                                echo 'selected';
+                                            } ?>
+                                            ><?php echo 'Yes' ?>
+                                            </option>
+                                      
+                                    </select>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <?php $value = (isset($client) ? $client->sale_tax_no : ''); ?>
+                                    <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
+                                    <?php echo render_input('sale_tax_no', 'Sales Tax No.', $value, 'text', $attrs); ?>
+                                </div>
+                    </div>
+
+
+
+                    <div class="row">
+                                <div class="col-md-6">
+                                    <?php $value = (isset($client) ? $client->ntn : ''); ?>
+                                    <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
+                                    <?php echo render_input('ntn', 'NTN', $value, 'text', $attrs); ?>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <?php $value = (isset($client) ? $client->cnic : ''); ?>
+                                    <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
+                                    <?php echo render_input('cnic', 'CNIC', $value, 'text', $attrs); ?>
+                                </div>
+                    </div>
+
+
+
+
+
+
+                    <div class="row">
+                                <div class="col-md-6">
+                                    <?php $value = (isset($client) ? $client->landline : ''); ?>
+                                    <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
+                                    <?php echo render_input('landline', 'LandLine', $value, 'text', $attrs); ?>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <?php $value = (isset($client) ? $client->fax : ''); ?>
+                                    <?php $attrs = (isset($client) ? [] : ['autofocus' => true]); ?>
+                                    <?php echo render_input('fax', 'FAX', $value, 'text', $attrs); ?>
+                                </div>
+                    </div>
+
+
+
                         <hr />
 
                         <?php $value = (isset($client) ? $client->address : ''); ?>
@@ -189,6 +302,15 @@
                      $selected                 = (isset($client) ? $client->country : $customer_default_country);
                      echo render_select('country', $countries, [ 'country_id', [ 'short_name']], 'clients_country', $selected, ['data-none-selected-text' => _l('dropdown_non_selected_tex')]);
                      ?>
+
+                    <div class="row">
+                        <div class="col-md-12">
+                            <p class="bold"><?php echo _l('Remarks'); ?></p>
+                            <div class = "form-group">
+                                <?php echo render_textarea('remarks', '', (isset($client) ? $client->remarks : ''), ['rows' => 6, 'placeholder' => _l('Add Remark'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($client) || isset($client) && $client->remarks == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                            </div>
+                        </div>
+                    </div>
                     </div>
                 </div>
             </div>

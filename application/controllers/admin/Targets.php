@@ -22,6 +22,7 @@ class Targets extends AdminController
         $this->load->model('orders_model');
         $this->load->model('staff_model');
         $this->load->model('currencies_model');
+        $this->load->model('quarters_model');
         $this->load->model('products_model');
         $this->load->model('leads_model');
         $this->load->model('proposals_model');
@@ -135,6 +136,7 @@ class Targets extends AdminController
 
         $data['product_segments']  = $this->product_categories_model->get_categories();
         $data['products']  = $this->products_model->get_products();
+        $data['quarters']  = $this->quarters_model->get_quarters();
         $data['customers']  = $this->clients_model->get();
 
      

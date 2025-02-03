@@ -38,6 +38,9 @@
                                                         <?php echo _l('Sector'); ?>
                                                     </th>
                                                     <th>
+                                                        <?php echo _l('Quarter'); ?>
+                                                    </th>
+                                                    <th>
                                                         <?php echo _l('Staff'); ?>
                                                     </th>
                                                     <th>
@@ -52,7 +55,7 @@
                                                     </th>
 
                                                     <th>
-                                                        <?php echo _l('Target'); ?>
+                                                        <?php echo _l('Target (Rs in Mn)'); ?>
                                                     </th>
                                                   
                                                 
@@ -82,6 +85,9 @@
                                                                 </a>
                                                                 <?php } ?>
                                                             </div>
+                                                    </td>
+                                                    <td>
+                                                        <?php echo e($target['quarter_name']); ?>
                                                     </td>
 
                                                     <td>

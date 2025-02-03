@@ -94,6 +94,7 @@ class Clients extends AdminController
                     $save_and_add_contact = true;
                 }
                 $id = $this->clients_model->add($data);
+              
                 if (staff_cant('view', 'customers')) {
                     $assign['customer_admins']   = [];
                     $assign['customer_admins'][] = get_staff_user_id();

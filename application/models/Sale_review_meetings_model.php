@@ -321,6 +321,81 @@ class Sale_review_meetings_model extends App_Model
     }
 
 
+    public function get_sale_meeting_dates_for_attendance_report() {
+        // Select all meetings with their dates, including duplicates
+        $this->db->select('id, date');
+        $this->db->from('tblsale_review_meetings');
+        $this->db->order_by('date', 'ASC');
+        
+        return $this->db->get()->result_array();
+    }
+
+    public function get_sale_meeting_attendance_data_for_report() {
+        // First get all meetings
+        $meetings = $this->get_sale_meeting_dates_for_attendance_report();
+
+        $total_meetings = $this->db->count_all('tblsale_review_meetings');
+        
+           // Get staff summary with present count
+        $this->db->select('DISTINCT(s.staffid), s.firstname, s.lastname, s.designation,
+            COUNT(CASE WHEN a.status = "Present" THEN 1 END) as present_count,
+            COUNT(CASE WHEN a.status = "Absent" THEN 1 END) as absent_count,
+            COUNT(CASE WHEN a.status = "Leave" THEN 1 END) as leave_count,
+            ' . $total_meetings . ' as total_meetings'); // Use total meetings count directly
+        $this->db->from('tblstaff s');
+        $this->db->join('tblsale_review_meeting_attendees a', 'a.staff_id = s.staffid', 'inner');
+        $this->db->join('tblsale_review_meetings m', 'm.id = a.sale_review_meeting_id', 'left');
+        $this->db->group_by('s.staffid');
+
+        $staff_summary = $this->db->get()->result_array();
+        
+        // Get detailed attendance for each staff member
+        foreach ($staff_summary as &$staff) {
+            $staff['attendance_detail'] = $this->get_staff_attendance_detail($staff['staffid'], $meetings);
+            $staff['participation'] = $staff['total_meetings'] > 0 
+                ? round(($staff['present_count'] / $staff['total_meetings']) * 100) 
+                : 0;
+        }
+        
+        return $staff_summary;
+    }
+
+
+
+
+
+    private function get_staff_attendance_detail($staff_id, $meetings) {
+        $attendance_detail = [];
+        
+        // Get all attendance records for this staff member
+        $this->db->select('sale_review_meeting_id, status');
+        $this->db->from('tblsale_review_meeting_attendees');
+        $this->db->where('staff_id', $staff_id);
+        $attendance_records = $this->db->get()->result_array();
+     
+        
+        // Create a lookup array for quick access
+        $attendance_lookup = [];
+        foreach ($attendance_records as $record) {
+            $attendance_lookup[$record['sale_review_meeting_id']] = $record['status'];
+        }
+        
+        // Create attendance detail for each meeting
+        foreach ($meetings as $meeting) {
+            $attendance_detail[] = [
+                'meeting_id' => $meeting['id'],
+                'date' => $meeting['date'],
+                'status' => isset($attendance_lookup[$meeting['id']]) 
+                    ? $attendance_lookup[$meeting['id']] 
+                    : null
+            ];
+        }
+        
+        return $attendance_detail;
+    }
+
+
+
     public function get_sale_meeting_attendees_with_relations($sale_meeting_id)
     {
      

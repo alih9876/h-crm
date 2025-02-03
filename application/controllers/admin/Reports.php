@@ -76,6 +76,7 @@ class Reports extends AdminController
         $this->load->model('estimates_model');
         $this->load->model('proposals_model');
         $this->load->model('credit_notes_model');
+        $this->load->model('sale_review_meetings_model');
 
         $data['credit_notes_statuses'] = $this->credit_notes_model->get_statuses();
         $data['invoice_statuses']      = $this->invoices_model->get_statuses();
@@ -94,6 +95,12 @@ class Reports extends AdminController
         $data['credit_note_taxes'] = $this->distinct_taxes('credit_note');
 
         $data['title'] = _l('Attendance Report');
+
+        $data['sale_meeting_dates'] = $this->sale_review_meetings_model->get_sale_meeting_dates_for_attendance_report();
+        $data['sale_meeting_attendance_data'] = $this->sale_review_meetings_model->get_sale_meeting_attendance_data_for_report();
+        // print_r($data['sale_meeting_attendance_data']);
+        // exit;
+
         $this->load->view('admin/reports/attendances', $data);
     }
 

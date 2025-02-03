@@ -93,8 +93,7 @@
                     <div class="col-md-12">
                         <p class="bold"><?php echo _l('Description'); ?></p>
                     <div class="form-group">
-                
-
+                                
                             <?php echo render_textarea('description', '', (isset($product) ? $product->description : ''), ['rows' => 6, 'placeholder' => _l('Add Description'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($product) || isset($product) && $product->description == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
                               
                                 

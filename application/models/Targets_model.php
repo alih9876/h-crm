@@ -63,8 +63,9 @@ public function get_all_budgets_by_member($current_year_id = null)
      */
     public function get_targets($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'targets.id,' . db_prefix() . 'targets.sector_id,' . db_prefix() . 'targets.member_id, ' . db_prefix() . 'targets.amount, ' . db_prefix() . 'targets.product_id,'.db_prefix() . 'products.name as product_name,'.db_prefix() . 'product_categories.name as product_segment_name,' . db_prefix() . 'clients.company as customer_name,' . db_prefix() . 'departments.name as sector_name,' .db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
+        $this->db->select('*,' . db_prefix() . 'targets.id,' . db_prefix() . 'targets.sector_id,' . db_prefix() . 'targets.member_id, ' . db_prefix() . 'targets.amount, ' . db_prefix() . 'targets.product_id,'.db_prefix() . 'products.name as product_name,'.db_prefix() . 'quarters.quarter as quarter_name,'.db_prefix() . 'product_categories.name as product_segment_name,' . db_prefix() . 'clients.company as customer_name,' . db_prefix() . 'departments.name as sector_name,' .db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
         $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'targets.product_id', 'left');
+        $this->db->join(db_prefix() . 'quarters', db_prefix() . 'quarters.id=' . db_prefix() . 'targets.quarter_id', 'left');
         $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'targets.product_segment_id', 'left');
         $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'targets.sector_id', 'left');
         $this->db->join(db_prefix() . 'staff', db_prefix() . 'staff.staffid=' . db_prefix() . 'targets.member_id', 'left');
@@ -104,6 +105,7 @@ public function get_all_budgets_by_member($current_year_id = null)
         $data1['sector_id'] = $data['department_id']; 
         $data1['member_id'] = $data['member_id']; 
         $data1['amount'] = $data['amount']; 
+        $data1['quarter_id'] = $data['quarter_id']; 
 
         if($data['customer_id']){
             $data1['customer_id'] = $data['customer_id'];
@@ -130,6 +132,7 @@ public function get_all_budgets_by_member($current_year_id = null)
         $data1['sector_id'] = $data['department_id']; 
         $data1['member_id'] = $data['member_id']; 
         $data1['amount'] = $data['amount']; 
+        $data1['quarter_id'] = $data['quarter_id']; 
 
         if($data['customer_id']){
             $data1['customer_id'] = $data['customer_id'];
