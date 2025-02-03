@@ -112,6 +112,8 @@ class Products_model extends App_Model
         // $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
         // $data1['amount'] = $data['amount']?$data['amount']:null; 
         $data1['description'] = $data['description']; 
+        // $data['description'] = html_purify($data['description'], false);
+        // $data1['description'] = trim($data['description']) ?: null;
       
 
       
@@ -159,8 +161,11 @@ class Products_model extends App_Model
         $data1['sector_id'] = $data['sector_id']; 
         // $data1['quantity'] = $data['quantity']?$data['quantity']:null; 
         // $data1['amount'] = $data['amount']?$data['amount']:null; 
+        
+        // $data1['description'] = trim($data['description']) ?: null;
+        // $data['description'] = html_purify($data['description'], false);
         $data1['description'] = $data['description']; 
-
+   
         $this->db->where('id', $id);
         $this->db->update(db_prefix() . 'products', $data1);
             $update_id = $id;

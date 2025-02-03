@@ -95,7 +95,7 @@ class Products extends AdminController
 
         if ($this->input->post()) {
             $data                = $this->input->post();
-          
+         
             if ($id == '') {    // CREATE CASE
                 if (staff_cant('create', 'products')) {
                     access_denied('Products');
