@@ -43,6 +43,21 @@ public function get_all_budgets_by_product_segment($current_year_id = null)
 }
 
 
+
+public function get_all_budget_by_product_segment_id($current_year_id = null , $product_segment_id = null)
+{
+    $this->db->select(db_prefix() .'targets.product_segment_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'product_categories.name as product_segment_name');
+    $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'targets.product_segment_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->where(db_prefix() . 'targets.product_segment_id', $product_segment_id);
+    $this->db->group_by(db_prefix() .'targets.product_segment_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
+
+
+
 public function get_all_budgets_by_sector($current_year_id = null)
 {
     $this->db->select(db_prefix() .'targets.sector_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'departments.name as sector_name');

@@ -128,7 +128,8 @@
                 enabled: false
             },
             xAxis: {
-                categories: [ <?= $productSegmentNames ?> ],
+                // categories: [ <?= $productSegmentNames ?> ],
+                categories: [ <?= $netProductSegmentsData['productSegmentNames'] ?> ],
                 crosshair: true,
                 accessibility: {
                     description: 'Categories'
@@ -166,11 +167,13 @@
             series: [
                 {
                     name: 'Target',
-                    data: [ <?= $productSegmentsAllBudgets ?> ]
+                    // data: [ <?= $productSegmentsAllBudgets ?> ]
+                    data: [ <?= $netProductSegmentsData['productSegmentsAllBudgets'] ?> ]
                 },
                 {
                     name: 'Achieved',
-                    data: [ <?= $productSegmentsAllAchieved ?>]
+                    // data: [ <?= $productSegmentsAllAchieved ?>]
+                    data: [ <?= $netProductSegmentsData['productSegmentsAllAchieved'] ?>]
                 }
             ]
         } );

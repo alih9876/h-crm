@@ -17,6 +17,7 @@ class Dashboard extends AdminController
         $this->load->model('departments_model');
         $this->load->model('targets_model');
         $this->load->model('projects_model');
+        $this->load->model('product_categories_model');
         $this->load->model('leads_model');
         $this->load->model('todo_model');
         $data['departments'] = $this->departments_model->get();
@@ -155,49 +156,94 @@ class Dashboard extends AdminController
         $data['inquiries']  = $this->leads_model->get('',[],$current_year_id);
       
  //////////////////////////////////////////////////////////////////////////////       
-        $product_segment_budgets_string = null;
-        $product_segment_names_string = null;
-        $product_segment_achieved_string = null;
+        $product_segment_ids_achieved = array();
+        $product_segment_ids_budgets = array();
+        $net_product_segment_ids = array();
+        $net_product_segment_array = array();
 
         $allBudgetByProductSegments  = $this->targets_model->get_all_budgets_by_product_segment($current_year_id);
         if(!empty($allBudgetByProductSegments)){
             foreach ($allBudgetByProductSegments as $key => $value) {
-                $product_segment_names[] = $value['product_segment_name'];
-                $product_segment_budgets[] = (int)$value['total_amount'];
+                $product_segment_ids_budgets[] = $value['product_segment_id'];
             }
-            $quotedArray = array_map(function($item) {
-                return "'$item'";
-            }, $product_segment_names);
-            
-            $product_segment_names_string = implode(',',$quotedArray);
-            $product_segment_budgets_string = implode(',',$product_segment_budgets);
         }
 
-        $allAchievedByProductSegments  = $this->projects_model->get_all_achieved_by_product($current_year_id);
-     
+        $allAchievedByProductSegments  = $this->projects_model->get_all_achieved_by_product_segment($current_year_id);
         if(!empty($allAchievedByProductSegments)){
             foreach ($allAchievedByProductSegments as $key => $value) {
-                $product_segment_achieved[] = (int)$value['total_amount'];
+                $product_segment_ids_achieved[] = $value['product_segment_id'];
             }
-            $product_segment_achieved_string = implode(',',$product_segment_achieved);
         }
-        $data['productSegmentsAllAchieved'] = $product_segment_achieved_string;
-        $data['productSegmentsAllBudgets'] = $product_segment_budgets_string;
-    
-      
+        // $data['productSegmentsAllAchieved'] = $product_segment_achieved_string;
+        // $data['productSegmentsAllBudgets'] = $product_segment_budgets_string;
+        // $data['productSegmentNames'] = $product_segment_names_string;
 
-        $data['productSegmentNames'] = $product_segment_names_string;
+        $net_product_segment_ids = array_merge($product_segment_ids_budgets,$product_segment_ids_achieved);
+        $net_product_segment_ids = array_unique($net_product_segment_ids);
+        if(!empty( $net_product_segment_ids)){
+            foreach ($net_product_segment_ids as $key => $segment_id) {
+                $product_segment_info = $this->product_categories_model->get_categories($segment_id);
+                $product_segment_names_1[] = $product_segment_info->name;
+
+                $productSegmentAllBudget  = $this->targets_model->get_all_budget_by_product_segment_id($current_year_id,$segment_id);
+                if(!empty($productSegmentAllBudget)){
+                    foreach ($productSegmentAllBudget as $key => $value) {
+                        $product_segment_budget = (int)$value['total_amount'];
+                    }
+                }
+                else{
+                    $product_segment_budget = 0;
+                }
+                $product_segment_budgets_1[] = $product_segment_budget;
+
+                $productSegmentAllAchieved  = $this->projects_model->get_all_achieved_by_product_segment_id($current_year_id,$segment_id);
+                if(!empty($productSegmentAllAchieved)){
+                    foreach ($productSegmentAllAchieved as $key => $value) {
+                        $product_segment_achieved = (int)$value['total_amount'];
+                    }
+                }
+                else{
+                    $product_segment_achieved = 0;
+                }
+                $product_segment_achieveds_1[] = $product_segment_achieved;
+               
+            }
+
+            $quotedArray1 = array_map(function($item) {
+                return "'$item'";
+            }, $product_segment_names_1);
+
+            $product_segment_names_1_string = implode(',',$quotedArray1);
+            $product_segment_budgets_1_string = implode(',',$product_segment_budgets_1);
+            $product_segment_achieveds_1_string = implode(',',$product_segment_achieveds_1);
+        }
+        else{
+            $product_segment_names_1_string = '';
+            $product_segment_budgets_1_string = '';
+            $product_segment_achieveds_1_string = '';
+        }
+        $net_product_segment_array = [
+            'productSegmentsAllAchieved' => $product_segment_achieveds_1_string,
+            'productSegmentsAllBudgets' => $product_segment_budgets_1_string,
+            'productSegmentNames' => $product_segment_names_1_string,
+        ];
+        $data['netProductSegmentsData'] = $net_product_segment_array;
+
  //////////////////////////////////////////////////////////////////////////////
-    // $data['productSegmentsAllAchieved'] = '0,0,0,0,40';
-        // print_r($data['productSegmentsAllAchieved']);
-        // exit;
+  
+    
 
 
 
-        //////////////////////////////////////////////////////////////////////////////      
+//////////////////////////////////////////////////////////////////////////////////////      
         $sector_budgets_string = null;
         $sector_names_string = null;
         $sector_achieved_string = null;
+
+        $sector_ids_achieved = array();
+        $sector_ids_budgets = array();
+        $net_sector_ids = array();
+        $net_sector_array = array();
 
         $allBudgetBySectors  = $this->targets_model->get_all_budgets_by_sector($current_year_id);
         if(!empty($allBudgetBySectors)){
