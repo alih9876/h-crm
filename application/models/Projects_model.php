@@ -364,18 +364,28 @@ class Projects_model extends App_Model
 
 
 
-
-
-
     public function get_all_achieved_by_sector($current_year_id = null)
     {
-        $this->db->select('SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->select(db_prefix() .'projects.sector_id,SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
         $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'projects.sector_id', 'left');
         $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
         $this->db->group_by(db_prefix() .'projects.sector_id');
         $query = $this->db->get(db_prefix() . 'projects');
         return $query->result_array(); // Returns the result as an array
     }
+
+
+    public function get_all_achieved_by_sector_id($current_year_id = null ,$sector_id = null) 
+    {
+        $this->db->select(db_prefix() .'projects.sector_id,SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'projects.sector_id', 'left');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
+        $this->db->where(db_prefix() . 'projects.sector_id', $sector_id);
+        $this->db->group_by(db_prefix() .'projects.sector_id');
+        $query = $this->db->get(db_prefix() . 'projects');
+        return $query->result_array(); // Returns the result as an array
+    }
+
 
     
 

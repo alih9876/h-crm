@@ -70,6 +70,18 @@ public function get_all_budgets_by_sector($current_year_id = null)
 
 
 
+public function get_all_budget_by_sector_id($current_year_id = null , $sector_id = null)
+{
+    $this->db->select(db_prefix() .'targets.sector_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'departments.name as sector_name');
+    $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'targets.sector_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->where(db_prefix() . 'targets.sector_id', $sector_id);
+    $this->db->group_by(db_prefix() .'targets.sector_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
+
 
 public function get_all_budgets_by_member($current_year_id = null)
 {

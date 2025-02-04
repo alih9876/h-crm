@@ -248,29 +248,71 @@ class Dashboard extends AdminController
         $allBudgetBySectors  = $this->targets_model->get_all_budgets_by_sector($current_year_id);
         if(!empty($allBudgetBySectors)){
             foreach ($allBudgetBySectors as $key => $value) {
-                $sector_names[] = $value['sector_name'];
-                $sector_budgets[] = (int)$value['total_amount'];
+                $sector_ids_budgets[] = $value['sector_id'];
             }
-            $quotedArray = array_map(function($item) {
-                return "'$item'";
-            }, $sector_names);
-            
-            $sector_names_string = implode(',',$quotedArray);
-            $sector_budgets_string = implode(',',$sector_budgets);
         }
 
         $allAchievedBySectors  = $this->projects_model->get_all_achieved_by_sector($current_year_id);
      
         if(!empty($allAchievedBySectors)){
             foreach ($allAchievedBySectors as $key => $value) {
-                $sector_achieved[] = (int)$value['total_amount'];
+                $sector_ids_achieved[] = $value['sector_id'];
             }
-            $sector_achieved_string = implode(',',$sector_achieved);
         }
       
-        $data['sectorsAllAchieved'] = $sector_achieved_string;
-        $data['sectorsAllBudgets'] = $sector_budgets_string;
-        $data['sectorsNames'] = $sector_names_string;
+        // $data['sectorsAllAchieved'] = $sector_achieved_string;
+        // $data['sectorsAllBudgets'] = $sector_budgets_string;
+        // $data['sectorsNames'] = $sector_names_string;
+
+
+        $net_sector_ids = array_merge($sector_ids_budgets,$sector_ids_achieved);
+        $net_sector_ids = array_unique($net_sector_ids);
+        if(!empty( $net_sector_ids)){
+            foreach ($net_sector_ids as $key => $sector_id) {
+                $sector_info = $this->departments_model->get($sector_id);
+                $sector_names_1[] = $sector_info->name;
+
+                $sectorAllBudget  = $this->targets_model->get_all_budget_by_sector_id($current_year_id,$sector_id);
+                if(!empty($sectorAllBudget)){
+                    foreach ($sectorAllBudget as $key => $value) {
+                        $sector_budget = (int)$value['total_amount'];
+                    }
+                }
+                else{
+                    $sector_budget = 0;
+                }
+                $sector_budgets_1[] = $sector_budget;
+
+                $sectorAllAchieved  = $this->projects_model->get_all_achieved_by_sector_id($current_year_id,$sector_id);
+                if(!empty($sectorAllAchieved)){
+                    foreach ($sectorAllAchieved as $key => $value) {
+                        $sector_achieved = (int)$value['total_amount'];
+                    }
+                }
+                else{
+                    $sector_achieved = 0;
+                }
+                $sector_achieveds_1[] = $sector_achieved;
+            }
+            $quotedArray2 = array_map(function($item) {
+                return "'$item'";
+            }, $sector_names_1);
+
+            $sector_names_1_string = implode(',',$quotedArray2);
+            $sector_budgets_1_string = implode(',',$sector_budgets_1);
+            $sector_achieveds_1_string = implode(',',$sector_achieveds_1);
+        }
+        else{
+            $sector_names_1_string = '';
+            $sector_budgets_1_string = '';
+            $sector_achieveds_1_string = '';
+        }
+        $net_sector_array = [
+            'sectorsAllAchieved' => $sector_achieveds_1_string,
+            'sectorsAllBudgets' => $sector_budgets_1_string,
+            'sectorsNames' => $sector_names_1_string,
+        ];
+        $data['netSectorsData'] = $net_sector_array;
         //////////////////////////////////////////////////////////////////////////////
  
 

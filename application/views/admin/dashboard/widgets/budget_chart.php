@@ -194,7 +194,8 @@
                 enabled: false
             },
             xAxis: {
-                categories: [ <?= $sectorsNames ?> ],
+                // categories: [ <?= $sectorsNames ?> ],
+                categories: [ <?= $netSectorsData['sectorsNames'] ?> ],
                 crosshair: true,
                 accessibility: {
                     description: 'Categories'
@@ -232,11 +233,11 @@
             series: [
                 {
                     name: 'Target',
-                    data: [ <?= $sectorsAllBudgets ?> ]
+                    data: [ <?= $netSectorsData['sectorsAllBudgets'] ?> ]
                 },
                 {
                     name: 'Achieved',
-                    data: [ <?= $sectorsAllAchieved ?>]
+                    data: [ <?= $netSectorsData['sectorsAllAchieved'] ?>]
                 }
             ]
         } );
