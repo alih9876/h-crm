@@ -33,10 +33,10 @@
                                                         <?php echo _l('Quarter'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('From'); ?>
+                                                        <?php echo _l('Starting Month'); ?>
                                                     </th>
                                                     <th>
-                                                        <?php echo _l('To'); ?>
+                                                        <?php echo _l('Ending Month'); ?>
                                                     </th>
                                                 </tr>
                                             </thead>
@@ -71,7 +71,7 @@
                                                     <td>
                                                             <?php
                                      
-                                                                $Object = DateTime::createFromFormat('!m', $quarter['month_from'])->format('M');
+                                                                $Object = DateTime::createFromFormat('!m', $quarter['month_from'])->format('F');
                                                                 echo $Object;
                                                             ?>
                                                         </td>
@@ -81,7 +81,7 @@
                                                         <td>
                                                             <?php
                                      
-                                                                $Object = DateTime::createFromFormat('!m', $quarter['month_to'])->format('M');
+                                                                $Object = DateTime::createFromFormat('!m', $quarter['month_to'])->format('F');
                                                                 echo $Object;
                                                             ?>
                                                         </td>
@@ -120,7 +120,7 @@
 
                                 <div class="form-group">
 
-                                        <label for="month_from"><?php echo _l('From'); ?></label>
+                                        <label for="month_from"><?php echo _l('Starting Month'); ?></label>
                                         <div class="clearfix"></div>
                                             <select name="month_from" id="month_from" class="selectpicker" data-live-search="true" data-width="100%"
                                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
@@ -128,29 +128,7 @@
                                         <?php echo e("Select Month"); ?>
                                         </option>
 
-                                        <option value="<?php echo e(1); ?>">
-                                        <?php echo e("January"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(2); ?>">
-                                        <?php echo e("February"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(3); ?>">
-                                        <?php echo e("March"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(4); ?>">
-                                        <?php echo e("April"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(5); ?>">
-                                        <?php echo e("May"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(6); ?>">
-                                        <?php echo e("June"); ?>
-                                        </option>
+                                     
 
                                         <option value="<?php echo e(7); ?>">
                                         <?php echo e("July"); ?>
@@ -177,6 +155,31 @@
 
                                         <option value="<?php echo e(12); ?>">
                                         <?php echo e("December"); ?>
+                                        </option>
+
+
+                                        <option value="<?php echo e(1); ?>">
+                                        <?php echo e("January"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(2); ?>">
+                                        <?php echo e("February"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(3); ?>">
+                                        <?php echo e("March"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(4); ?>">
+                                        <?php echo e("April"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(5); ?>">
+                                        <?php echo e("May"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(6); ?>">
+                                        <?php echo e("June"); ?>
                                         </option>
 
 
@@ -187,7 +190,7 @@
 
                                  <div class="form-group">
 
-                                        <label for="month_to"><?php echo _l('To'); ?></label>
+                                        <label for="month_to"><?php echo _l('Ending Month'); ?></label>
                                         <div class="clearfix"></div>
                                             <select name="month_to" id="month_to" class="selectpicker" data-live-search="true" data-width="100%"
                                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
@@ -196,29 +199,6 @@
                                         <?php echo e("Select Month"); ?>
                                         </option>
 
-                                        <option value="<?php echo e(1); ?>">
-                                        <?php echo e("January"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(2); ?>">
-                                        <?php echo e("February"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(3); ?>">
-                                        <?php echo e("March"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(4); ?>">
-                                        <?php echo e("April"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(5); ?>">
-                                        <?php echo e("May"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(6); ?>">
-                                        <?php echo e("June"); ?>
-                                        </option>
 
                                         <option value="<?php echo e(7); ?>">
                                         <?php echo e("July"); ?>
@@ -246,6 +226,32 @@
                                         <option value="<?php echo e(12); ?>">
                                         <?php echo e("December"); ?>
                                         </option>
+
+                                        
+                                        <option value="<?php echo e(1); ?>">
+                                        <?php echo e("January"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(2); ?>">
+                                        <?php echo e("February"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(3); ?>">
+                                        <?php echo e("March"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(4); ?>">
+                                        <?php echo e("April"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(5); ?>">
+                                        <?php echo e("May"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(6); ?>">
+                                        <?php echo e("June"); ?>
+                                        </option>
+
 
 
                                             </select>
@@ -307,6 +313,7 @@ $(function() {
 
     appValidateForm($('form'), {
         month_from: 'required',
+        month_to: 'required',
         quarter: 'required',
     });
 

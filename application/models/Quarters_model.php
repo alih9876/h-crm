@@ -17,6 +17,34 @@ class Quarters_model extends App_Model
      * @return mixed
      */
  
+     public function get_quarters_count($id = '', $where = [],$current_year_id = null)
+     {
+         $this->db->select('*,' . db_prefix() . 'quarters.id,' .db_prefix() . 'quarters.month_from,' .db_prefix() . 'quarters.month_to,' .db_prefix() . 'quarters.quarter');
+         
+         $this->db->where($where);
+ 
+         if (is_numeric($id)) {
+             $this->db->where(db_prefix() . 'quarters.id', $id);
+             $quarters = $this->db->get(db_prefix() . 'quarters')->row();
+             return ['total' => ($quarters ? 1 : 0), 'data' => $quarters];
+            //  return $quarters;
+         }
+
+           // Get all records
+         $query = $this->db->get(db_prefix() . 'quarters');
+         $result = $query->result_array();
+    
+
+         return [
+            'total' => $query->num_rows(), // Count of records
+            'data' => $result
+        ];
+
+         // $this->db->where(db_prefix() . 'quarters.fiscal_year_id', $current_year_id);
+        //  return $this->db->get(db_prefix() . 'quarters')->result_array();
+     }
+
+
 
     public function get_quarters($id = '', $where = [],$current_year_id = null)
     {
@@ -34,13 +62,21 @@ class Quarters_model extends App_Model
     }
 
 
+
+    public function get_quarter_info_from_id($quarter_id)
+    {
+        $this->db->select('month_from, month_to');
+        $this->db->where('id', $quarter_id);
+        $quarter = $this->db->get('tblquarters')->row();
+        return $quarter;
+    }
     public function check_unique($data)
     {
        
         $exists = total_rows(db_prefix() . 'quarters', [
             'month_from' => $data['month_from'],
             'month_to' => $data['month_to'],
-            'quarter' => $data['quarter'],
+            // 'quarter' => $data['quarter'],
         ]);
         if ($exists > 0) {
             return true;

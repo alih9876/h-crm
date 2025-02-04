@@ -140,7 +140,7 @@
                                         <?php $selected = (isset($target) ? $target->month : '');
                                          ?>
                                          <option value=""><?php echo _l('----Select Month----'); ?></option>
-                                <option value="<?php echo 7 ?>"
+                                <!-- <option value="<?php echo 7 ?>"
                                 <?php if ($selected == 7) {
                                     echo 'selected';
                                 } ?>
@@ -228,7 +228,7 @@
                                     echo 'selected';
                                 } ?>
                                 ><?php echo 'June' ?>
-                                </option>
+                                </option> -->
                                  
                                 </select>
                             </div>
@@ -260,9 +260,66 @@ var original_project_status = '<?php echo e($project->status); ?>';
 <?php } ?>
 
 $(function() {
+    function handleQuarterChange() {
+        // var quarter_id = $(this).val();
+        var quarter_id = $('select[name="quarter_id"]').val();
+   
+        var month_select = $('select[name="month"]');
+
+         // Reset month dropdown
+         month_select.html('<option value=""><?php echo _l("----Select Month----"); ?></option>');
+        
+        if (!quarter_id) {
+            month_select.selectpicker('refresh');
+            return;
+        }
+
+         // Make AJAX call to get months
+         $.ajax({
+            url: admin_url + 'targets/get_quarter_months', // Adjust the URL according to your routes
+            type: 'POST',
+            data: {quarter_id: quarter_id},
+            dataType: 'json',
+            success: function(response) {
+                response.forEach(function(month) {
+                    month_select.append(
+                        $('<option>', {
+                            value: month.id,
+                            text: month.name
+                        })
+                    );
+                });
+                
+                // If editing and month was previously selected
+                <?php if (isset($target) && $target->month) { ?>
+                month_select.val(<?php echo $target->month; ?>);
+                <?php } ?>
+                
+                month_select.selectpicker('refresh');
+            },
+            error: function() {
+                alert_float('error', 'Error fetching months');
+            }
+            });
+    }
+     // Handle quarter selection change
+     $('select[name="quarter_id"]').on('change', handleQuarterChange);
+
+    // $('select[name="quarter_id"]').on('change', function() {
+
+    // });
+
 
     $(document).ready(function () {
         $('select[name="visit_type"]').trigger('change');
+         // Check if we're in edit mode and have a quarter selected
+         <?php if (isset($target) && isset($target->quarter_id)) { ?>
+        
+            // Small timeout to ensure selectpicker is fully initialized
+            setTimeout(function() {
+                handleQuarterChange();
+            }, 100);
+        <?php } ?>
     });
     $contacts_select = $('#notify_contacts'),
         $contacts_wrapper = $('#notify_contacts_wrapper'),

@@ -69,7 +69,7 @@ class Quarters extends AdminController
                 // }
                 $check = $this->quarters_model->check_unique($data);
                 if($check){
-                    set_alert('warning', _l('Quarter with given months and year already exists'));
+                    set_alert('warning', _l('Quarter with given starting and ending month already exists'));
                     redirect(admin_url('quarters'));
                 }
                 $from_month_name = DateTime::createFromFormat('!m', $data['month_from'])->format('M');
@@ -91,8 +91,7 @@ class Quarters extends AdminController
                     set_alert('success', _l('added_successfully', _l('Quarter')));
                     redirect(admin_url('quarters'));
                 }
-                print_r($data);
-                exit;
+             
             } 
             else {      // EDIT CASE
               
@@ -110,7 +109,7 @@ class Quarters extends AdminController
              
                 $check = $this->quarters_model->check_unique_with_edit($data,$id);
                 if($check){
-                    set_alert('warning', _l('Quarter with given months and year already exists'));
+                    set_alert('warning', _l('Quarter with given starting and ending month already exists'));
                     // redirect(admin_url('quarters'));
                     redirect(admin_url('quarters/quarter/'.$id));
                 }
@@ -121,12 +120,12 @@ class Quarters extends AdminController
                 else{
                     $to_month_name = null; 
                 }
-                if($to_month_name != null){
-                    $data['quarter_name'] = "( ".$from_month_name.'-'.$to_month_name.' '. $data['year']." )";
-                }
-                else{
-                    $data['quarter_name'] = "( ".$from_month_name.' '. $data['year']." )";
-                }
+                // if($to_month_name != null){
+                //     $data['quarter'] = "( ".$from_month_name.'-'.$to_month_name.' '. $data['year']." )";
+                // }
+                // else{
+                //     $data['quarter'] = "( ".$from_month_name.' '. $data['year']." )";
+                // }
 
              
                 $success = $this->quarters_model->update_quarter($data, $id);

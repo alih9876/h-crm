@@ -22,7 +22,7 @@
                    
                         <div>
                                 <div class="col-md-12">
-                                <label for="month_from"><?php echo _l('From'); ?></label>
+                                <label for="month_from"><?php echo _l('Starting Month'); ?></label>
                                         <div class="clearfix"></div>
                                     <select name="month_from" id="month_from" class="selectpicker" data-live-search="true" data-width="100%"
                                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
@@ -30,48 +30,7 @@
                                         <?php echo e("Select Month"); ?>
                                         </option>
 
-                                        <option value="<?php echo e(1); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_from == 1)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("January"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(2); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_from == 2)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("February"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(3); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_from == 3)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("March"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(4); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_from == 4)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("April"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(5); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_from == 5)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("May"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(6); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_from == 6)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("June"); ?>
-                                        </option>
-
+                                    
                                         <option value="<?php echo e(7); ?>"
                                         <?php if ((isset($quarter) && $quarter->month_from == 7)) {
                                         echo 'selected';
@@ -118,6 +77,49 @@
                                         </option>
 
 
+
+
+                                        <option value="<?php echo e(1); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_from == 1)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("July"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(2); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_from == 2)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("February"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(3); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_from == 3)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("March"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(4); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_from == 4)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("April"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(5); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_from == 5)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("May"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(6); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_from == 6)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("June"); ?>
+                                        </option>
                                 </select>
                                 </div>
 
@@ -128,54 +130,14 @@
                         <div>
                                 <div class="col-md-12">
                                 <br>
-                                <label for="month_to"><?php echo _l('To'); ?></label>
+                                <label for="month_to"><?php echo _l('Ending Month'); ?></label>
                                 <select name="month_to" id="month_to" class="selectpicker" data-live-search="true" data-width="100%"
                                                         data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
                                         <option value="">
                                         <?php echo e("Select Month"); ?>
                                         </option>
 
-                                        <option value="<?php echo e(1); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_to == 1)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("January"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(2); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_to == 2)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("February"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(3); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_to == 3)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("March"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(4); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_to == 4)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("April"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(5); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_to == 5)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("May"); ?>
-                                        </option>
-
-                                        <option value="<?php echo e(6); ?>"
-                                        <?php if ((isset($quarter) && $quarter->month_to == 6)) {
-                                        echo 'selected';
-                                        } ?>>
-                                        <?php echo e("June"); ?>
-                                        </option>
+                                  
 
                                         <option value="<?php echo e(7); ?>"
                                         <?php if ((isset($quarter) && $quarter->month_to == 7)) {
@@ -223,6 +185,49 @@
                                         </option>
 
 
+
+                                        <option value="<?php echo e(1); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_to == 1)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("January"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(2); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_to == 2)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("February"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(3); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_to == 3)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("March"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(4); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_to == 4)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("April"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(5); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_to == 5)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("May"); ?>
+                                        </option>
+
+                                        <option value="<?php echo e(6); ?>"
+                                        <?php if ((isset($quarter) && $quarter->month_to == 6)) {
+                                        echo 'selected';
+                                        } ?>>
+                                        <?php echo e("June"); ?>
+                                        </option>
+                                        
                                 </select>
                                 </div>
 
@@ -311,11 +316,12 @@ $(function() {
 
   
 
-
     appValidateForm($('form'), {
         month_from: 'required',
+        month_to: 'required',
         quarter: 'required',
     });
+
 
 
 
