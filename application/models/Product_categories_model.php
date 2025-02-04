@@ -20,7 +20,8 @@ class Product_categories_model extends App_Model
 
     public function get_categories($id = '', $where = [])
     {
-        $this->db->select('*,' . db_prefix() . 'product_categories.name');
+        $this->db->select('*,' . db_prefix() . 'product_categories.name,' . db_prefix() . 'departments.name as sector_name');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'product_categories.sector_id', 'left');
         $this->db->where($where);
 
         if (is_numeric($id)) {
@@ -48,24 +49,70 @@ class Product_categories_model extends App_Model
 
 
 
-    public function is_exists($category_name)
+    // public function is_exists($category_name)
+    // {
+       
+    //     $member = total_rows(db_prefix() . 'product_categories', [
+    //         'name' => $category_name,
+    //     ]);
+    //     if ($member > 0) {
+    //         return true;
+    //     }
+
+    //     return false;
+    // }
+
+
+    public function is_exists_with_id($product_segment_id)
     {
        
         $member = total_rows(db_prefix() . 'product_categories', [
-            'name' => $category_name,
+            'id' => $product_segment_id,
         ]);
         if ($member > 0) {
             return true;
         }
-
         return false;
     }
+
+
+
+
+
+    public function is_exists($segment_code)
+    {
+       
+        $member = total_rows(db_prefix() . 'product_categories', [
+            'code' => $segment_code,
+        ]);
+        if ($member > 0) {
+            return true;
+        }
+        return false;
+    }
+
+
+
+    public function is_exists_with_edit($segment_code,$id)
+    {
+       
+        $this->db->where('code', $segment_code);
+        $this->db->where('id !=', $id); // Ensures the ID is not equal to the specified value
+        $query = $this->db->get(db_prefix() . 'product_categories');
+        
+        return $query->num_rows() > 0;
+    }
+
+
 
 
 
     public function add_category($data)
     {
         $data1['name'] = $data['name']; 
+        $data1['code'] = $data['code']; 
+        $data1['sector_id'] = $data['sector_id']; 
+        $data1['description'] = $data['description']; 
       
         $this->db->insert(db_prefix() . 'product_categories', $data1);
         $insert_id = $this->db->insert_id();
@@ -79,9 +126,29 @@ class Product_categories_model extends App_Model
     }
 
 
+    public function get_segments_from_sector_id($sector_id)
+    {
+       
+        $this->db->select('*,' . db_prefix() . 'product_categories.name,' . db_prefix() . 'departments.name as sector_name');
+        $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'product_categories.sector_id', 'left');
+
+        $this->db->where(db_prefix() . 'product_categories.sector_id', $sector_id);
+        $product_categories = $this->db->get(db_prefix() . 'product_categories')->result_array();
+        return $product_categories;
+
+     
+
+        // return $this->db->get(db_prefix() . 'product_categories')->result_array();
+
+
+    }
+
     public function update_category($data, $id)
     {
         $data1['name'] = $data['name']; 
+        $data1['code'] = $data['code']; 
+        $data1['sector_id'] = $data['sector_id']; 
+        $data1['description'] = $data['description']; 
         $this->db->where('id', $id);
         $this->db->update(db_prefix() . 'product_categories', $data1);
             $update_id = $id;

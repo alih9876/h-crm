@@ -38,7 +38,12 @@
                                                     <th>
                                                         <?php echo _l('Name'); ?>
                                                     </th>
-
+                                                    <th>
+                                                        <?php echo _l('Code'); ?>
+                                                    </th>
+                                                    <th>
+                                                        <?php echo _l('Sector'); ?>
+                                                    </th>
                                                 </tr>
                                             </thead>
                                             <tbody>
@@ -54,7 +59,11 @@
                                                             </span>
                                                      
                                                             <div class="row-options">
-                                                             
+                                                                <?php if (staff_can('view',  'product_categories')) { ?>
+                                                                <a href="<?php echo admin_url(); ?>ProductCategories/view/<?php echo e($category['id']); ?>" class="view-item-group">
+                                                                    <?php echo _l('view'); ?>
+                                                                </a>
+                                                                <?php } ?>
                                                                 <?php if (staff_can('edit',  'product_categories')) { ?>
                                                                 | 
                                                                 <a href="<?php echo admin_url(); ?>ProductCategories/productcategory/<?php echo e($category['id']); ?>" class="edit-item-group">
@@ -71,6 +80,20 @@
                                                     </td>
                                                      
                                                         
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($category['code']); ?>
+                                                    </span>
+                                                    </td>
+
+                                                    <td>
+                                                    <span>
+                                                    <?php echo e($category['sector_name']); ?>
+                                                    </span>
+                                                    </td>
+
+
                                                    </tr>
                                               <?php   
                                               }?>
@@ -101,9 +124,47 @@
                                 </div>
                                 <?php echo form_open($this->uri->uri_string().'/productcategory', ['id' => 'product_category_form']); ?>
                                 <div class="modal-body">
+                                <div class="form-group">
+                                        <label for="sector_id" class="control-label"><?php echo _l('Sector'); ?></label>
+                                        <select name="sector_id" data-live-search="true" id="sector_id" class="form-control selectpicker" >
+                                        <?php $selected = (isset($product_category) ? $product_category->sector_id : '');
+                                         ?>
+
+                                        <option value=""><?php echo "Select Sector"; ?></option>
+                                        <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+
+                                        </select>
+                                       
+                                </div>
+
                                     <div class="form-group">
                                         <?php echo render_input('name', 'Name', isset($product_category) ? $product_category->name : '', 'text', ['required' => 'required']); ?>
                                     </div>
+
+                                    
+                                <div class="form-group">
+                                                    <?php echo render_input('code', 'Code', isset($product_category) ? $product_category->code : '', 'number'); ?>
+                                          
+
+                                </div>
+
+
+                                <div class="form-group">
+                                    <p class="bold"><?php echo _l('Description'); ?></p>
+                                <?php
+                                        // onclick and onfocus used for convert ticket to task too
+                                    echo render_textarea('description', '', (isset($product_category) ? $product_category->description : ''), ['rows' => 6, 'placeholder' => _l('Add Description'), 'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($product_category) || isset($product_category) && $product_category->description == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')], [], 'no-mbot', 'tinymce-task'); ?>
+                                              
+                                </div>
+
+
                                     <!-- Add any additional fields here -->
                                 </div>
                                 <div class="modal-footer">
@@ -144,6 +205,8 @@ $(function() {
 
     appValidateForm($('form'), {
         name: 'required',
+        code: 'required',
+        sector_id: 'required',
     });
 
     

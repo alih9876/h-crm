@@ -211,6 +211,42 @@ class Targets extends AdminController
 
 
 
+    public function get_sector_segments() {
+        // Check if it's an AJAX request
+        if (!$this->input->is_ajax_request()) {
+            show_404();
+        }
+    
+        $sector_id = $this->input->post('sector_id');
+      
+        $segmentsData = $this->product_categories_model->get_segments_from_sector_id($sector_id);
+        // Get quarter details from database
+      
+     
+        if (empty($segmentsData)) {
+            echo json_encode([]);
+            return;
+        }
+        
+        // Generate months array
+        $segments = [];
+      
+        foreach ($segmentsData as $key => $segment) {
+         
+            if($segment['code']){
+                $segmentName = $segment['name'].' ('.$segment['code'].')';
+            }
+            else{
+                $segmentName = $segment['name'];
+            }
+            $segments[] = ['id' => $segment['id'], 'name' => $segmentName];
+        }
+    
+    
+        echo json_encode($segments);
+    }
+
+    
  
 
     // public function view($id)

@@ -300,11 +300,22 @@ class Projects_model extends App_Model
     {
         $this->db->select(db_prefix() . 'products.name as product_name');
         $this->db->where(db_prefix() . 'products.id', $product_id);
-            $sector = $this->db->get(db_prefix() . 'products')->row();
-            return $sector;
+            $product = $this->db->get(db_prefix() . 'products')->row();
+            return $product;
         return $this->db->get(db_prefix() . 'products')->result_array();
     }
 
+
+
+
+    public function getProductSegment($product_segment_id)
+    {
+        $this->db->select(db_prefix() . 'product_categories.name as product_segment_name,' . db_prefix() . 'product_categories.code as product_segment_code');
+        $this->db->where(db_prefix() . 'product_categories.id', $product_segment_id);
+            $segment = $this->db->get(db_prefix() . 'product_categories')->row();
+            return $segment;
+        return $this->db->get(db_prefix() . 'product_categories')->result_array();
+    }
 
 
     public function get_all_achieved($current_year_id = null)
@@ -326,6 +337,19 @@ class Projects_model extends App_Model
         $query = $this->db->get(db_prefix() . 'projects');
         return $query->result_array(); // Returns the result as an array
     }
+
+
+
+    public function get_all_achieved_by_product_segment($current_year_id = null)
+    {
+        $this->db->select('SUM(' . db_prefix() . 'projects.project_cost) as total_amount');
+        $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'projects.product_segment_id', 'left');
+        $this->db->where(db_prefix() . 'projects.fiscal_year_id', $current_year_id);
+        $this->db->group_by(db_prefix() .'projects.product_segment_id');
+        $query = $this->db->get(db_prefix() . 'projects');
+        return $query->result_array(); // Returns the result as an array
+    }
+
 
 
 

@@ -155,39 +155,42 @@ class Dashboard extends AdminController
         $data['inquiries']  = $this->leads_model->get('',[],$current_year_id);
       
  //////////////////////////////////////////////////////////////////////////////       
-        $product_budgets_string = null;
-        $product_names_string = null;
-        $product_achieved_string = null;
+        $product_segment_budgets_string = null;
+        $product_segment_names_string = null;
+        $product_segment_achieved_string = null;
 
-        $allBudgetByProducts  = $this->targets_model->get_all_budgets_by_product($current_year_id);
-        if(!empty($allBudgetByProducts)){
-            foreach ($allBudgetByProducts as $key => $value) {
-                $product_names[] = $value['product_name'];
-                $product_budgets[] = (int)$value['total_amount'];
+        $allBudgetByProductSegments  = $this->targets_model->get_all_budgets_by_product_segment($current_year_id);
+        if(!empty($allBudgetByProductSegments)){
+            foreach ($allBudgetByProductSegments as $key => $value) {
+                $product_segment_names[] = $value['product_segment_name'];
+                $product_segment_budgets[] = (int)$value['total_amount'];
             }
             $quotedArray = array_map(function($item) {
                 return "'$item'";
-            }, $product_names);
+            }, $product_segment_names);
             
-            $product_names_string = implode(',',$quotedArray);
-            $product_budgets_string = implode(',',$product_budgets);
+            $product_segment_names_string = implode(',',$quotedArray);
+            $product_segment_budgets_string = implode(',',$product_segment_budgets);
         }
 
-        $allAchievedByProducts  = $this->projects_model->get_all_achieved_by_product($current_year_id);
+        $allAchievedByProductSegments  = $this->projects_model->get_all_achieved_by_product($current_year_id);
      
-        if(!empty($allAchievedByProducts)){
-            foreach ($allAchievedByProducts as $key => $value) {
-                $product_achieved[] = (int)$value['total_amount'];
+        if(!empty($allAchievedByProductSegments)){
+            foreach ($allAchievedByProductSegments as $key => $value) {
+                $product_segment_achieved[] = (int)$value['total_amount'];
             }
-            $product_achieved_string = implode(',',$product_achieved);
+            $product_segment_achieved_string = implode(',',$product_segment_achieved);
         }
-        $data['productsAllAchieved'] = $product_achieved_string;
-        $data['productsAllBudgets'] = $product_budgets_string;
+        $data['productSegmentsAllAchieved'] = $product_segment_achieved_string;
+        $data['productSegmentsAllBudgets'] = $product_segment_budgets_string;
     
-        $data['productsNames'] = $product_names_string;
- //////////////////////////////////////////////////////////////////////////////
- 
+      
 
+        $data['productSegmentNames'] = $product_segment_names_string;
+ //////////////////////////////////////////////////////////////////////////////
+    // $data['productSegmentsAllAchieved'] = '0,0,0,0,40';
+        // print_r($data['productSegmentsAllAchieved']);
+        // exit;
 
 
 
@@ -285,8 +288,7 @@ class Dashboard extends AdminController
         $data['membersNames'] = $members_names_string;
      
         $data['membersImages'] = $memberImages;
-        // print_r($data['membersImages']);
-        // exit;
+      
     
         //////////////////////////////////////////////////////////////////////////////
         $data = hooks()->apply_filters('before_dashboard_render', $data);

@@ -7,9 +7,9 @@
                 </a>
             </li>
             <li role="presentation">
-                <a href="#product_wise_budget" onclick="init_table_staff_projects(true);"
-                    aria-controls="product_wise_budget" role="tab" data-toggle="tab">
-                    <i class="fa fa-box-open menu-icon"></i> <?php echo _l('Product'); ?>
+                <a href="#segment_wise_budget" onclick="init_table_staff_projects(true);"
+                    aria-controls="segment_wise_budget" role="tab" data-toggle="tab">
+                    <i class="fa fa-box-open menu-icon"></i> <?php echo _l('Segment'); ?>
                 </a>
             </li>
             <li role="presentation">
@@ -32,9 +32,9 @@
                 <div id="container_all_budget"></div>
             </figure>
         </div>
-        <div role="tabpanel" class="tab-pane" id="product_wise_budget">
+        <div role="tabpanel" class="tab-pane" id="segment_wise_budget">
             <figure class="highcharts-figure">
-                <div id="container_product_wise_budget"></div>
+                <div id="container_segment_wise_budget"></div>
             </figure>
         </div>
         <div role="tabpanel" class="tab-pane" id="sector_wise_budget">
@@ -114,12 +114,12 @@
     </script>
 
     <script>
-        Highcharts.chart( 'container_product_wise_budget', {
+        Highcharts.chart( 'container_segment_wise_budget', {
             chart: {
                 type: 'bar'
             },
             title: {
-                text: 'Product wise Budget'
+                text: 'Segment wise Budget'
             },
             subtitle: {
                 text: ''
@@ -128,7 +128,7 @@
                 enabled: false
             },
             xAxis: {
-                categories: [ <?= $productsNames ?> ],
+                categories: [ <?= $productSegmentNames ?> ],
                 crosshair: true,
                 accessibility: {
                     description: 'Categories'
@@ -166,11 +166,11 @@
             series: [
                 {
                     name: 'Target',
-                    data: [ <?= $productsAllBudgets ?> ]
+                    data: [ <?= $productSegmentsAllBudgets ?> ]
                 },
                 {
                     name: 'Achieved',
-                    data: [ <?= $productsAllAchieved ?>]
+                    data: [ <?= $productSegmentsAllAchieved ?>]
                 }
             ]
         } );

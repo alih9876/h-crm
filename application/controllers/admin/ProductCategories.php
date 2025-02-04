@@ -15,6 +15,7 @@ class ProductCategories extends AdminController
     {
         parent::__construct();
         $this->load->model('product_categories_model');
+        $this->load->model('departments_model');
         $this->load->helper('date');
     }
 
@@ -50,6 +51,10 @@ class ProductCategories extends AdminController
         $data['isKanBan'] = $this->session->has_userdata('leads_kanban_view') &&
             $this->session->userdata('leads_kanban_view') == 'true';
         
+            $departments                = $this->departments_model->get();
+            $data['departments'] = $departments;
+
+
         $this->load->view('admin/product_categories/manage_categories', $data);
     }
 
@@ -83,7 +88,13 @@ class ProductCategories extends AdminController
                 //     set_alert('warning', _l('Category With Given Name Already Exists'));
                 //     redirect(admin_url('ProductCategories'));
                 // }
-            
+                $segment_code = $data['code'];
+                $isExists = $this->product_categories_model->is_exists($segment_code);
+                if($isExists){
+                    set_alert('warning', _l('Product Segment With Given Code Already Exists'));
+                    redirect(admin_url('ProductCategories'));
+                }
+
                 $id = $this->product_categories_model->add_category($data);
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Product Segment')));
@@ -96,6 +107,14 @@ class ProductCategories extends AdminController
                     access_denied('ProductCategories');
                 }
             
+                $segment_code = $data['code'];
+                $isExists = $this->product_categories_model->is_exists_with_edit($segment_code,$id);
+             
+                if($isExists){
+                    set_alert('warning', _l('Product Segment With Given Code Already Exists'));
+                    redirect(admin_url('ProductCategories'));
+                }
+
                 $success = $this->product_categories_model->update_category($data, $id);
              
                 if ($success) {
@@ -123,11 +142,43 @@ class ProductCategories extends AdminController
         $data['settings'] = $this->projects_model->get_settings();
         $data['staff']    = $this->staff_model->get('', ['active' => 1]);
 
+        $departments                = $this->departments_model->get();
+        $data['departments'] = $departments;
+
         $data['title'] = $title;
         $this->load->view('admin/product_categories/product_category', $data);
     }
 
  
+
+
+    public function view($id)
+    {
+      
+        if (staff_can('view', 'product_categories') || $this->product_categories_model->is_exists_with_id($id)) {
+          
+
+            close_setup_menu();
+            $product_segment = $this->product_categories_model->get_categories($id);
+         
+
+            if (!$product_segment) {
+                blank_page(_l('Product Segment Not Found'));
+            }
+
+            $data['product_segment']  = $product_segment;
+            // $data['currency'] = $this->projects_model->get_currency($id);
+            // $data['staff']   = $this->staff_model->get('', ['active' => 1]);
+        
+
+            $data['title']          = _l('Product Segment Code.').$data['product_segment']->code;
+        
+            $this->load->view('admin/product_categories/view', $data);
+        } else {
+            access_denied('ProductCategories');
+        }
+    }
+
 
     public function delete_category($product_category_id)
     {
