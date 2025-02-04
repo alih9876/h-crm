@@ -162,6 +162,55 @@ class Targets extends AdminController
 
 
 
+
+    public function get_quarter_months() {
+        // Check if it's an AJAX request
+        if (!$this->input->is_ajax_request()) {
+            show_404();
+        }
+    
+        $quarter_id = $this->input->post('quarter_id');
+      
+        $quarter = $this->quarters_model->get_quarter_info_from_id($quarter_id);
+        // Get quarter details from database
+      
+        
+        if (!$quarter) {
+            echo json_encode([]);
+            return;
+        }
+        
+        // Generate months array
+        $months = [];
+        $month_names = [
+            1 => 'January', 2 => 'February', 3 => 'March', 
+            4 => 'April', 5 => 'May', 6 => 'June',
+            7 => 'July', 8 => 'August', 9 => 'September',
+            10 => 'October', 11 => 'November', 12 => 'December'
+        ];
+        
+       
+      
+        // Handle case where month_from is greater than month_to (crosses year boundary)
+        if ($quarter->month_from > $quarter->month_to) {
+            for ($i = $quarter->month_from; $i <= 12; $i++) {
+                $months[] = ['id' => $i, 'name' => $month_names[$i]];
+            }
+            for ($i = 1; $i <= $quarter->month_to; $i++) {
+                $months[] = ['id' => $i, 'name' => $month_names[$i]];
+            }
+        } else {
+            for ($i = $quarter->month_from; $i <= $quarter->month_to; $i++) {
+                $months[] = ['id' => $i, 'name' => $month_names[$i]];
+            }
+        }
+        
+    
+        echo json_encode($months);
+    }
+
+
+
  
 
     // public function view($id)

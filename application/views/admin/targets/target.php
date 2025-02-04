@@ -123,13 +123,116 @@
 
 
                         <div class="row">
-                            <div class="col-md-12">
+                            <div class="col-md-6">
                                 <?php
                                  $selected = (isset($target) ? $target->customer_id : '');
                                 // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
                                 echo render_select('customer_id', $customers, ['userid', ['company']], 'Customer', $selected, ['data-actions-box' => true], [], '', '', true);
                                 ?>
                             </div>
+
+                            <div class="col-md-6">
+                                <label for="month"
+                                    ><?php echo _l('Month'); ?></label>
+                                    <select id="month" name="month" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($target) ? $target->month : '');
+                                         ?>
+                                         <option value=""><?php echo _l('----Select Month----'); ?></option>
+                                <!-- <option value="<?php echo 7 ?>"
+                                <?php if ($selected == 7) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'July' ?>
+                                </option>
+
+                                <option value="<?php echo 8 ?>"
+                                <?php if ($selected == 8) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'August' ?>
+                                </option>
+
+                                <option value="<?php echo 9 ?>"
+                                <?php if ($selected == 9) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'September' ?>
+                                </option>
+
+                                <option value="<?php echo 10 ?>"
+                                <?php if ($selected == 10) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'October' ?>
+                                </option>
+
+                                <option value="<?php echo 11 ?>"
+                                <?php if ($selected == 11) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'November' ?>
+                                </option>
+
+                                <option value="<?php echo 12 ?>"
+                                <?php if ($selected == 12) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'December' ?>
+                                </option>
+
+
+                                <option value="<?php echo 1 ?>"
+                                <?php if ($selected == 1) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'January' ?>
+                                </option>
+
+
+                                <option value="<?php echo 2 ?>"
+                                <?php if ($selected == 2) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'Febuary' ?>
+                                </option>
+
+
+                                <option value="<?php echo 3 ?>"
+                                <?php if ($selected == 3) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'March' ?>
+                                </option>
+
+
+
+                                <option value="<?php echo 4 ?>"
+                                <?php if ($selected == 4) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'April' ?>
+                                </option>
+
+                                <option value="<?php echo 5 ?>"
+                                <?php if ($selected == 5) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'May' ?>
+                                </option>
+
+
+                                <option value="<?php echo 6 ?>"
+                                <?php if ($selected == 6) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo 'June' ?>
+                                </option> -->
+                                 
+                                </select>
+                            </div>
+
                         </div>
                     
                     
@@ -157,9 +260,66 @@ var original_project_status = '<?php echo e($project->status); ?>';
 <?php } ?>
 
 $(function() {
+    function handleQuarterChange() {
+        // var quarter_id = $(this).val();
+        var quarter_id = $('select[name="quarter_id"]').val();
+   
+        var month_select = $('select[name="month"]');
+
+         // Reset month dropdown
+         month_select.html('<option value=""><?php echo _l("----Select Month----"); ?></option>');
+        
+        if (!quarter_id) {
+            month_select.selectpicker('refresh');
+            return;
+        }
+
+         // Make AJAX call to get months
+         $.ajax({
+            url: admin_url + 'targets/get_quarter_months', // Adjust the URL according to your routes
+            type: 'POST',
+            data: {quarter_id: quarter_id},
+            dataType: 'json',
+            success: function(response) {
+                response.forEach(function(month) {
+                    month_select.append(
+                        $('<option>', {
+                            value: month.id,
+                            text: month.name
+                        })
+                    );
+                });
+                
+                // If editing and month was previously selected
+                <?php if (isset($target) && $target->month) { ?>
+                month_select.val(<?php echo $target->month; ?>);
+                <?php } ?>
+                
+                month_select.selectpicker('refresh');
+            },
+            error: function() {
+                alert_float('error', 'Error fetching months');
+            }
+            });
+    }
+     // Handle quarter selection change
+     $('select[name="quarter_id"]').on('change', handleQuarterChange);
+
+    // $('select[name="quarter_id"]').on('change', function() {
+
+    // });
+
 
     $(document).ready(function () {
         $('select[name="visit_type"]').trigger('change');
+         // Check if we're in edit mode and have a quarter selected
+         <?php if (isset($target) && isset($target->quarter_id)) { ?>
+        
+            // Small timeout to ensure selectpicker is fully initialized
+            setTimeout(function() {
+                handleQuarterChange();
+            }, 100);
+        <?php } ?>
     });
     $contacts_select = $('#notify_contacts'),
         $contacts_wrapper = $('#notify_contacts_wrapper'),
