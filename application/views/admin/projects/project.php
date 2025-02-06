@@ -47,11 +47,6 @@
                                 <?php $value = (isset($project) ? $project->name : ''); ?>
                                 <?php echo render_input('name', 'project_name', $value); ?>
 
-                                <?php
-                                 $selected = (isset($project) ? $project->product_id : '');
-                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
-                                ?>
-
                                 <label for="sector_id"
                                     ><?php echo _l('Sector'); ?></label>
                                     <select id="sector_id" name="sector_id" data-live-search="true" data-width="100%"
@@ -69,6 +64,33 @@
                                 ><?php echo $dept['name'] ?></option>
                                     <?php  }  ?>
                                 </select>
+
+                            <div class="form-group">
+                                <br>
+                                <label for="product_segment_id"
+                                    ><?php echo _l('Product Segment'); ?></label>
+                                    <select id="product_segment_id" name="product_segment_id" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($project) ? $project->product_segment_id : '');
+                                         ?>
+                                         <option value=""><?php echo _l('----Select Segment----'); ?></option>
+                                    </select>
+                            </div>
+
+                     
+                    
+
+                                <!-- <?php
+                                 $selected = (isset($project) ? $project->product_id : '');
+                                echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?> -->
+                                  <!-- <?php
+                                 $selected = (isset($project) ? $project->product_segment_id : '');
+                                echo render_select('product_segment_id', $product_segments, ['id', ['name']], 'Product Segment', $selected, ['data-actions-box' => true], [], '', '', true);
+                                ?> -->
+
+                              
 
                                 <div class="form-group select-placeholder">
                                 <br>
@@ -480,6 +502,62 @@ var original_project_status = '<?php echo e($project->status); ?>';
 <?php } ?>
 
 $(function() {
+    function handleSectorChange() {
+      
+        var sector_id = $('select[name="sector_id"]').val();
+   
+        var segment_select = $('select[name="product_segment_id"]');
+
+         // Reset month dropdown
+         segment_select.html('<option value=""><?php echo _l("----Select Segment----"); ?></option>');
+        
+        if (!sector_id) {
+            segment_select.selectpicker('refresh');
+            return;
+        }
+
+         // Make AJAX call to get months
+         $.ajax({
+            url: admin_url + 'projects/get_sector_segments', // Adjust the URL according to your routes
+            type: 'POST',
+            data: {sector_id: sector_id},
+            dataType: 'json',
+            success: function(response) {
+                response.forEach(function(segment) {
+                    segment_select.append(
+                        $('<option>', {
+                            value: segment.id,
+                            text: segment.name
+                        })
+                    );
+                });
+                
+                // If editing and month was previously selected
+                <?php if (isset($project) && $project->product_segment_id) { ?>
+                segment_select.val(<?php echo $project->product_segment_id; ?>);
+                <?php } ?>
+                
+                segment_select.selectpicker('refresh');
+            },
+            error: function() {
+                alert_float('error', 'Error fetching segments');
+            }
+            });
+    }
+
+
+    $('select[name="sector_id"]').on('change', handleSectorChange);
+
+
+    $(document).ready(function () {
+        <?php if (isset($project) && isset($project->sector_id)) { ?>
+        
+        // Small timeout to ensure selectpicker is fully initialized
+        setTimeout(function() {
+            handleSectorChange();
+        }, 100);
+        <?php } ?>
+    });
 
     $contacts_select = $('#notify_contacts'),
         $contacts_wrapper = $('#notify_contacts_wrapper'),
@@ -542,7 +620,8 @@ $(function() {
     appValidateForm($('form'), {
         name: 'required',
         clientid: 'required',
-        product_id: 'required',
+        // product_id: 'required',
+        product_segment_id: 'required',
         sector_id: 'required',
         start_date: 'required',
         billing_type: 'required',

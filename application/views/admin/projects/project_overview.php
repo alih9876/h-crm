@@ -91,12 +91,20 @@
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($project->id); ?></dd>
                             </div>
 
-                            <div class="sm:tw-col-span-1 project-overview-id">
+                            <!-- <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
                                     <?php echo _l('Product'); ?>
                                 </dt>
                                 <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($product_name); ?></dd>
+                            </div> -->
+
+                            <div class="sm:tw-col-span-1 project-overview-id">
+                                <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">
+                                    <?php echo _l('Product Segment'); ?>
+                                </dt>
+                                <dd class="tw-mt-1 tw-text-sm tw-text-neutral-900"><?php echo e($product_segment_name); ?></dd>
                             </div>
+
 
                             <div class="sm:tw-col-span-1 project-overview-id">
                                 <dt class="tw-text-sm tw-font-medium tw-text-neutral-500">

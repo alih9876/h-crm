@@ -23,7 +23,8 @@ return App_table::find('projects')
             '(SELECT GROUP_CONCAT(CONCAT(firstname, \' \', lastname) SEPARATOR ",") FROM ' . db_prefix() . 'project_members JOIN ' . db_prefix() . 'staff on ' . db_prefix() . 'staff.staffid = ' . db_prefix() . 'project_members.staff_id WHERE project_id=' . db_prefix() . 'projects.id ORDER BY staff_id) as members',
             'status',
             db_prefix() . 'departments.name as sector_name',
-            db_prefix() . 'products.name as product_name',
+            db_prefix() . 'product_categories.name as product_segment_name',
+            db_prefix() . 'product_categories.code as product_segment_code',
         ];
 
 
@@ -31,7 +32,8 @@ return App_table::find('projects')
         $sTable       = db_prefix() . 'projects';
 
         $join = [
-            'LEFT JOIN ' . db_prefix() . 'products ON ' . db_prefix() . 'products.id = ' . db_prefix() . 'projects.product_id',
+            // 'LEFT JOIN ' . db_prefix() . 'products ON ' . db_prefix() . 'products.id = ' . db_prefix() . 'projects.product_id',
+            'LEFT JOIN ' . db_prefix() . 'product_categories ON ' . db_prefix() . 'product_categories.id = ' . db_prefix() . 'projects.product_segment_id',
             'LEFT JOIN ' . db_prefix() . 'departments ON ' . db_prefix() . 'departments.departmentid = ' . db_prefix() . 'projects.sector_id',
             'LEFT JOIN ' . db_prefix() . 'clients ON ' . db_prefix() . 'clients.userid = ' . db_prefix() . 'projects.clientid',
         ];
@@ -124,8 +126,13 @@ return App_table::find('projects')
 
             // $row[] = render_tags($aRow['tags']);
             $row[] = e($aRow['sector_name']);
-
-            $row[] = e($aRow['product_name']);
+            if($aRow['product_segment_code']){
+                $row[] = e($aRow['product_segment_name'].' ('.$aRow['product_segment_code'].')');
+            }
+            else{
+                $row[] = e($aRow['product_segment_name']);
+            }
+          
 
             $row[] = e(_d($aRow['start_date']));
 

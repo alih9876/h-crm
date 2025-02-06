@@ -41,11 +41,16 @@
                             </div>
 
                             <div class="col-md-6">
-                                <?php
-                                 $selected = (isset($target) ? $target->product_segment_id : '');
-                                // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
-                                echo render_select('product_segment_id', $product_segments, ['id', ['name']], 'Product Segment', $selected, ['data-actions-box' => true], [], '', '', true);
-                                ?>
+                           
+                                <label for="product_segment_id"
+                                    ><?php echo _l('Product Segment'); ?></label>
+                                    <select id="product_segment_id" name="product_segment_id" data-live-search="true" data-width="100%"
+                                        class="selectpicker"
+                                        data-none-selected-text="<?php echo _l('dropdown_non_selected_tex'); ?>">
+                                        <?php $selected = (isset($target) ? $target->product_segment_id : '');
+                                         ?>
+                                         <option value=""><?php echo _l('----Select Segment----'); ?></option>
+                                    </select>
                             </div>
 
 
@@ -61,16 +66,26 @@
 
                         <div class="row">
 
-                            <div class="col-md-6">
-                                <?php
+                            <div class="col-md-12">
+                                <!-- <?php
                                  $selected = (isset($target) ? $target->product_id : '');
                                 // echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', false);
                                 echo render_select('product_id', $products, ['id', ['name']], 'Product', $selected, ['data-actions-box' => true], [], '', '', true);
-                                ?>
+                                ?> -->
+                                 <br>
+                                 <p class="bold"><?php echo _l('Product'); ?></p>
+                                 <?php echo render_textarea('product', '', (isset($target) ? $target->product : ''), ['rows' => 6, 'placeholder' => _l('Product'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($target) || isset($target) && $target->product == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
                             </div>
 
 
-                            <div class="col-md-6">
+                         
+
+                         
+                         
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-12">
                                 <div class="form-group select-placeholder">
                                     <label for="member_id" class="control-label">
                                         <?php echo _l('Staff'); ?>
@@ -96,11 +111,7 @@
                                     </select>
                                 </div>
                             </div>
-
-                         
-                         
                         </div>
-
 
                         <div class="row">
                                 <div class="col-md-6">
@@ -260,6 +271,55 @@ var original_project_status = '<?php echo e($project->status); ?>';
 <?php } ?>
 
 $(function() {
+
+    function handleSectorChange() {
+      
+      var sector_id = $('select[name="department_id"]').val();
+ 
+      var segment_select = $('select[name="product_segment_id"]');
+
+       // Reset month dropdown
+       segment_select.html('<option value=""><?php echo _l("----Select Segment----"); ?></option>');
+      
+      if (!sector_id) {
+          segment_select.selectpicker('refresh');
+          return;
+      }
+
+       // Make AJAX call to get months
+       $.ajax({
+          url: admin_url + 'targets/get_sector_segments', // Adjust the URL according to your routes
+          type: 'POST',
+          data: {sector_id: sector_id},
+          dataType: 'json',
+          success: function(response) {
+              response.forEach(function(segment) {
+                  segment_select.append(
+                      $('<option>', {
+                          value: segment.id,
+                          text: segment.name
+                      })
+                  );
+              });
+              
+              // If editing and month was previously selected
+              <?php if (isset($target) && $target->product_segment_id) { ?>
+              segment_select.val(<?php echo $target->product_segment_id; ?>);
+              <?php } ?>
+              
+              segment_select.selectpicker('refresh');
+          },
+          error: function() {
+              alert_float('error', 'Error fetching segments');
+          }
+          });
+  }
+
+
+  $('select[name="department_id"]').on('change', handleSectorChange);
+
+
+
     function handleQuarterChange() {
         // var quarter_id = $(this).val();
         var quarter_id = $('select[name="quarter_id"]').val();
@@ -320,6 +380,16 @@ $(function() {
                 handleQuarterChange();
             }, 100);
         <?php } ?>
+
+
+        <?php if (isset($target) && isset($target->sector_id)) { ?>
+        
+        // Small timeout to ensure selectpicker is fully initialized
+        setTimeout(function() {
+            handleSectorChange();
+        }, 100);
+        <?php } ?>
+
     });
     $contacts_select = $('#notify_contacts'),
         $contacts_wrapper = $('#notify_contacts_wrapper'),
@@ -383,7 +453,7 @@ $(function() {
 
 
     appValidateForm($('form'), {
-        product_id: 'required',
+        // product_id: 'required',
         product_segment_id: 'required',
         department_id: 'required',
         amount: 'required',

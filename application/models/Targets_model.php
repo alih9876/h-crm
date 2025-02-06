@@ -32,6 +32,32 @@ class Targets_model extends App_Model
 }
 
 
+public function get_all_budgets_by_product_segment($current_year_id = null)
+{
+    $this->db->select(db_prefix() .'targets.product_segment_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'product_categories.name as product_segment_name');
+    $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'targets.product_segment_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->group_by(db_prefix() .'targets.product_segment_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
+
+
+public function get_all_budget_by_product_segment_id($current_year_id = null , $product_segment_id = null)
+{
+    $this->db->select(db_prefix() .'targets.product_segment_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'product_categories.name as product_segment_name');
+    $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'targets.product_segment_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->where(db_prefix() . 'targets.product_segment_id', $product_segment_id);
+    $this->db->group_by(db_prefix() .'targets.product_segment_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
+
+
+
+
 public function get_all_budgets_by_sector($current_year_id = null)
 {
     $this->db->select(db_prefix() .'targets.sector_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'departments.name as sector_name');
@@ -42,6 +68,18 @@ public function get_all_budgets_by_sector($current_year_id = null)
     return $query->result_array(); // Returns the result as an array
 }
 
+
+
+public function get_all_budget_by_sector_id($current_year_id = null , $sector_id = null)
+{
+    $this->db->select(db_prefix() .'targets.sector_id, SUM(' . db_prefix() . 'targets.amount) as total_amount,'.db_prefix() . 'departments.name as sector_name');
+    $this->db->join(db_prefix() . 'departments', db_prefix() . 'departments.departmentid=' . db_prefix() . 'targets.sector_id', 'left');
+    $this->db->where(db_prefix() . 'targets.fiscal_year_id', $current_year_id);
+    $this->db->where(db_prefix() . 'targets.sector_id', $sector_id);
+    $this->db->group_by(db_prefix() .'targets.sector_id');
+    $query = $this->db->get(db_prefix() . 'targets');
+    return $query->result_array(); // Returns the result as an array
+}
 
 
 
@@ -63,7 +101,7 @@ public function get_all_budgets_by_member($current_year_id = null)
      */
     public function get_targets($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'targets.id,' . db_prefix() . 'targets.sector_id,' . db_prefix() . 'targets.member_id, ' . db_prefix() . 'targets.amount, ' . db_prefix() . 'targets.month, ' . db_prefix() . 'targets.product_id,'.db_prefix() . 'products.name as product_name,'.db_prefix() . 'quarters.quarter as quarter_name,'.db_prefix() . 'product_categories.name as product_segment_name,' . db_prefix() . 'clients.company as customer_name,' . db_prefix() . 'departments.name as sector_name,' .db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
+        $this->db->select('*,' . db_prefix() . 'targets.id,' . db_prefix() . 'targets.sector_id,' . db_prefix() . 'targets.member_id, ' . db_prefix() . 'targets.amount, ' . db_prefix() . 'targets.month, ' . db_prefix() . 'targets.product_id,'.db_prefix() . 'products.name as product_name,'.db_prefix() . 'quarters.quarter as quarter_name,'.db_prefix() . 'product_categories.name as product_segment_name,'.db_prefix() . 'product_categories.code as product_segment_code,' . db_prefix() . 'clients.company as customer_name,' . db_prefix() . 'departments.name as sector_name,' .db_prefix() . 'staff.firstname as member_first_name,' . db_prefix() . 'staff.lastname as member_last_name');
         $this->db->join(db_prefix() . 'products', db_prefix() . 'products.id=' . db_prefix() . 'targets.product_id', 'left');
         $this->db->join(db_prefix() . 'quarters', db_prefix() . 'quarters.id=' . db_prefix() . 'targets.quarter_id', 'left');
         $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'targets.product_segment_id', 'left');
@@ -100,7 +138,8 @@ public function get_all_budgets_by_member($current_year_id = null)
     {
       
         $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
-        $data1['product_id'] = $data['product_id']; 
+        // $data1['product_id'] = $data['product_id']; 
+        $data1['product'] = $data['product']; 
         $data1['product_segment_id'] = $data['product_segment_id']; 
         $data1['sector_id'] = $data['department_id']; 
         $data1['member_id'] = $data['member_id']; 
@@ -128,7 +167,8 @@ public function get_all_budgets_by_member($current_year_id = null)
 
     public function update_target($data,$id)
     {
-        $data1['product_id'] = $data['product_id']; 
+        // $data1['product_id'] = $data['product_id']; 
+        $data1['product'] = $data['product']; 
         $data1['product_segment_id'] = $data['product_segment_id']; 
         $data1['sector_id'] = $data['department_id']; 
         $data1['member_id'] = $data['member_id']; 

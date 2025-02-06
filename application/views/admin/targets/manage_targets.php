@@ -38,17 +38,18 @@
                                                         <?php echo _l('Sector'); ?>
                                                     </th>
                                                     <th>
+                                                        <?php echo _l('Product Segment'); ?>
+                                                    </th>
+                                                    <th>
                                                         <?php echo _l('Quarter'); ?>
                                                     </th>
                                                     <th>
                                                         <?php echo _l('Staff'); ?>
                                                     </th>
-                                                    <th>
-                                                        <?php echo _l('Product Segment'); ?>
-                                                    </th>
-                                                    <th>
+                                                  
+                                                    <!-- <th>
                                                         <?php echo _l('Product'); ?>
-                                                    </th>
+                                                    </th> -->
                                                       
                                                     <th>
                                                         <?php echo _l('Customer'); ?>
@@ -91,18 +92,28 @@
                                                             </div>
                                                     </td>
                                                     <td>
+                                                        <?php
+                                                            if($target['product_segment_code']){
+                                                                echo e($target['product_segment_name'].' ('.$target['product_segment_code'].')'); 
+                                                            }
+                                                            else{
+                                                                echo e($target['product_segment_name']); 
+                                                            }
+
+                                                        
+                                                         ?>
+                                                    </td>
+                                                    <td>
                                                         <?php echo e($target['quarter_name']); ?>
                                                     </td>
 
                                                     <td>
                                                         <?php echo e($target['member_first_name'].' '.$target['member_last_name']); ?>
                                                     </td>
-                                                    <td>
-                                                        <?php echo e($target['product_segment_name']); ?>
-                                                    </td>
-                                                    <td>
+                                                  
+                                                    <!-- <td>
                                                         <?php echo e($target['product_name']); ?>
-                                                    </td>
+                                                    </td> -->
                                                     <td>
                                                         <?php echo e($target['customer_name']); ?>
                                                     </td>

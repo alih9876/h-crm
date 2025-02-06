@@ -21,12 +21,61 @@
                             <div role="tabpanel" class="tab-pane active" id="tab_project">
                             
                    
+                            <div>
+                        <div class="col-md-12">
+                                    <label for="sector_id" class="control-label"><?php echo _l('Sector'); ?></label>
+                                        <select name="sector_id" data-live-search="true" id="sector_id" class="form-control selectpicker" >
+                                        <?php $selected = (isset($product_category) ? $product_category->sector_id : '');
+                                         ?>
+
+                                        <option value=""><?php echo "Select Sector"; ?></option>
+                                        <?php 
+                                        foreach ($departments as $key => $dept) { ?>
+                                            <option value="<?php echo $dept['departmentid'] ?>"
+                                <?php if ($selected == $dept['departmentid']) {
+                                    echo 'selected';
+                                } ?>
+                                ><?php echo $dept['name'] ?></option>
+                                    <?php  }  ?>
+
+                                        </select>
+                        </div>
+                    </div>
+
+
                         <div>
                                 <div class="col-md-12">
+                                        <br>
                                         <?php echo render_input('name', 'Name', isset($product_category) ? $product_category->name : '', 'text'); ?>
                                 </div>
 
                         </div>
+
+                        <div>
+                                <div class="col-md-12">
+                                        <?php echo render_input('code', 'Code', isset($product_category) ? $product_category->code : '', 'number'); ?>
+                                </div>
+
+                        </div>
+
+
+
+                        <div>
+                    <div class="col-md-12">
+                        <p class="bold"><?php echo _l('Description'); ?></p>
+                    <div class="form-group">
+                                
+                            <?php echo render_textarea('description', '', (isset($product_category) ? $product_category->description : ''), ['rows' => 6, 'placeholder' => _l('Add Description'),'data-task-ae-editor' => true, !is_mobile() ? 'onclick' : 'onfocus' => (!isset($product_category) || isset($product_category) && $product_category->description == '' ? 'init_editor(\'.tinymce-task\', {height:200, auto_focus: true});' : '')] ,[], '', 'tinymce'); ?>
+                              
+                                
+
+
+                    </div>
+                    </div>
+                    </div>
+
+
+
 
                         </div>
                         </div>
@@ -109,6 +158,8 @@ $(function() {
 
     appValidateForm($('form'), {
         name: 'required',
+        code: 'required',
+        sector_id: 'required',
     });
 
 

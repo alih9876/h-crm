@@ -14,6 +14,7 @@ class Projects extends AdminController
         $this->load->model('projects_model');
         $this->load->model('currencies_model');
         $this->load->model('products_model');
+        $this->load->model('product_categories_model');
         $this->load->model('departments_model');
         $this->load->helper('date');
         check_current_fiscal_year_id();
@@ -100,25 +101,48 @@ class Projects extends AdminController
              
                 $data['fiscal_year_id'] = $current_year_id;
              
-                $product_id = $this->input->post()['product_id'];
+                // $product_id = $this->input->post()['product_id'];
            
-                if($product_id){
+                // if($product_id){
+                //     $current_year = get_current_fiscal_year();
+                //     $getProduct =$this->products_model->get_products($product_id);
+                //     $productCode = $getProduct->code;
+                //     // Get the next sequence number
+                //     $next_sequence_no = $this->projects_model->get_next_sequence_no();
+                //     $lastTwoDigits = substr($current_year, -2); // Extract the last two digits
+                //     $order_no = $productCode.$lastTwoDigits.$next_sequence_no;
+                //     $data['order_no'] = $order_no;
+                //     $data['sequence_no'] = $next_sequence_no;
+                
+                  
+                // }
+                // else{
+                //     set_alert('warning', _l('Product Is Required'));
+                //     redirect(admin_url('projects/project'));
+                // }
+
+
+
+                $product_segment_id = $this->input->post()['product_segment_id'];
+           
+                if($product_segment_id){
                     $current_year = get_current_fiscal_year();
-                    $getProduct =$this->products_model->get_products($product_id);
-                    $productCode = $getProduct->code;
+                    $getProductSegment =$this->product_categories_model->get_categories($product_segment_id);
+                    $productSegmentCode = $getProductSegment->code;
                     // Get the next sequence number
                     $next_sequence_no = $this->projects_model->get_next_sequence_no();
                     $lastTwoDigits = substr($current_year, -2); // Extract the last two digits
-                    $order_no = $productCode.$lastTwoDigits.$next_sequence_no;
+                    $order_no = $productSegmentCode.$lastTwoDigits.$next_sequence_no;
                     $data['order_no'] = $order_no;
                     $data['sequence_no'] = $next_sequence_no;
                 
                   
                 }
                 else{
-                    set_alert('warning', _l('Product Is Required'));
+                    set_alert('warning', _l('Product Segment Is Required'));
                     redirect(admin_url('projects/project'));
                 }
+
 
                 $id = $this->projects_model->add($data);
              
@@ -181,6 +205,45 @@ class Projects extends AdminController
         $this->load->view('admin/projects/project', $data);
     }
 
+
+
+    public function get_sector_segments() {
+        // Check if it's an AJAX request
+        if (!$this->input->is_ajax_request()) {
+            show_404();
+        }
+    
+        $sector_id = $this->input->post('sector_id');
+      
+        $segmentsData = $this->product_categories_model->get_segments_from_sector_id($sector_id);
+        // Get quarter details from database
+      
+     
+        if (empty($segmentsData)) {
+            echo json_encode([]);
+            return;
+        }
+        
+        // Generate months array
+        $segments = [];
+      
+        foreach ($segmentsData as $key => $segment) {
+         
+            if($segment['code']){
+                $segmentName = $segment['name'].' ('.$segment['code'].')';
+            }
+            else{
+                $segmentName = $segment['name'];
+            }
+            $segments[] = ['id' => $segment['id'], 'name' => $segmentName];
+        }
+    
+    
+        echo json_encode($segments);
+    }
+
+
+
     public function gantt()
     {
         $data['title'] = _l('project_gant');
@@ -242,8 +305,17 @@ class Projects extends AdminController
             }
             $getProjectSector = $this->projects_model->getSector($project->sector_id);
             $getProjectProduct = $this->projects_model->getProduct($project->product_id);
+            $getProjectProductSegment = $this->projects_model->getProductSegment($project->product_segment_id);
+       
             $data['sector_name'] = $getProjectSector->sector_name;
             $data['product_name'] = $getProjectProduct->product_name;
+            if($getProjectProductSegment->product_segment_code){
+                $data['product_segment_name'] = $getProjectProductSegment->product_segment_name.' ('.$getProjectProductSegment->product_segment_code.')';
+            }
+            else{
+                $data['product_segment_name'] = $getProjectProductSegment->product_segment_name;
+            }
+         
             
             $project->settings->available_features = unserialize($project->settings->available_features);
             $data['statuses']                      = $this->projects_model->get_project_statuses();

@@ -223,7 +223,7 @@ class Products extends AdminController
         
             $this->load->view('admin/products/view', $data);
         } else {
-            access_denied('SaleReviewMeetings');
+            access_denied('Products');
         }
     }
 
