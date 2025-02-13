@@ -16,6 +16,8 @@ class Tams extends AdminController
         parent::__construct();
         check_current_fiscal_year_id();
         $this->load->model('tams_model');
+        $this->load->model('product_categories_model');
+        $this->load->model('clients_model');
         $this->load->helper('date');
     }
 
@@ -41,7 +43,16 @@ class Tams extends AdminController
         $data['title']    = _l('TAM');
         $data['items']             = $this->tams_model->get_items();
         $data['table'] = App_table::find('tams');
+        $data['customers']  = $this->clients_model->get();
+        $data['staff']    = $this->staff_model->get('', ['active' => 1]);
+        $data['product_segments']  = $this->product_categories_model->get_categories();
 
+        // foreach ($data['tams'] as $key => $value) {
+        //      print_r($value);
+        //     exit;
+        // }
+        // print_r($data['tams']);
+        // exit;
         $data['tam_id']   = $id;
      
         $this->load->view('admin/tams/manage_tams', $data);
@@ -76,9 +87,91 @@ class Tams extends AdminController
                 }
              
                
-                $data['fiscal_year_id'] = $current_year_id;
-            
-                $id = $this->tams_model->add_tam($data);
+                  // Check for null or empty values
+                  $hasEmptyValuesTamDescription = in_array(null, $data['description'], true) || in_array('', $data['description'], true);
+
+                  // Alternative: Using array_filter
+                  $filteredTamDescription = array_filter($data['description'], function($value) {
+                      return $value === null || $value === '';
+                  });
+
+                  $hasEmptyValuesTam = in_array(null, $data['tam'], true) || in_array('', $data['tam'], true);
+                  $filteredTam = array_filter($data['tam'], function($value) {
+                    return $value === null || $value === '';
+                });
+
+                
+                $hasEmptyValuesTam2 = in_array(null, $data['chances_of_orders'], true) || in_array('', $data['chances_of_orders'], true);
+                $filteredTam2 = array_filter($data['chances_of_orders'], function($value) {
+                  return $value === null || $value === '';
+              });
+
+
+
+              $hasEmptyValuesTam3 = in_array(null, $data['success_chances_hmc'], true) || in_array('', $data['success_chances_hmc'], true);
+              $filteredTam3 = array_filter($data['success_chances_hmc'], function($value) {
+                return $value === null || $value === '';
+            });
+
+
+             
+            if ($hasEmptyValuesTamDescription || !empty($filteredTamDescription) || $hasEmptyValuesTam || !empty($filteredTam) || $hasEmptyValuesTam2 || !empty($filteredTam2)
+            || $hasEmptyValuesTam3 || !empty($filteredTam3)) {
+                set_alert('warning', _l('Please Enter Required Data In Selected Rows'));
+                redirect(admin_url('tams'));
+            } 
+
+
+             // Initialize an empty array to hold the final result
+             $resultArray = [];
+             for ($i = 0; $i < count($data['description']); $i++) {
+                $resultArray[] = [
+                    'fiscal_year_id'            => $current_year_id,
+                    'customer_id'            => $data['customer_id'],
+                    'product_segment_id'            => $data['product_segment_id'],
+                    'description'        => $data['description'][$i], // Include description in the array
+                    'quantity' => $data['quantity'][$i],
+                    'tam' => $data['tam'][$i],
+                    'chances_of_orders' => $data['chances_of_orders'][$i],
+                    'success_chances_hmc' => $data['success_chances_hmc'][$i],
+                    'hmc_share'            => $data['hmc_share'][$i] ?? null,
+                    'back_up'            => $data['back_up'][$i] ?? null,
+                    'lost'            => $data['lost'][$i] ?? null,
+                    'remarks'            => $data['remarks'][$i] ?? null,
+                 
+                ];
+             }
+
+           
+             if(!empty($resultArray)){
+                foreach ($resultArray as $value) {
+                    $data2 = [
+                        'fiscal_year_id' => $value['fiscal_year_id'],
+                        'customer_id' => $value['customer_id'],
+                        'product_segment_id' => $value['product_segment_id'],
+                        'description' => $value['description'],
+                        'quantity' => $value['quantity'],
+                        'tam' => $value['tam'],
+                        'chances_of_orders' => $value['chances_of_orders'],
+                        'success_chances_hmc' => $value['success_chances_hmc'],
+                        'hmc_share' => $value['hmc_share'],
+                        'back_up' => $value['back_up'],
+                        'lost' => $value['lost'],
+                        'remarks' => $value['remarks'],
+                    ];
+                   
+                    $id = $this->tams_model->add_tam($data2);
+                 
+                }        
+            }
+            else{
+                set_alert('warning', _l('Please Enter Required Data In Selected Rows'));
+                redirect(admin_url('tams'));
+            }
+
+               
+                // $data['fiscal_year_id'] = $current_year_id;
+          
                 if ($id) {
                     set_alert('success', _l('added_successfully', _l('Total Available Market (TAM)')));
                     redirect(admin_url('tams'));
