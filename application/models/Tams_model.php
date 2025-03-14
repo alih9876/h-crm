@@ -20,10 +20,12 @@ class Tams_model extends App_Model
 
     public function get_tams($id = '', $where = [],$current_year_id = null)
     {
-        $this->db->select('*,' . db_prefix() . 'tams.id,' . db_prefix() . 'tams.item_id,' . db_prefix() . 'tams.customer_id,' .db_prefix() . 'tams.tam,' .db_prefix() . 'projects.name as project_name,' . db_prefix() . 'clients.company as customer_name');
+        $this->db->select(db_prefix() . 'tams.id,' . db_prefix() . 'tams.remarks,' . db_prefix() . 'tams.lost,' . db_prefix() . 'tams.backup,' . db_prefix() . 'tams.hmc_share,' . db_prefix() . 'tams.success_chances_hmc,' . db_prefix() . 'tams.chances_of_orders,' . db_prefix() . 'tams.quantity,' . db_prefix() . 'tams.description,' . db_prefix() . 'tams.item_id,' . db_prefix() . 'tams.customer_id,' . db_prefix() . 'tams.customer_id,' .db_prefix() . 'tams.tam,' .db_prefix() . 'product_categories.name as segment_name,' .db_prefix() . 'product_categories.code as segment_code,' . db_prefix() . 'clients.company as customer_name');
         // $this->db->join(db_prefix() . 'items', db_prefix() . 'items.id=' . db_prefix() . 'tams.item_id', 'left');
-        $this->db->join(db_prefix() . 'projects', db_prefix() . 'projects.id=' . db_prefix() . 'tams.item_id', 'left');
+        $this->db->join(db_prefix() . 'product_categories', db_prefix() . 'product_categories.id=' . db_prefix() . 'tams.segment_id', 'left');
         $this->db->join(db_prefix() . 'clients', db_prefix() . 'clients.userid=' . db_prefix() . 'tams.customer_id', 'left');
+        // $this->db->join(db_prefix() . 'projects', db_prefix() . 'projects.id=' . db_prefix() . 'tams.item_id', 'left');
+      
         
         $this->db->where($where);
 
@@ -122,15 +124,21 @@ class Tams_model extends App_Model
 
     public function add_tam($data)
     {
+
+        
         $data1['fiscal_year_id'] = (int)$data['fiscal_year_id']; 
-        $data1['customer_id'] = $data['clientid']; 
+        // $data1['customer_id'] = $data['clientid']; 
+        $data1['customer_id'] = $data['customer_id']; 
         // $data1['item_id'] = $data['item_id']; 
-        $data1['item_id'] = $data['project_id']; 
+
+        $data1['description'] = $data['description']; 
+        $data1['quantity'] = $data['quantity'] ? $data['quantity'] : null; 
+        $data1['segment_id'] = $data['product_segment_id']; 
         $data1['tam'] = $data['tam']; 
         $data1['chances_of_orders'] = $data['chances_of_orders']; 
         $data1['success_chances_hmc'] = $data['success_chances_hmc']; 
         $data1['hmc_share'] = $data['hmc_share'] ? $data['hmc_share'] : null; 
-        $data1['backup'] = $data['backup'] ? $data['backup'] : null; 
+        $data1['backup'] = $data['back_up'] ? $data['back_up'] : null; 
         $data1['lost'] = $data['lost'] ? $data['lost'] : null; 
         $data1['remarks'] = $data['remarks'] ? $data['remarks'] : null; 
     

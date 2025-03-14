@@ -26,6 +26,69 @@
 .update-item:last-child {
     margin-bottom: 0;
 }
+
+
+
+
+
+
+
+
+
+.modal-xl {
+    max-width: 95%;
+    margin: 1.75rem auto;
+}
+
+.tam-row {
+    margin-bottom: 15px;
+}
+
+.row.flex-nowrap {
+    margin-right: 0;
+    margin-left: 0;
+}
+
+.row.flex-nowrap > [class*="col-"] {
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+.modal-body-tam {
+    /* overflow-x: auto; Enables horizontal scrolling */
+    /* white-space: nowrap; Prevents content from wrapping */
+    padding: 1rem;
+}
+
+
+.wide-content {
+    min-width: 1200px; /* Adjust as needed */
+}
+
+
+.form-group-tam {
+    margin-bottom: 1rem;
+}
+
+/* Custom scrollbar for better UX */
+.overflow-auto::-webkit-scrollbar {
+    height: 6px;
+}
+
+.overflow-auto::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.overflow-auto::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 3px;
+}
+
+.overflow-auto::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
 </style>
 
 
